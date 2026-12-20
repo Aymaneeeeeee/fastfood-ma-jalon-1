@@ -13,7 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from delta import configure_spark_with_delta_pip
 from pyspark.sql import SparkSession, functions as F
 from partie_3_dataframes import ORDER_SCHEMA, RESTAURANT_SCHEMA
-from streaming_common import clean_orders, enrich_orders, tumbling, sliding, sessions
+from streaming_common import clean_orders, enrich_orders, tumbling, sliding, sessions, silver_stream
 
 
 def event(order, status, minute, amount=100, courier='L-CAS-01'):
@@ -75,7 +75,8 @@ def main():
             query.stop()
 
         # Reuse a real committed Silver schema; separate source/query per aggregate.
-        silver = spark.readStream.schema(spark.read.parquet(silver_path).schema).parquet(silver_path)
+        logical_schema = enrich_orders(clean_orders(spark.readStream.schema(ORDER_SCHEMA).json(str(incoming))), refs).schema
+        silver = silver_stream(spark, silver_path, logical_schema)
         outputs = [('tumbling', tumbling(silver)), ('sliding', sliding(silver)), ('sessions', sessions(silver))]
         for name, frame in outputs:
             dest = str(root/name)

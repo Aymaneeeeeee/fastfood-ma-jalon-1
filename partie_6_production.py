@@ -2,7 +2,7 @@
 import argparse
 from common import session, save_metrics
 from streaming_common import (LAKE, kafka_source, parse_orders, clean_orders, enrich_orders,
-                              restaurants, writer, tumbling, sliding, sessions, monitor)
+                              restaurants, writer, tumbling, sliding, sessions, monitor, silver_stream)
 
 
 def main():
@@ -22,7 +22,7 @@ def main():
             queries.append(writer(clean, 'p6_silver', 'parquet', silver_path).partitionBy('city', 'date').start())
             # Separate query boundary: do not chain dedup and windowed stateful
             # operators in one query, which can silently discard valid outputs.
-            silver = spark.readStream.schema(clean.schema).option('basePath', silver_path).parquet(silver_path)
+            silver = silver_stream(spark, silver_path, clean.schema)
             queries.append(writer(tumbling(silver), 'p6_gold', 'delta', gold_path).start())
             queries.append(writer(sliding(silver), 'p6_sliding', 'parquet', f'{LAKE}/gold/cancellation_sliding').start())
             queries.append(writer(sessions(silver), 'p6_sessions', 'parquet', f'{LAKE}/gold/courier_sessions').start())

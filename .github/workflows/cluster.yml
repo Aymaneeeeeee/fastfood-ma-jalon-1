@@ -7,6 +7,12 @@ on:
       - 'tools/validate_cluster.sh'
       - 'Dockerfile'
       - 'docker-compose.yml'
+      - 'streaming_common.py'
+      - 'partie_5_streaming.py'
+      - 'partie_6_production.py'
+      - 'common.py'
+      - 'storage.sh'
+      - 'run_streaming.sh'
 jobs:
   cluster:
     runs-on: ubuntu-latest

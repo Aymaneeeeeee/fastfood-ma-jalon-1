@@ -5,6 +5,7 @@ import time
 from pathlib import Path
 
 from pyspark.sql import functions as F
+from pyspark.sql.types import StructType
 from partie_3_dataframes import ORDER_SCHEMA, RESTAURANT_SCHEMA
 from common import ARTIFACTS, RESTAURANTS
 
@@ -121,3 +122,14 @@ def monitor(spark, queries, seconds, filename):
 
 def restaurants(spark):
     return spark.read.schema(RESTAURANT_SCHEMA).json(RESTAURANTS)
+
+
+def silver_stream(spark, path, enriched_schema):
+    # FileStreamSource must use the physical relation's column order: partition
+    # columns are appended after data columns by the Parquet writer/reader.
+    # Reusing a logical joined schema with city in the middle can misalign
+    # UnsafeRows in Spark 3.5 and corrupt downstream generated projections.
+    partition_columns = ('city', 'date')
+    schema = StructType([field for field in enriched_schema if field.name not in partition_columns]
+                        + [enriched_schema[name] for name in partition_columns])
+    return spark.readStream.schema(schema).option('basePath', path).parquet(path)

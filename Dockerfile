@@ -31,3 +31,10 @@ RUN mkdir -p /opt/deps \
 
 # L'import Python de GraphFrames passe par pyspark.ml.
 RUN /opt/venv/bin/pip install --no-cache-dir numpy==1.26.4 pyspark==3.5.6 kafka-python==2.2.15 delta-spark==3.2.0
+
+# Resolve connectors once during the build, not concurrently in two Drivers.
+# Runtime starts need no Maven downloads and cannot race over Ivy's cache.
+RUN printf 'print("connectors ready")\n' > /tmp/resolve_connectors.py \
+    && /opt/spark/bin/spark-submit --packages org.apache.spark:spark-sql-kafka-0-10_2.12:3.5.6,io.delta:delta-spark_2.12:3.2.0 /tmp/resolve_connectors.py \
+    && cp /root/.ivy2/jars/*.jar /opt/deps/ \
+    && rm /tmp/resolve_connectors.py

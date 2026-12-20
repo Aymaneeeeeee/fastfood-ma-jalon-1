@@ -42,7 +42,8 @@ def session(name, graph=False, delta=False, cores=4):
         # Replacing spark.jars would leave Executors without connector classes.
         SparkContext._ensure_initialized()
         submitted = SparkConf().get('spark.jars', '')
-        builder = builder.config("spark.jars", ",".join(filter(None, (submitted, *jars))))
+        bundled = sorted(str(path) for path in Path('/opt/deps').glob('*.jar'))
+        builder = builder.config("spark.jars", ",".join(filter(None, (submitted, *bundled))))
     if delta:
         builder = (builder.config('spark.sql.extensions', 'io.delta.sql.DeltaSparkSessionExtension')
                    .config('spark.sql.catalog.spark_catalog', 'org.apache.spark.sql.delta.catalog.DeltaCatalog')

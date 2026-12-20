@@ -2,7 +2,6 @@
 # Full real-cluster validation. Run on a fresh Docker environment, never deletes volumes.
 set -euo pipefail
 mkdir -p artifacts
-packages='org.apache.spark:spark-sql-kafka-0-10_2.12:3.5.6,io.delta:delta-spark_2.12:3.2.0'
 docker compose up -d --build
 for attempt in $(seq 1 120); do
   if docker compose exec -T jupyter python3 -c 'print("ready")' >/dev/null 2>&1; then break; fi
@@ -30,17 +29,17 @@ p5_job=$!
 # First run and inspection snapshot.
 docker compose exec -T jupyter sh run_streaming.sh 6 --seconds 100 > artifacts/partie_6_first.log 2>&1
 docker compose exec -T jupyter sh run_streaming.sh 6 --inspect > artifacts/delta_history.log 2>&1
-docker compose exec -T jupyter /opt/spark/bin/spark-submit --packages "$packages" tools/recovery_snapshot.py --name before
+docker compose exec -T jupyter /opt/spark/bin/spark-submit tools/recovery_snapshot.py --name before
 # Producer continues for 2 minutes while the consumers are stopped, as required by the brief.
 sleep 120
 # Stop only the recorded producer PID, with a command-line identity check.
 docker compose exec -T jupyter python3 -c 'import os,signal,pathlib; pid=int(pathlib.Path("/work/artifacts/producer.pid").read_text()); assert b"producer.py" in pathlib.Path(f"/proc/{pid}/cmdline").read_bytes(); os.kill(pid,signal.SIGINT)'
 wait "$producer_job"
 docker compose exec -T jupyter sh run_streaming.sh 6 --seconds 100 > artifacts/partie_6_restart.log 2>&1
-docker compose exec -T jupyter /opt/spark/bin/spark-submit --packages "$packages" tools/recovery_snapshot.py --name after
+docker compose exec -T jupyter /opt/spark/bin/spark-submit tools/recovery_snapshot.py --name after
 # A further restart without new events must leave committed Silver/Gold unchanged.
 docker compose exec -T jupyter sh run_streaming.sh 6 --seconds 50 > artifacts/partie_6_idempotent.log 2>&1
-docker compose exec -T jupyter /opt/spark/bin/spark-submit --packages "$packages" tools/recovery_snapshot.py --name replay
+docker compose exec -T jupyter /opt/spark/bin/spark-submit tools/recovery_snapshot.py --name replay
 docker compose exec -T jupyter sh run_streaming.sh 6 --inspect > artifacts/delta_history.log 2>&1
 wait "$p5_job"
 docker compose exec -T kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server kafka:9092 --list > artifacts/consumer_groups.txt

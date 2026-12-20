@@ -1,0 +1,35 @@
+name: Refresh Spark DAG evidence
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/captures.yml'
+      - 'tools/capture_cluster.py'
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Execute batch jobs on the real cluster
+        run: |
+          mkdir -p artifacts
+          docker compose up -d --build
+          for attempt in $(seq 1 120); do
+            if docker compose exec -T jupyter python3 -c 'print("ready")' >/dev/null 2>&1; then break; fi
+            sleep 3
+          done
+          cp livraison/orders_history.jsonl artifacts/orders_history.jsonl
+          docker compose run --rm --no-deps -T mc upload
+          docker compose exec -T jupyter /opt/spark/bin/spark-submit partie_2_rdd.py > artifacts/partie_2_rdd.log 2>&1
+          docker compose exec -T jupyter /opt/spark/bin/spark-submit partie_3_dataframes.py > artifacts/partie_3_dataframes.log 2>&1
+      - name: Capture rendered DAGs and stages
+        run: |
+          python3 -m pip install playwright
+          python3 -m playwright install --with-deps chromium
+          python3 tools/capture_cluster.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: spark-dag-evidence
+          path: artifacts/

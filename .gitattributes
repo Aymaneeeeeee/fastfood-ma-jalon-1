@@ -2,3 +2,7 @@
 *.py text eol=lf
 producer.py -text
 restaurants.json -text
+*.pdf binary
+*.pptx binary
+*.png binary
+*.zip binary

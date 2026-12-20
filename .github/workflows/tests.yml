@@ -1,0 +1,12 @@
+name: Local analytics validation
+on: [push, pull_request]
+jobs:
+  analytics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v
+      - run: python -m compileall -q dashboard.py producer.py common.py partie_1_cluster.py partie_2_rdd.py partie_3_dataframes.py partie_4_graphframes.py

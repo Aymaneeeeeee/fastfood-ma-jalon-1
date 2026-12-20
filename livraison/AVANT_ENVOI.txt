@@ -1,0 +1,23 @@
+ARCHIVE HISTORIQUE — voir README.md et docs/ pour les livrables actuels.
+Ce fichier décrit la préparation antérieure et ne reflète pas la livraison actuelle.
+
+JALON 1 — PRÉPARATION DE REMISE
+
+Le rapport PDF et le code couvrent les parties 1 à 4.
+Le rendu reste à compléter avec les preuves d'exécution Spark obligatoires.
+Docker n'était pas disponible pendant la préparation.
+
+À faire sur une machine avec Docker :
+1. Suivre README.md pour lancer le cluster et les parties 1 à 4.
+2. Conserver artifacts/partie_1.json à partie_4.json et partie_3_explain.txt.
+3. Capturer Master (2 Workers ALIVE), MinIO lake, DAG/stages P2 et P3,
+   explain(True), top 10 PageRank, composantes et listing Bronze/Silver.
+4. Ajouter les captures et résultats mesurés dans le rapport (10 pages maximum).
+5. Vérifier le dépôt Git et ajouter le second membre du binôme si applicable.
+
+Dépôt configuré : https://github.com/Aymaneeeeeee/fastfood-ma-jalon-1
+Son accessibilité n'a pas été vérifiée ; aucun push effectué.
+
+L'historique de l'archive provient du générateur fourni, graine 42, 50 000 événements.
+controle_reference.json est un contrôle Python indépendant, pas une sortie Spark.
+resultats/ contient les deux pièces préexistantes, non régénérées avec Spark ici.

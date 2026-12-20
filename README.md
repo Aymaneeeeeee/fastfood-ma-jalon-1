@@ -1,5 +1,42 @@
 # FastFood.ma · Jalon 1
 
+## Application et livrables finaux
+
+Le projet comprend maintenant un tableau de bord responsive en français, utilisable avec Python 3.10+ sans installer de dépendance :
+
+```sh
+python dashboard.py
+```
+
+Ouvrir **http://127.0.0.1:8000**. Les vues couvrent l'activité, les restaurants, la qualité et l'architecture. Les filtres ville/date s'appliquent aussi à l'export CSV (montants en centimes de MAD). L'historique fourni se trouve dans `livraison/orders_history.jsonl`. Pour utiliser un autre fichier, définir `FASTFOOD_DASHBOARD_HISTORY` puis redémarrer le serveur. Il s'agit d'un serveur de démonstration local, sans authentification ; les données sont chargées au démarrage.
+
+Les calculs du dashboard utilisent Python standard sur le JSONL, indépendamment des scripts Spark. Le dernier jour de l'historique est partiel. Les dates utilisent UTC, avec bornes inclusives ; elles filtrent les événements, pas des cohortes de commandes.
+
+| Livrable | Fichier |
+| --- | --- |
+| Rapport français | [PDF](docs/Rapport_FastFood_ma.pdf) · [source Markdown](docs/rapport.md) |
+| Présentation, 12 diapositives | [PowerPoint](docs/Presentation_FastFood_ma.pptx) |
+| Captures réelles desktop / mobile | [6 PNG](docs/screenshots) |
+| Validation navigateur | [Résultats JSON](docs/browser-results.json) |
+
+![Vue d'ensemble de l'application](docs/screenshots/01-vue-ensemble.png)
+
+### Tests et reproduction
+
+```sh
+python -m unittest discover -s tests -v
+python -m pip install -r requirements-dev.txt
+# Garder python dashboard.py actif dans un autre terminal.
+python tests/browser_check.py
+python tools/build_documents.py
+```
+
+Le contrôle navigateur utilise Google Chrome installé (`channel=chrome`). Six tests unitaires valident les agrégats, arrondis, doublons, références absentes et filtres. Les tests navigateur vérifient les interactions, l'export, les résultats vides, les erreurs JavaScript et l'absence de débordement sur mobile. GitHub Actions exécute les tests unitaires et la compilation syntaxique des scripts principaux.
+
+**Validation effectuée :** contrôles locaux Python et Chrome. Les totaux correspondent au contrôle indépendant fourni : 50 000 événements, 48 962 uniques, 15 354 livraisons et 2 290 108,00 MAD de CA. **Docker est indisponible sur la machine de validation** : les commandes ci-dessous, le cluster et les algorithmes GraphFrames n'ont pas été réexécutés. Les captures de l'application ne remplacent pas les preuves Spark (Workers, DAG, stockage, métriques). Les fichiers anciens `livraison/Rapport_Jalon_1_FastFood.pdf`, l'archive ZIP et `preparer_remise.py` sont conservés comme préparation historique ; utiliser les livrables actuels de `docs/`.
+
+## Environnement Big Data distribué
+
 Écosystème Big Data 2 · EMSI · 2026–2027  
 Aymane Sebbagh · 5SDIA G7
 

@@ -1,0 +1,50 @@
+{
+  "methode": "Contrôle indépendant en Python standard ; ne constitue pas une exécution Spark.",
+  "evenements": 50000,
+  "evenements_uniques": 48962,
+  "livraisons_uniques": 15354,
+  "villes": {
+    "Casablanca": {
+      "ca_centimes": 100141150,
+      "livrees": 6772,
+      "panier_mad": 147.8752953337271
+    },
+    "Marrakech": {
+      "ca_centimes": 40714800,
+      "livrees": 2805,
+      "panier_mad": 145.15080213903744
+    },
+    "Rabat": {
+      "ca_centimes": 54262400,
+      "livrees": 3533,
+      "panier_mad": 153.5873195584489
+    },
+    "Tanger": {
+      "ca_centimes": 33892450,
+      "livrees": 2244,
+      "panier_mad": 151.0358734402852
+    }
+  },
+  "top_5_commandes": [
+    [
+      "R-157",
+      572
+    ],
+    [
+      "R-188",
+      357
+    ],
+    [
+      "R-013",
+      282
+    ],
+    [
+      "R-147",
+      245
+    ],
+    [
+      "R-012",
+      243
+    ]
+  ]
+}

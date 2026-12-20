@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "checks": [
+    "desktop rendering",
+    "city filter Rabat",
+    "date filters",
+    "reset",
+    "filtered CSV download",
+    "all navigation views",
+    "empty results",
+    "mobile no overflow",
+    "no JavaScript errors",
+    "HTTP health and 404"
+  ],
+  "screenshots": 6
+}

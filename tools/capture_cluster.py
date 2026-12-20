@@ -29,8 +29,11 @@ with sync_playwright() as p:
                 if links.count():
                     links.first.click()
                     page.wait_for_function("typeof toggleDagViz === 'function'")
-                    page.evaluate("if (!document.querySelector('.expand-dag-viz-arrow.arrow-open')) toggleDagViz(true)")
-                    page.wait_for_selector('#dag-viz-graph svg g.node', state='visible')
+                    page.wait_for_load_state('networkidle')
+                    page.evaluate("if (getComputedStyle(document.querySelector('#dag-viz-graph')).display === 'none') toggleDagViz(true)")
+                    # The first RDD node may belong to a skipped stage and be
+                    # intentionally invisible. Wait for the rendered SVG itself.
+                    page.wait_for_selector('#dag-viz-graph svg', state='visible')
                     page.screenshot(path=str(out/('spark-'+part.replace(' ','-')+'-dag.png')),full_page=True)
     (root/'spark_history_jobs.json').write_text(json.dumps(job_metrics,indent=2),encoding='utf-8')
     for file in ('partie_3_explain.txt','partie_4_graphframes.log','partie_5_console.log','lake_listing.txt','delta_history.log','consumer_groups_describe.txt','recovery_validation.json'):

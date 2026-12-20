@@ -20,6 +20,8 @@ docker compose run --rm --no-deps -T mc upload
 for part in partie_1_cluster.py partie_2_rdd.py partie_3_dataframes.py partie_4_graphframes.py; do
   docker compose exec -T jupyter /opt/spark/bin/spark-submit "$part" > "artifacts/${part%.py}.log" 2>&1
 done
+# Verify all batch outputs against the independent business oracle.
+python3 tools/check_batch.py
 # Keep one producer alive across the pause: restarting an accelerated producer
 # would reset its simulated clock and create artificial lateness in the test.
 docker compose exec -T jupyter sh -c 'echo $$ > /work/artifacts/producer.pid; exec python3 producer.py --mode kafka --bootstrap kafka:9092 --rate 20 --speed 120' > artifacts/producer.log 2>&1 &

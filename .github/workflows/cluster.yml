@@ -13,6 +13,9 @@ on:
       - 'common.py'
       - 'storage.sh'
       - 'run_streaming.sh'
+      - 'tools/capture_cluster.py'
+      - 'tools/check_batch.py'
+      - 'tools/check_recovery.py'
 jobs:
   cluster:
     runs-on: ubuntu-latest

@@ -5,6 +5,7 @@ from statistics import median
 from time import perf_counter
 
 from pyspark.sql import SparkSession
+from pyspark import SparkConf, SparkContext
 
 HISTORY = os.environ.get("FASTFOOD_HISTORY", "s3a://lake/bronze/history/orders_history.jsonl")
 SILVER = os.environ.get("FASTFOOD_SILVER", "s3a://lake/silver/orders_history/")
@@ -36,7 +37,11 @@ def session(name, graph=False, delta=False):
         .config("spark.hadoop.fs.s3a.secret.key", os.environ.get("MINIO_ROOT_PASSWORD", "fastfood-local-2026"))
     )
     if all(Path(jar).is_file() for jar in jars):
-        builder = builder.config("spark.jars", ",".join(jars))
+        # Retain --packages JARs (Kafka/Delta) as well as our S3/graph JARs.
+        # Replacing spark.jars would leave Executors without connector classes.
+        SparkContext._ensure_initialized()
+        submitted = SparkConf().get('spark.jars', '')
+        builder = builder.config("spark.jars", ",".join(filter(None, (submitted, *jars))))
     if delta:
         builder = (builder.config('spark.sql.extensions', 'io.delta.sql.DeltaSparkSessionExtension')
                    .config('spark.sql.catalog.spark_catalog', 'org.apache.spark.sql.delta.catalog.DeltaCatalog')

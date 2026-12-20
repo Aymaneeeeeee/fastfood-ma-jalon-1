@@ -16,6 +16,7 @@ RUN set -eu; \
     done
 
 FROM spark-python AS jupyter
+ENV PATH="/opt/venv/bin:${PATH}"
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends python3-venv \

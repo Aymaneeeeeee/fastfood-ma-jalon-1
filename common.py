@@ -22,6 +22,7 @@ def session(name, graph=False, delta=False, cores=4):
         .config("spark.driver.host", os.environ.get("SPARK_DRIVER_HOST", "jupyter"))
         .config("spark.driver.bindAddress", "0.0.0.0")
         .config("spark.executor.memory", "1g")
+        .config("spark.executor.cores", "2")
         .config("spark.cores.max", str(cores))
         .config("spark.scheduler.minRegisteredResourcesRatio", "1.0")
         .config("spark.sql.shuffle.partitions", "4")

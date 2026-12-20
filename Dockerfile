@@ -1,5 +1,37 @@
+# syntax=docker/dockerfile:1
 FROM apache/spark:3.5.6-scala2.12-java17-python3-ubuntu AS spark-python
 USER root
+
+RUN <<'SH'
+cat > /usr/local/bin/fetch_artifact.py <<'PY'
+import shutil
+import sys
+import time
+from pathlib import Path
+from urllib.request import Request, urlopen
+
+url, destination = sys.argv[1:]
+sources = [url]
+if '/maven2/' in url:
+    artifact = url.split('/maven2/', 1)[1]
+    sources += [base + artifact for base in (
+        'https://repo1.maven.org/maven2/',
+        'https://maven-central.storage-download.googleapis.com/maven2/',
+        'https://repo.maven.apache.org/maven2/')]
+for attempt in range(5):
+    for source in dict.fromkeys(sources):
+        try:
+            with urlopen(Request(source, headers={'User-Agent': 'FastFood-ma-build'}), timeout=60) as response:
+                with Path(destination).open('wb') as output:
+                    shutil.copyfileobj(response, output)
+            sys.exit(0)
+        except OSError as error:
+            print(f'Download attempt {attempt + 1}: {source}: {error}', flush=True)
+    if attempt < 4:
+        time.sleep(2 ** (attempt + 1))
+sys.exit('Could not download artifact after retries')
+PY
+SH
 
 FROM spark-python AS storage
 ARG TARGETARCH
@@ -8,7 +40,8 @@ RUN set -eu; \
         tool="${pair%%:*}"; tag="${pair#*:}"; \
         asset="$tool.linux-$TARGETARCH.$tag"; \
         url="https://github.com/minio/$tool/releases/download/$tag/$asset"; \
-        python3 -c "from urllib.request import urlretrieve; urlretrieve('$url', '/tmp/$asset'); urlretrieve('$url.sha256sum', '/tmp/$asset.sha256sum')"; \
+        python3 /usr/local/bin/fetch_artifact.py "$url" "/tmp/$asset"; \
+        python3 /usr/local/bin/fetch_artifact.py "$url.sha256sum" "/tmp/$asset.sha256sum"; \
         expected="$(cut -d ' ' -f 1 "/tmp/$asset.sha256sum")"; \
         printf '%s  %s\n' "$expected" "/tmp/$asset" | sha256sum -c -; \
         install -m 0755 "/tmp/$asset" "/usr/local/bin/$tool"; \
@@ -27,7 +60,9 @@ RUN apt-get update \
 
 # GraphFrames 0.8.3 pour Spark 3.5 / Scala 2.12 ; Hadoop AWS 3.3.4 comme Spark.
 RUN mkdir -p /opt/deps \
-    && python3 -c "from urllib.request import urlretrieve; m='https://repo.maven.apache.org/maven2/'; s='https://repos.spark-packages.org/graphframes/graphframes/0.8.3-spark3.5-s_2.12/'; urlretrieve(s+'graphframes-0.8.3-spark3.5-s_2.12.jar','/opt/deps/graphframes.jar'); urlretrieve(m+'org/apache/hadoop/hadoop-aws/3.3.4/hadoop-aws-3.3.4.jar','/opt/deps/hadoop-aws.jar'); urlretrieve(m+'com/amazonaws/aws-java-sdk-bundle/1.12.262/aws-java-sdk-bundle-1.12.262.jar','/opt/deps/aws-java-sdk-bundle.jar')"
+    && python3 /usr/local/bin/fetch_artifact.py https://repos.spark-packages.org/graphframes/graphframes/0.8.3-spark3.5-s_2.12/graphframes-0.8.3-spark3.5-s_2.12.jar /opt/deps/graphframes.jar \
+    && python3 /usr/local/bin/fetch_artifact.py https://repo1.maven.org/maven2/org/apache/hadoop/hadoop-aws/3.3.4/hadoop-aws-3.3.4.jar /opt/deps/hadoop-aws.jar \
+    && python3 /usr/local/bin/fetch_artifact.py https://repo1.maven.org/maven2/com/amazonaws/aws-java-sdk-bundle/1.12.262/aws-java-sdk-bundle-1.12.262.jar /opt/deps/aws-java-sdk-bundle.jar
 
 # L'import Python de GraphFrames passe par pyspark.ml.
 RUN /opt/venv/bin/pip install --no-cache-dir numpy==1.26.4 pyspark==3.5.6 kafka-python==2.2.15 delta-spark==3.2.0

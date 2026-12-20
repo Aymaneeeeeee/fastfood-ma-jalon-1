@@ -1,4 +1,42 @@
-# FastFood.ma · Jalon 1
+# FastFood.ma · Projet complet — parties 1 à 6
+
+Les deux jalons sont implémentés : batch RDD, SQL, graphes, Kafka Structured Streaming, Silver Parquet, trois types de fenêtres et Gold Delta Lake. L'application comporte six vues, dont Streaming & Gold et Graphes, alimentées par les métriques Spark réelles dans `artifacts/`.
+
+## Streaming — parties 5 et 6
+
+Après le démarrage du cluster décrit ci-dessous, utiliser trois terminaux :
+
+```sh
+# Terminal 1 : producteur réel, ~20 événements/seconde
+docker compose exec jupyter python3 producer.py --mode kafka --bootstrap kafka:9092 --rate 20
+# Terminal 2 : console brute, Bronze, comptes ville/statut, watermark
+docker compose exec jupyter sh run_streaming.sh 5
+# Terminal 3 : Silver puis fenêtres tumbling, sliding et session, Delta Gold
+docker compose exec jupyter sh run_streaming.sh 6
+```
+
+Pour une démonstration rapide, ajouter `--speed 120` au producteur : l'heure des événements accélère et les fenêtres se ferment pendant la démo. Les résultats append arrivent après progression du watermark ; sans nouveaux événements, les dernières fenêtres restent ouvertes. `--seconds 120` sur les scripts streaming permet un arrêt programmé. Après arrêt, inspecter Gold :
+
+```sh
+docker compose exec jupyter sh run_streaming.sh 6 --inspect
+docker compose run --rm mc list
+```
+
+Le dashboard lit `artifacts/partie_5_progress.jsonl`, `partie_6_progress.jsonl`, `partie_6.json` et `partie_4.json`. Il ne fabrique aucune télémétrie et indique quand les mesures manquent. Les vues streaming/graphes ne sont pas filtrées par les filtres de l'historique. `FASTFOOD_LAKE` configure la racine du lac ; `FASTFOOD_KAFKA` le broker ; `FASTFOOD_TOPIC` le topic. Conserver exactement les mêmes checkpoints et paramètres de requête pour reprendre. Ne pas démarrer plusieurs instances de la même requête ni plusieurs écrivains Gold.
+
+### Contrôles complets et reprise
+
+```sh
+# Linux/Java 17/Python 3.11 : test Spark réel, sans dépendre de Kafka/MinIO
+python -m pip install -r requirements-spark-test.txt
+python tests/spark_integration.py
+# Linux + Docker : six parties, arrêt de 2 minutes, reprise, preuves et captures
+bash tools/validate_cluster.sh
+```
+
+Le test d'intégration vérifie les doublons, données tardives, enrichissement, reprise sans double compte, fenêtres et historique Delta. Le script de cluster attend un environnement de démonstration neuf et ne supprime aucun volume. Il génère les preuves dans `artifacts/`, y compris la comparaison des empreintes Silver après reprise. Le workflow **Full six-part cluster validation** offre la même exécution sur GitHub ; ses artifacts restent téléchargeables après échec pour diagnostiquer. Consulter [l'état de validation](docs/validation.md) pour les résultats réellement observés.
+
+Spark suit les offsets dans ses checkpoints ; `kafka-consumer-groups.sh --describe` ne doit pas être considéré comme son registre de reprise. Le dédoublonnage utilise l'API Spark 3.5 `dropDuplicatesWithinWatermark` avec une clé commande/statut afin de borner l'état. Les garanties ne couvrent pas la perte de checkpoint, la rétention Kafka dépassée ou des doublons métier hors horizon. Voir [les explications théoriques](docs/theorie.md).
 
 ## Application et livrables finaux
 

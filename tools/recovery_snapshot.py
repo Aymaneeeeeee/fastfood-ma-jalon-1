@@ -21,5 +21,7 @@ try:
         'unique': silver.select('order_id', 'status').distinct().count(),
         'fingerprint': fingerprint,
         'delivered_cents': silver.filter("status = 'DELIVERED'").agg(F.sum('amount_cents')).first()[0]})
+    offsets = spark.read.text(f'{LAKE}/checkpoints/p6_silver/offsets/*').withColumn('file', F.input_file_name())
+    save_metrics(f'checkpoint_offsets_{args.name}.json', [r.asDict() for r in offsets.collect()])
 finally:
     spark.stop()

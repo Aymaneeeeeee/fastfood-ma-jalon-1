@@ -6,11 +6,12 @@
     "date filters",
     "reset",
     "filtered CSV download",
-    "all navigation views",
+    "all six navigation views",
+    "streaming and graph evidence views",
     "empty results",
     "mobile no overflow",
     "no JavaScript errors",
     "HTTP health and 404"
   ],
-  "screenshots": 6
+  "screenshots": 8
 }

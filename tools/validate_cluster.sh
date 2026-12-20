@@ -38,6 +38,3 @@ docker compose exec -T kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap
 docker compose exec -T kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server kafka:9092 --all-groups --describe > artifacts/consumer_groups_describe.txt 2>&1 || true
 docker compose run --rm -T mc list > artifacts/lake_listing.txt
 python3 tools/check_recovery.py
-python3 -m pip install playwright
-python3 -m playwright install --with-deps chromium
-python3 tools/capture_cluster.py

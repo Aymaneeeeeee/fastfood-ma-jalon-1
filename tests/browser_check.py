@@ -31,6 +31,10 @@ with sync_playwright() as p:
     for name, file in [('quality','03-qualite.png'), ('architecture','04-architecture.png'), ('restaurants','05-restaurants.png')]:
         page.click(f'[data-view={name}]')
         page.screenshot(path=str(OUT / file), full_page=name != 'restaurants')
+    for name, file in [('streaming','07-streaming-gold.png'),('graphs','08-graphes.png')]:
+        page.click(f'[data-view={name}]')
+        page.wait_for_function("!document.querySelector('#content').textContent.includes('Lecture des métriques')")
+        page.screenshot(path=str(OUT / file), full_page=True)
     page.click('[data-view=overview]')
     page.fill('#start', '2099-01-01')
     page.wait_for_selector('.empty')
@@ -44,5 +48,5 @@ with sync_playwright() as p:
     assert page.request.get('http://127.0.0.1:8000/missing').status == 404
     assert page.request.get('http://127.0.0.1:8000/health').status == 200
     browser.close()
-Path('docs/browser-results.json').write_text(json.dumps({'passed': True, 'checks': ['desktop rendering', 'city filter Rabat', 'date filters', 'reset', 'filtered CSV download', 'all navigation views', 'empty results', 'mobile no overflow', 'no JavaScript errors', 'HTTP health and 404'], 'screenshots': 6}, indent=2), encoding='utf-8')
-print('Browser checks passed; six screenshots captured.')
+Path('docs/browser-results.json').write_text(json.dumps({'passed': True, 'checks': ['desktop rendering', 'city filter Rabat', 'date filters', 'reset', 'filtered CSV download', 'all six navigation views', 'streaming and graph evidence views', 'empty results', 'mobile no overflow', 'no JavaScript errors', 'HTTP health and 404'], 'screenshots': 8}, indent=2), encoding='utf-8')
+print('Browser checks passed; eight screenshots captured.')

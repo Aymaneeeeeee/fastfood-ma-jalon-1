@@ -1,8 +1,10 @@
 import json
 import unittest
 from pathlib import Path
+from tempfile import TemporaryDirectory
+from unittest.mock import patch
 
-from dashboard import analyze, cents, load_data
+from dashboard import analyze, cents, load_data, pipeline_status
 
 
 class AnalyticsTests(unittest.TestCase):
@@ -50,6 +52,17 @@ class AnalyticsTests(unittest.TestCase):
     def test_rounding(self):
         self.assertEqual(cents('1.005'), 101)
         self.assertEqual(cents('0.29'), 29)
+
+    def test_pipeline_empty_and_partial_progress(self):
+        with TemporaryDirectory() as folder, patch('dashboard.ARTIFACTS', Path(folder)):
+            self.assertEqual(pipeline_status()['queries'], [])
+            progress = {'query': 'p6_silver', 'batchId': 3, 'numInputRows': 20,
+                        'eventTime': {'watermark': '2026-11-09T12:00:00Z'},
+                        'stateOperators': [{'numRowsDroppedByWatermark': 2}]}
+            Path(folder, 'partie_6_progress.jsonl').write_text(json.dumps(progress)+'\n{"partial":', encoding='utf-8')
+            result = pipeline_status()
+            self.assertEqual(result['queries'][0]['rows'], 20)
+            self.assertEqual(result['queries'][0]['dropped_late'], 2)
 
 
 if __name__ == '__main__':

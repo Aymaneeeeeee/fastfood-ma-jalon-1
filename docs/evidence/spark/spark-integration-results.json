@@ -1,0 +1,329 @@
+{
+  "checkpoint_restart_no_duplicates": true,
+  "late_event_dropped_after_watermark": true,
+  "progress": [
+    {
+      "id": "70ac5fb5-dd2f-49ea-8428-d0bc8d9187c1",
+      "runId": "8c09e935-13f3-4a5f-8eb5-6aed7f4d29eb",
+      "name": null,
+      "timestamp": "2026-12-20T16:27:09.261Z",
+      "batchId": 2,
+      "numInputRows": 2,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 3.7037037037037033,
+      "durationMs": {
+        "addBatch": 394,
+        "commitOffsets": 26,
+        "getBatch": 7,
+        "latestOffset": 30,
+        "queryPlanning": 39,
+        "triggerExecution": 539,
+        "walCommit": 26
+      },
+      "eventTime": {
+        "avg": "2026-11-09T12:02:00.000Z",
+        "max": "2026-11-09T12:03:00.000Z",
+        "min": "2026-11-09T12:01:00.000Z",
+        "watermark": "2026-11-09T11:52:00.000Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "dedupeWithinWatermark",
+          "numRowsTotal": 4,
+          "numRowsUpdated": 1,
+          "allUpdatesTimeMs": 16,
+          "numRowsRemoved": 0,
+          "allRemovalsTimeMs": 0,
+          "commitTimeMs": 84,
+          "memoryUsedBytes": 1896,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 2,
+          "numStateStoreInstances": 2,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 0,
+            "loadedMapCacheMissCount": 2,
+            "numDroppedDuplicateRows": 1,
+            "stateOnCurrentVersionSizeBytes": 1120
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/tmp/tmp6ptrc1vo/incoming]",
+          "startOffset": {
+            "logOffset": 0
+          },
+          "endOffset": {
+            "logOffset": 1
+          },
+          "latestOffset": null,
+          "numInputRows": 2,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 3.7037037037037033
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/tmp/tmp6ptrc1vo/silver]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "70ac5fb5-dd2f-49ea-8428-d0bc8d9187c1",
+      "runId": "8c09e935-13f3-4a5f-8eb5-6aed7f4d29eb",
+      "name": null,
+      "timestamp": "2026-12-20T16:27:09.802Z",
+      "batchId": 3,
+      "numInputRows": 0,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 0.0,
+      "durationMs": {
+        "addBatch": 275,
+        "commitOffsets": 32,
+        "getBatch": 0,
+        "latestOffset": 2,
+        "queryPlanning": 30,
+        "triggerExecution": 368,
+        "walCommit": 26
+      },
+      "eventTime": {
+        "watermark": "2026-11-09T11:53:00.000Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "dedupeWithinWatermark",
+          "numRowsTotal": 4,
+          "numRowsUpdated": 0,
+          "allUpdatesTimeMs": 12,
+          "numRowsRemoved": 0,
+          "allRemovalsTimeMs": 0,
+          "commitTimeMs": 83,
+          "memoryUsedBytes": 1960,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 2,
+          "numStateStoreInstances": 2,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 2,
+            "loadedMapCacheMissCount": 2,
+            "numDroppedDuplicateRows": 0,
+            "stateOnCurrentVersionSizeBytes": 1120
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/tmp/tmp6ptrc1vo/incoming]",
+          "startOffset": {
+            "logOffset": 1
+          },
+          "endOffset": {
+            "logOffset": 1
+          },
+          "latestOffset": null,
+          "numInputRows": 0,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 0.0
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/tmp/tmp6ptrc1vo/silver]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "70ac5fb5-dd2f-49ea-8428-d0bc8d9187c1",
+      "runId": "8c09e935-13f3-4a5f-8eb5-6aed7f4d29eb",
+      "name": null,
+      "timestamp": "2026-12-20T16:27:10.558Z",
+      "batchId": 4,
+      "numInputRows": 1,
+      "inputRowsPerSecond": 66.66666666666667,
+      "processedRowsPerSecond": 2.044989775051125,
+      "durationMs": {
+        "addBatch": 339,
+        "commitOffsets": 34,
+        "getBatch": 11,
+        "latestOffset": 39,
+        "queryPlanning": 31,
+        "triggerExecution": 489,
+        "walCommit": 33
+      },
+      "eventTime": {
+        "avg": "2026-11-09T12:35:00.000Z",
+        "max": "2026-11-09T12:35:00.000Z",
+        "min": "2026-11-09T12:35:00.000Z",
+        "watermark": "2026-11-09T11:53:00.000Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "dedupeWithinWatermark",
+          "numRowsTotal": 5,
+          "numRowsUpdated": 1,
+          "allUpdatesTimeMs": 25,
+          "numRowsRemoved": 0,
+          "allRemovalsTimeMs": 0,
+          "commitTimeMs": 96,
+          "memoryUsedBytes": 2160,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 2,
+          "numStateStoreInstances": 2,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 4,
+            "loadedMapCacheMissCount": 2,
+            "numDroppedDuplicateRows": 0,
+            "stateOnCurrentVersionSizeBytes": 1320
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/tmp/tmp6ptrc1vo/incoming]",
+          "startOffset": {
+            "logOffset": 1
+          },
+          "endOffset": {
+            "logOffset": 2
+          },
+          "latestOffset": null,
+          "numInputRows": 1,
+          "inputRowsPerSecond": 66.66666666666667,
+          "processedRowsPerSecond": 2.044989775051125
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/tmp/tmp6ptrc1vo/silver]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "70ac5fb5-dd2f-49ea-8428-d0bc8d9187c1",
+      "runId": "8c09e935-13f3-4a5f-8eb5-6aed7f4d29eb",
+      "name": null,
+      "timestamp": "2026-12-20T16:27:11.049Z",
+      "batchId": 5,
+      "numInputRows": 0,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 0.0,
+      "durationMs": {
+        "addBatch": 267,
+        "commitOffsets": 26,
+        "getBatch": 0,
+        "latestOffset": 3,
+        "queryPlanning": 26,
+        "triggerExecution": 357,
+        "walCommit": 32
+      },
+      "eventTime": {
+        "watermark": "2026-11-09T12:25:00.000Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "dedupeWithinWatermark",
+          "numRowsTotal": 1,
+          "numRowsUpdated": 0,
+          "allUpdatesTimeMs": 7,
+          "numRowsRemoved": 4,
+          "allRemovalsTimeMs": 12,
+          "commitTimeMs": 65,
+          "memoryUsedBytes": 2064,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 2,
+          "numStateStoreInstances": 2,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 6,
+            "loadedMapCacheMissCount": 2,
+            "numDroppedDuplicateRows": 0,
+            "stateOnCurrentVersionSizeBytes": 496
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/tmp/tmp6ptrc1vo/incoming]",
+          "startOffset": {
+            "logOffset": 2
+          },
+          "endOffset": {
+            "logOffset": 2
+          },
+          "latestOffset": null,
+          "numInputRows": 0,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 0.0
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/tmp/tmp6ptrc1vo/silver]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "70ac5fb5-dd2f-49ea-8428-d0bc8d9187c1",
+      "runId": "8c09e935-13f3-4a5f-8eb5-6aed7f4d29eb",
+      "name": null,
+      "timestamp": "2026-12-20T16:27:11.419Z",
+      "batchId": 6,
+      "numInputRows": 1,
+      "inputRowsPerSecond": 83.33333333333333,
+      "processedRowsPerSecond": 2.314814814814815,
+      "durationMs": {
+        "addBatch": 316,
+        "commitOffsets": 28,
+        "getBatch": 7,
+        "latestOffset": 27,
+        "queryPlanning": 28,
+        "triggerExecution": 432,
+        "walCommit": 24
+      },
+      "eventTime": {
+        "avg": "2026-11-09T12:15:00.000Z",
+        "max": "2026-11-09T12:15:00.000Z",
+        "min": "2026-11-09T12:15:00.000Z",
+        "watermark": "2026-11-09T12:25:00.000Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "dedupeWithinWatermark",
+          "numRowsTotal": 1,
+          "numRowsUpdated": 0,
+          "allUpdatesTimeMs": 2,
+          "numRowsRemoved": 0,
+          "allRemovalsTimeMs": 0,
+          "commitTimeMs": 81,
+          "memoryUsedBytes": 1184,
+          "numRowsDroppedByWatermark": 1,
+          "numShufflePartitions": 2,
+          "numStateStoreInstances": 2,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 8,
+            "loadedMapCacheMissCount": 2,
+            "numDroppedDuplicateRows": 0,
+            "stateOnCurrentVersionSizeBytes": 440
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/tmp/tmp6ptrc1vo/incoming]",
+          "startOffset": {
+            "logOffset": 2
+          },
+          "endOffset": {
+            "logOffset": 3
+          },
+          "latestOffset": null,
+          "numInputRows": 1,
+          "inputRowsPerSecond": 83.33333333333333,
+          "processedRowsPerSecond": 2.314814814814815
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/tmp/tmp6ptrc1vo/silver]",
+        "numOutputRows": -1
+      }
+    }
+  ],
+  "tumbling": true,
+  "sliding": true,
+  "sessions": true,
+  "silver_enrichment": true
+}

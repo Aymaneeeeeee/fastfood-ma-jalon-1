@@ -1,0 +1,9 @@
+## État de validation observé
+
+Les sept tests unitaires locaux et les contrôles Chrome des six vues desktop/mobile passent. Huit captures réelles sont enregistrées. Le test d’intégration Spark sur Linux a réussi dans le workflow GitHub 50650163401 : déduplication, enrichissement, événement tardif, reprise checkpoint, tumbling, sliding, sessions et historique Delta. Il emploie des fichiers comme source et ne constitue donc pas une preuve Kafka/MinIO.
+
+Le workflow 50650163428 a réellement exécuté avec succès les parties 1 à 4 sur le cluster, puis révélé un problème de sélection de l’environnement Python du producteur Kafka, corrigé dans le Dockerfile. Ses résultats batch sont conservés dans docs/evidence/batch. Un nouveau workflow complet est lancé après correction ; son statut final sera ajouté après inspection. Aucun succès de ce second workflow n’est présumé. Docker/WSL est absent de la machine Windows ; les exécutions distribuées passent par le runner Linux GitHub.
+
+Mesures du cluster (premier passage) : médiane du CA RDD 2,064 s ; DataFrame 1,676 s ; SQL 1,250 s. Classification UDF 0,591 s contre when/otherwise 0,255 s après échauffement. Ces résultats portent sur 50 000 événements et un petit cluster ; ils ne constituent pas un benchmark généralisable et l’ordre des exécutions peut favoriser les passages ultérieurs.
+
+GraphFrames : 7 138 sommets, 13 006 arêtes, 41 livraisons hors référentiel exclues ; 16 composantes, plus grande de 3 164 sommets. Les cinq premiers restaurants PageRank sont R-157, R-188, R-013, R-153, R-147 ; le top 5 par fréquence de commandes est R-157, R-188, R-013, R-147, R-012. Les trois premiers coïncident, mais la structure des relations fait entrer R-153 dans PageRank. aggregateMessages et groupBy sont égaux sur tous les restaurants. Les valeurs détaillées et plans sont joints, pas reconstruits à partir de captures.

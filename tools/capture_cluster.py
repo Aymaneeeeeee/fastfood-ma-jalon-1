@@ -29,6 +29,8 @@ with sync_playwright() as p:
                     page.screenshot(path=str(out/('spark-'+part.replace(' ','-')+'-dag.png')),full_page=True)
     for file in ('partie_3_explain.txt','partie_4_graphframes.log','partie_5_console.log','lake_listing.txt','delta_history.log','consumer_groups_describe.txt','recovery_validation.json'):
         path=root/file
+        if not path.exists():
+            continue
         text=path.read_text(errors='replace')
         # Preserve all evidence in source logs; bounded excerpts keep captures readable.
         if file=='partie_5_console.log':

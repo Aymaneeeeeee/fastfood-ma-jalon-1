@@ -1,10 +1,10 @@
-# FastFood.ma — Rapport de projet, Jalon 1
+# FastFood.ma — Pipeline Big Data complet, parties 1 à 6
 
 Aymane Sebbagh · 5SDIA G7 · EMSI · Écosystème Big Data 2 · 2026–2027
 
 ## 1. Objectif et périmètre
 
-Transformer un historique de commandes de restauration au Maroc en indicateurs exploitables : chiffre d’affaires, panier moyen, activité des villes et restaurants, qualité des événements et relations clients–restaurants. Le dépôt couvre le Jalon 1, parties 1 à 4. Les parties streaming ultérieures ne sont pas implémentées comme traitements Spark dans ce jalon.
+Transformer les commandes de restauration au Maroc en indicateurs exploitables : chiffre d’affaires, panier moyen, activité, annulations et relations clients–restaurants. Le dépôt couvre les six parties : cluster, RDD, SQL, graphes, streaming Kafka et production Delta Lake, pour les deux jalons du sujet.
 
 L’application livrée ajoute un observatoire web responsive en français. Elle fonctionne localement sans dépendance externe avec Python. Les scripts Spark restent le moteur distribué prévu pour les exercices RDD, SQL et GraphFrames. Le tableau de bord calcule ses propres agrégats depuis le JSONL local ; il ne lit pas les métriques Spark.
 
@@ -40,18 +40,18 @@ Ces totaux concordent avec livraison/controle_reference.json. Les sommes par jou
 
 La vue d’ensemble présente quatre indicateurs, une courbe journalière, les villes et le top 5 des restaurants. La vue Restaurants affiche le classement complet. La vue Qualité explicite les doublons, les événements uniques et les livraisons hors référentiel. La vue Architecture décrit le pipeline. Les filtres sont partagés entre les vues et l’export CSV, dont la colonne revenue est en centimes de MAD.
 
-Parcours de soutenance : ouvrir la vue d’ensemble, sélectionner Rabat et observer 3 533 livraisons, exporter le CSV filtré, réinitialiser, ouvrir la qualité, puis expliquer l’architecture. Les six captures dans docs/screenshots proviennent du navigateur exécutant réellement l’application, dont une capture mobile de 390 pixels de large.
+Parcours de soutenance : ouvrir la vue d’ensemble, sélectionner Rabat et observer 3 533 livraisons, exporter le CSV filtré, réinitialiser, ouvrir la qualité, puis expliquer l’architecture. Les huit captures dans docs/screenshots proviennent du navigateur exécutant réellement l’application, dont une capture mobile de 390 pixels de large.
 
 ## 6. Validation et limites
 
-Six tests unitaires valident les totaux de référence, les réconciliations, les doublons et restaurants inconnus, le filtre ville, les bornes de date et résultats vides, et l’arrondi monétaire. Le contrôle navigateur valide l’affichage desktop, Rabat, les filtres, la réinitialisation, le CSV filtré, les quatre vues, les résultats vides, l’absence de débordement mobile, l’absence d’erreur JavaScript et les routes health/404. Le code Python des scripts principaux passe la compilation syntaxique. Un workflow GitHub Actions exécute les tests locaux à chaque push et pull request.
+Sept tests unitaires valident les totaux de référence, les réconciliations, les doublons et restaurants inconnus, le filtre ville, les bornes de date et résultats vides, et l’arrondi monétaire. Le contrôle navigateur valide l’affichage desktop, Rabat, les filtres, la réinitialisation, le CSV filtré, les six vues, les résultats vides, l’absence de débordement mobile, l’absence d’erreur JavaScript et les routes health/404. Le code Python des scripts principaux passe la compilation syntaxique. Un workflow GitHub Actions exécute les tests locaux à chaque push et pull request.
 
-Docker n’est pas installé dans l’environnement de validation. Le cluster, les téléchargements des images et dépendances, les jobs Spark et les algorithmes GraphFrames n’ont donc pas été réexécutés. Aucun temps distribué, DAG ou résultat PageRank nouveau n’est présenté comme mesuré. Les captures du tableau de bord ne remplacent pas les preuves d’exécution du cluster.
+Docker n’est pas installé sur la machine Windows. Le workflow GitHub Full six-part cluster validation est prévu pour exécuter le véritable cluster sur Linux et conserver les sorties et captures. Le workflow de tests exécute aussi Spark 3.5.6, Parquet et Delta 3.2.0 dans un test d’intégration. Voir docs/validation.md pour l’état réellement observé ; un test lancé ne constitue pas un test terminé. Les captures de l’application ne remplacent pas les preuves d’exécution du cluster.
 
-Pour terminer la validation distribuée : suivre les commandes Docker du README, vérifier deux Workers ALIVE, le bucket lake et les trois partitions Kafka, exécuter les parties 1 à 4, conserver artifacts/partie_1.json à partie_4.json, le plan SQL et les captures des DAG et interfaces. Un déploiement public demanderait authentification, configuration de secrets, serveur adapté et contrôles d’accès. Les données sont synthétiques et ne permettent pas d’inférer le marché réel.
+La validation distribuée vérifie deux Workers ALIVE, le bucket lake et les trois partitions Kafka, exécute les parties 1 à 6, conserve les métriques, les plans, les progress, les résultats Delta et les preuves de reprise. Un déploiement public demanderait authentification, configuration de secrets, serveur adapté et contrôles d’accès. Les données sont synthétiques et ne permettent pas d’inférer le marché réel.
 
 ## 7. Reproduction et livrables
 
 Lancer python dashboard.py puis ouvrir http://127.0.0.1:8000. Exécuter python -m unittest discover -s tests -v. Installer requirements-dev.txt puis lancer python tests/browser_check.py pendant que le serveur est actif pour recréer les captures. python tools/build_documents.py régénère le rapport PDF et le PowerPoint. Les dépendances de documentation sont séparées de l’application standard Python.
 
-Le dépôt livre les sources, l’historique, les tests, les preuves locales JSON, six captures, le rapport Markdown/PDF et une présentation PowerPoint de soutenance. Le README contient les commandes de l’environnement distribué et les limites de validation.
+Le dépôt livre les sources, l’historique, les tests, les preuves locales JSON, huit captures, le rapport Markdown/PDF et une présentation PowerPoint de soutenance. Le README contient les commandes de l’environnement distribué et les limites de validation.

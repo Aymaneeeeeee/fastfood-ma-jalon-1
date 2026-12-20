@@ -13,6 +13,41 @@ from urllib.parse import parse_qs, urlparse
 
 ROOT = Path(__file__).resolve().parent
 HISTORY = Path(os.environ.get('FASTFOOD_DASHBOARD_HISTORY', ROOT / 'livraison/orders_history.jsonl'))
+ARTIFACTS = Path(os.environ.get('FASTFOOD_ARTIFACTS', ROOT / 'artifacts'))
+
+
+def pipeline_status():
+    result = {'queries': [], 'gold': [], 'history': [], 'graph': None,
+              'source': 'Métriques réelles enregistrées par les scripts Spark'}
+    for name in ('partie_5_progress.jsonl', 'partie_6_progress.jsonl'):
+        path = ARTIFACTS / name
+        if path.exists():
+            latest = {}
+            for line in path.read_text(encoding='utf-8').splitlines():
+                try:
+                    row = json.loads(line)
+                    latest[row['query']] = row
+                except (ValueError, KeyError):
+                    continue  # A concurrently written last line can be incomplete.
+            for query, row in latest.items():
+                result['queries'].append({'name': query, 'batch': row.get('batchId'),
+                    'timestamp': row.get('timestamp'), 'rows': row.get('numInputRows', 0),
+                    'rate': row.get('inputRowsPerSecond', 0), 'watermark': row.get('eventTime', {}).get('watermark'),
+                    'dropped_late': sum(x.get('numRowsDroppedByWatermark', 0) for x in row.get('stateOperators', [])),
+                    'sources': [{k: s.get(k) for k in ('description', 'startOffset', 'endOffset')} for s in row.get('sources', [])]})
+    for filename, fields in [('partie_6.json', ('gold', 'history')), ('partie_4.json', ())]:
+        path = ARTIFACTS / filename
+        if path.exists():
+            try:
+                value = json.loads(path.read_text(encoding='utf-8'))
+                if fields:
+                    for key in fields:
+                        result[key] = value.get(key, [])
+                else:
+                    result['graph'] = value
+            except ValueError:
+                pass
+    return result
 
 
 def cents(value):
@@ -66,7 +101,9 @@ def analyze(events, restaurants, city='', start='', end=''):
 class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         url = urlparse(self.path)
-        if url.path in ('/api/analytics', '/api/export'):
+        if url.path == '/api/pipeline':
+            self.respond(200, json.dumps(pipeline_status(), default=str).encode(), 'application/json; charset=utf-8')
+        elif url.path in ('/api/analytics', '/api/export'):
             query = parse_qs(url.query)
             try:
                 result = analyze(*load_data(), **{k: query.get(k, [''])[0] for k in ('city', 'start', 'end')})
@@ -81,9 +118,9 @@ class Handler(BaseHTTPRequestHandler):
                 self.respond(200, ('\ufeff' + output.getvalue()).encode('utf-8'), 'text/csv; charset=utf-8', True)
             else:
                 self.respond(200, json.dumps(result, ensure_ascii=False).encode(), 'application/json; charset=utf-8')
-        elif url.path in ('/', '/app.js', '/style.css'):
+        elif url.path in ('/', '/app.js', '/pipeline.js', '/style.css'):
             name = 'index.html' if url.path == '/' else url.path[1:]
-            content_type = {'index.html': 'text/html', 'app.js': 'text/javascript', 'style.css': 'text/css'}[name]
+            content_type = {'index.html': 'text/html', 'app.js': 'text/javascript', 'pipeline.js': 'text/javascript', 'style.css': 'text/css'}[name]
             self.respond(200, (ROOT / 'web' / name).read_bytes(), content_type + '; charset=utf-8')
         elif url.path == '/health':
             self.respond(200, b'{"status":"ok"}', 'application/json')

@@ -1,0 +1,157 @@
+26/12/20 16:29:03 INFO SparkContext: Running Spark version 3.5.6
+26/12/20 16:29:03 INFO SparkContext: OS info Linux, 7.0.0-1024-azure, amd64
+26/12/20 16:29:03 INFO SparkContext: Java version 17.0.15
+26/12/20 16:29:03 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/20 16:29:03 INFO ResourceUtils: ==============================================================
+26/12/20 16:29:03 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/20 16:29:03 INFO ResourceUtils: ==============================================================
+26/12/20 16:29:03 INFO SparkContext: Submitted application: FastFood J1 - Partie 3 - DataFrames
+26/12/20 16:29:03 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/20 16:29:03 INFO ResourceProfile: Limiting resource is cpu
+26/12/20 16:29:03 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/20 16:29:03 INFO SecurityManager: Changing view acls to: root
+26/12/20 16:29:03 INFO SecurityManager: Changing modify acls to: root
+26/12/20 16:29:03 INFO SecurityManager: Changing view acls groups to: 
+26/12/20 16:29:03 INFO SecurityManager: Changing modify acls groups to: 
+26/12/20 16:29:03 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/12/20 16:29:03 INFO Utils: Successfully started service 'sparkDriver' on port 46779.
+26/12/20 16:29:03 INFO SparkEnv: Registering MapOutputTracker
+26/12/20 16:29:03 INFO SparkEnv: Registering BlockManagerMaster
+26/12/20 16:29:03 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/20 16:29:03 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/20 16:29:03 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/20 16:29:03 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-b444a697-d8b2-4108-862e-4706689c91a0
+26/12/20 16:29:03 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/12/20 16:29:03 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/20 16:29:03 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/20 16:29:04 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/20 16:29:04 INFO SparkContext: Added JAR /opt/deps/hadoop-aws.jar at spark://jupyter:46779/jars/hadoop-aws.jar with timestamp 1797784143264
+26/12/20 16:29:04 INFO SparkContext: Added JAR /opt/deps/aws-java-sdk-bundle.jar at spark://jupyter:46779/jars/aws-java-sdk-bundle.jar with timestamp 1797784143264
+26/12/20 16:29:04 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+26/12/20 16:29:04 INFO TransportClientFactory: Successfully created connection to spark-master/172.18.0.5:7077 after 23 ms (0 ms spent in bootstraps)
+26/12/20 16:29:04 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261220162904-0002
+26/12/20 16:29:04 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261220162904-0002/0 on worker-20261220162818-spark-worker-1-40067 (spark-worker-1:40067) with 2 core(s)
+26/12/20 16:29:04 INFO StandaloneSchedulerBackend: Granted executor ID app-20261220162904-0002/0 on hostPort spark-worker-1:40067 with 2 core(s), 1024.0 MiB RAM
+26/12/20 16:29:04 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261220162904-0002/1 on worker-20261220162818-spark-worker-2-38377 (spark-worker-2:38377) with 2 core(s)
+26/12/20 16:29:04 INFO StandaloneSchedulerBackend: Granted executor ID app-20261220162904-0002/1 on hostPort spark-worker-2:38377 with 2 core(s), 1024.0 MiB RAM
+26/12/20 16:29:04 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 33805.
+26/12/20 16:29:04 INFO NettyBlockTransferService: Server created on jupyter 0.0.0.0:33805
+26/12/20 16:29:04 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/20 16:29:04 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, jupyter, 33805, None)
+26/12/20 16:29:04 INFO BlockManagerMasterEndpoint: Registering block manager jupyter:33805 with 434.4 MiB RAM, BlockManagerId(driver, jupyter, 33805, None)
+26/12/20 16:29:04 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, jupyter, 33805, None)
+26/12/20 16:29:04 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, jupyter, 33805, None)
+26/12/20 16:29:04 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261220162904-0002/0 is now RUNNING
+26/12/20 16:29:04 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261220162904-0002/1 is now RUNNING
+26/12/20 16:29:04 INFO SingleEventLogFileWriter: Logging events to file:/spark-events/app-20261220162904-0002.inprogress
+26/12/20 16:29:07 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.18.0.6:41296) with ID 0,  ResourceProfileId 0
+26/12/20 16:29:07 INFO BlockManagerMasterEndpoint: Registering block manager spark-worker-1:41937 with 434.4 MiB RAM, BlockManagerId(0, spark-worker-1, 41937, None)
+26/12/20 16:29:07 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.18.0.7:36268) with ID 1,  ResourceProfileId 0
+26/12/20 16:29:07 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 1.0
+26/12/20 16:29:08 INFO BlockManagerMasterEndpoint: Registering block manager spark-worker-2:44913 with 434.4 MiB RAM, BlockManagerId(1, spark-worker-2, 44913, None)
+26/12/20 16:29:10 WARN MetricsConfig: Cannot locate configuration: tried hadoop-metrics2-s3a-file-system.properties,hadoop-metrics2.properties
+P3 CA DataFrame: [8.781, 1.424, 1.676] s ; médiane = 1.676 s
+P3 CA SQL: [1.563, 1.25, 1.075] s ; médiane = 1.250 s
+
+CA par ville (MAD), DataFrame = SQL
+Casablanca | 1001411.50
+Marrakech | 407148.00
+Rabat | 542624.00
+Tanger | 338924.50
+
+EXPLAIN(TRUE) : jointure commandes / restaurants
+== Parsed Logical Plan ==
+'Join UsingJoin(LeftOuter, [restaurant_id])
+:- Project [order_id#0, restaurant_id#1, customer_id#2, city#3, status#4, amount_mad#5, items_count#6, distance_km#7, courier_id#8, event_time#9, cast(round((amount_mad#5 * cast(100 as double)), 0) as bigint) AS amount_cents#33L]
+:  +- Deduplicate [order_id#0, status#4]
+:     +- Relation [order_id#0,restaurant_id#1,customer_id#2,city#3,status#4,amount_mad#5,items_count#6,distance_km#7,courier_id#8,event_time#9] json
++- ResolvedHint (strategy=broadcast)
+   +- Project [restaurant_id#20, name#21, city#22 AS restaurant_city#408, category#23, latitude#24, longitude#25]
+      +- Relation [restaurant_id#20,name#21,city#22,category#23,latitude#24,longitude#25] json
+
+== Analyzed Logical Plan ==
+restaurant_id: string, order_id: string, customer_id: string, city: string, status: string, amount_mad: double, items_count: int, distance_km: double, courier_id: string, event_time: timestamp, amount_cents: bigint, name: string, restaurant_city: string, category: string, latitude: double, longitude: double
+Project [restaurant_id#1, order_id#0, customer_id#2, city#3, status#4, amount_mad#5, items_count#6, distance_km#7, courier_id#8, event_time#9, amount_cents#33L, name#21, restaurant_city#408, category#23, latitude#24, longitude#25]
++- Join LeftOuter, (restaurant_id#1 = restaurant_id#20)
+   :- Project [order_id#0, restaurant_id#1, customer_id#2, city#3, status#4, amount_mad#5, items_count#6, distance_km#7, courier_id#8, event_time#9, cast(round((amount_mad#5 * cast(100 as double)), 0) as bigint) AS amount_cents#33L]
+   :  +- Deduplicate [order_id#0, status#4]
+   :     +- Relation [order_id#0,restaurant_id#1,customer_id#2,city#3,status#4,amount_mad#5,items_count#6,distance_km#7,courier_id#8,event_time#9] json
+   +- ResolvedHint (strategy=broadcast)
+      +- Project [restaurant_id#20, name#21, city#22 AS restaurant_city#408, category#23, latitude#24, longitude#25]
+         +- Relation [restaurant_id#20,name#21,city#22,category#23,latitude#24,longitude#25] json
+
+== Optimized Logical Plan ==
+Project [restaurant_id#433, order_id#0, customer_id#435, city#437, status#4, amount_mad#439, items_count#441, distance_km#443, courier_id#445, event_time#447, amount_cents#33L, name#21, restaurant_city#408, category#23, latitude#24, longitude#25]
++- Join LeftOuter, (restaurant_id#433 = restaurant_id#20), rightHint=(strategy=broadcast)
+   :- Project [order_id#0, restaurant_id#433, customer_id#435, city#437, status#4, amount_mad#439, items_count#441, distance_km#443, courier_id#445, event_time#447, cast(round((amount_mad#439 * 100.0), 0) as bigint) AS amount_cents#33L]
+   :  +- Aggregate [order_id#0, status#4], [order_id#0, first(restaurant_id#1, false) AS restaurant_id#433, first(customer_id#2, false) AS customer_id#435, first(city#3, false) AS city#437, status#4, first(amount_mad#5, false) AS amount_mad#439, first(items_count#6, false) AS items_count#441, first(distance_km#7, false) AS distance_km#443, first(courier_id#8, false) AS courier_id#445, first(event_time#9, false) AS event_time#447]
+   :     +- Relation [order_id#0,restaurant_id#1,customer_id#2,city#3,status#4,amount_mad#5,items_count#6,distance_km#7,courier_id#8,event_time#9] json
+   +- Project [restaurant_id#20, name#21, city#22 AS restaurant_city#408, category#23, latitude#24, longitude#25]
+      +- Filter isnotnull(restaurant_id#20)
+         +- Relation [restaurant_id#20,name#21,city#22,category#23,latitude#24,longitude#25] json
+
+== Physical Plan ==
+AdaptiveSparkPlan isFinalPlan=false
++- Project [restaurant_id#433, order_id#0, customer_id#435, city#437, status#4, amount_mad#439, items_count#441, distance_km#443, courier_id#445, event_time#447, amount_cents#33L, name#21, restaurant_city#408, category#23, latitude#24, longitude#25]
+   +- BroadcastHashJoin [restaurant_id#433], [restaurant_id#20], LeftOuter, BuildRight, false
+      :- Project [order_id#0, restaurant_id#433, customer_id#435, city#437, status#4, amount_mad#439, items_count#441, distance_km#443, courier_id#445, event_time#447, cast(round((amount_mad#439 * 100.0), 0) as bigint) AS amount_cents#33L]
+      :  +- SortAggregate(key=[order_id#0, status#4], functions=[first(restaurant_id#1, false), first(customer_id#2, false), first(city#3, false), first(amount_mad#5, false), first(items_count#6, false), first(distance_km#7, false), first(courier_id#8, false), first(event_time#9, false)], output=[order_id#0, restaurant_id#433, customer_id#435, city#437, status#4, amount_mad#439, items_count#441, distance_km#443, courier_id#445, event_time#447])
+      :     +- Sort [order_id#0 ASC NULLS FIRST, status#4 ASC NULLS FIRST], false, 0
+      :        +- Exchange hashpartitioning(order_id#0, status#4, 4), ENSURE_REQUIREMENTS, [plan_id=787]
+      :           +- SortAggregate(key=[order_id#0, status#4], functions=[partial_first(restaurant_id#1, false), partial_first(customer_id#2, false), partial_first(city#3, false), partial_first(amount_mad#5, false), partial_first(items_count#6, false), partial_first(distance_km#7, false), partial_first(courier_id#8, false), partial_first(event_time#9, false)], output=[order_id#0, status#4, first#464, valueSet#465, first#466, valueSet#467, first#468, valueSet#469, first#470, valueSet#471, first#472, valueSet#473, first#474, valueSet#475, first#476, valueSet#477, first#478, valueSet#479])
+      :              +- Sort [order_id#0 ASC NULLS FIRST, status#4 ASC NULLS FIRST], false, 0
+      :                 +- FileScan json [order_id#0,restaurant_id#1,customer_id#2,city#3,status#4,amount_mad#5,items_count#6,distance_km#7,courier_id#8,event_time#9] Batched: false, DataFilters: [], Format: JSON, Location: InMemoryFileIndex(1 paths)[s3a://lake/bronze/history/orders_history.jsonl], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<order_id:string,restaurant_id:string,customer_id:string,city:string,status:string,amount_m...
+      +- BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, true]),false), [plan_id=792]
+         +- Project [restaurant_id#20, name#21, city#22 AS restaurant_city#408, category#23, latitude#24, longitude#25]
+            +- Filter isnotnull(restaurant_id#20)
+               +- FileScan json [restaurant_id#20,name#21,city#22,category#23,latitude#24,longitude#25] Batched: false, DataFilters: [isnotnull(restaurant_id#20)], Format: JSON, Location: InMemoryFileIndex(1 paths)[file:/work/restaurants.json], PartitionFilters: [], PushedFilters: [IsNotNull(restaurant_id)], ReadSchema: struct<restaurant_id:string,name:string,city:string,category:string,latitude:double,longitude:dou...
+
+
+Ville | Catégorie | CA (MAD)
+Casablanca | Non référencé | 2151.00
+Casablanca | asiatique | 58141.50
+Casablanca | burger | 185784.00
+Casablanca | healthy | 40303.50
+Casablanca | marocain | 189139.50
+Casablanca | patisserie | 26560.00
+Casablanca | pizza | 155626.00
+Casablanca | poulet | 62879.50
+Casablanca | sandwich | 51147.00
+Casablanca | sushi | 141643.00
+Casablanca | tacos | 88036.50
+Marrakech | Non référencé | 1451.00
+Marrakech | asiatique | 20879.00
+Marrakech | burger | 36253.50
+Marrakech | healthy | 28899.00
+Marrakech | marocain | 46838.50
+Marrakech | patisserie | 9366.00
+Marrakech | pizza | 65033.00
+Marrakech | poulet | 66386.50
+Marrakech | sandwich | 23378.50
+Marrakech | sushi | 54375.00
+Marrakech | tacos | 54288.00
+Rabat | Non référencé | 1993.00
+Rabat | asiatique | 65229.00
+Rabat | burger | 110855.50
+Rabat | healthy | 30482.50
+Rabat | marocain | 82707.00
+Rabat | patisserie | 4454.00
+Rabat | pizza | 92360.50
+Rabat | poulet | 34062.50
+Rabat | sandwich | 24581.00
+Rabat | sushi | 33138.50
+Rabat | tacos | 62760.50
+Tanger | Non référencé | 829.50
+Tanger | asiatique | 16852.00
+Tanger | burger | 26004.00
+Tanger | healthy | 27182.50
+Tanger | marocain | 28555.00
+Tanger | patisserie | 10399.50
+Tanger | pizza | 96840.50
+Tanger | poulet | 48772.00
+Tanger | sandwich | 7452.00
+Tanger | sushi | 38645.00
+Tanger | tacos | 37392.50
+P3 distance UDF: [0.591, 0.603, 0.552] s ; médiane = 0.591 s
+P3 distance when: [0.267, 0.255, 0.237] s ; médiane = 0.255 s
+Silver relu : {'DELIVERED': 15354, 'CANCELLED': 1336, 'CREATED': 16693, 'PICKED_UP': 15579}

@@ -30,7 +30,7 @@ with sync_playwright() as p:
                     links.first.click()
                     page.wait_for_function("typeof toggleDagViz === 'function'")
                     page.wait_for_load_state('networkidle')
-                    page.evaluate("if (getComputedStyle(document.querySelector('#dag-viz-graph')).display === 'none') toggleDagViz(true)")
+                    page.evaluate("if (!document.querySelector('.expand-dag-viz-arrow.arrow-open')) toggleDagViz(true)")
                     # The first RDD node may belong to a skipped stage and be
                     # intentionally invisible. Wait for the rendered SVG itself.
                     page.wait_for_selector('#dag-viz-graph svg', state='visible')

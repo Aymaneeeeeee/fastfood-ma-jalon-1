@@ -13,7 +13,7 @@ ARTIFACTS = Path(os.environ.get("FASTFOOD_ARTIFACTS", "artifacts"))
 NEEDED_JARS = ("/opt/deps/hadoop-aws.jar", "/opt/deps/aws-java-sdk-bundle.jar")
 
 
-def session(name, graph=False):
+def session(name, graph=False, delta=False):
     jars = (*NEEDED_JARS, "/opt/deps/graphframes.jar") if graph else NEEDED_JARS
     builder = (
         SparkSession.builder.appName(name)
@@ -37,6 +37,10 @@ def session(name, graph=False):
     )
     if all(Path(jar).is_file() for jar in jars):
         builder = builder.config("spark.jars", ",".join(jars))
+    if delta:
+        builder = (builder.config('spark.sql.extensions', 'io.delta.sql.DeltaSparkSessionExtension')
+                   .config('spark.sql.catalog.spark_catalog', 'org.apache.spark.sql.delta.catalog.DeltaCatalog')
+                   .config('spark.delta.logStore.s3a.impl', 'io.delta.storage.S3SingleDriverLogStore'))
     spark = builder.getOrCreate()
     spark.sparkContext.setLogLevel("WARN")
     return spark

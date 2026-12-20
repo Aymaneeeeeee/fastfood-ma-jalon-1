@@ -29,4 +29,4 @@ RUN mkdir -p /opt/deps \
     && python3 -c "from urllib.request import urlretrieve; m='https://repo.maven.apache.org/maven2/'; s='https://repos.spark-packages.org/graphframes/graphframes/0.8.3-spark3.5-s_2.12/'; urlretrieve(s+'graphframes-0.8.3-spark3.5-s_2.12.jar','/opt/deps/graphframes.jar'); urlretrieve(m+'org/apache/hadoop/hadoop-aws/3.3.4/hadoop-aws-3.3.4.jar','/opt/deps/hadoop-aws.jar'); urlretrieve(m+'com/amazonaws/aws-java-sdk-bundle/1.12.262/aws-java-sdk-bundle-1.12.262.jar','/opt/deps/aws-java-sdk-bundle.jar')"
 
 # L'import Python de GraphFrames passe par pyspark.ml.
-RUN /opt/venv/bin/pip install --no-cache-dir numpy==1.26.4
+RUN /opt/venv/bin/pip install --no-cache-dir numpy==1.26.4 pyspark==3.5.6 kafka-python==2.2.15 delta-spark==3.2.0

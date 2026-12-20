@@ -10,3 +10,25 @@ jobs:
           python-version: '3.12'
       - run: python -m unittest discover -s tests -v
       - run: python -m compileall -q dashboard.py producer.py common.py partie_1_cluster.py partie_2_rdd.py partie_3_dataframes.py partie_4_graphframes.py
+  spark-streaming:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - run: pip install -r requirements-spark-test.txt
+      - run: python tests/spark_integration.py
+        env:
+          SPARK_LOCAL_IP: 127.0.0.1
+          PYSPARK_PYTHON: python
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: spark-streaming-evidence
+          path: docs/spark-integration-results.json

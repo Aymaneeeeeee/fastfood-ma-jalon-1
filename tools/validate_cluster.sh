@@ -17,7 +17,7 @@ done
 python3 -c 'import json; d=json.load(open("artifacts/master.json")); assert sum(w["state"]=="ALIVE" for w in d["workers"])==2'
 docker compose exec -T kafka /opt/kafka/bin/kafka-topics.sh --bootstrap-server kafka:9092 --describe --topic orders > artifacts/topic.txt
 cp livraison/orders_history.jsonl artifacts/orders_history.jsonl
-docker compose run --rm -T mc upload
+docker compose run --rm --no-deps -T mc upload
 for part in partie_1_cluster.py partie_2_rdd.py partie_3_dataframes.py partie_4_graphframes.py; do
   docker compose exec -T jupyter /opt/spark/bin/spark-submit "$part" > "artifacts/${part%.py}.log" 2>&1
 done
@@ -40,5 +40,5 @@ docker compose exec -T jupyter /opt/spark/bin/spark-submit --packages "$packages
 docker compose exec -T jupyter sh run_streaming.sh 6 --inspect > artifacts/delta_history.log 2>&1
 docker compose exec -T kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server kafka:9092 --list > artifacts/consumer_groups.txt
 docker compose exec -T kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server kafka:9092 --all-groups --describe > artifacts/consumer_groups_describe.txt 2>&1 || true
-docker compose run --rm -T mc list > artifacts/lake_listing.txt
+docker compose run --rm --no-deps -T mc list > artifacts/lake_listing.txt
 python3 tools/check_recovery.py

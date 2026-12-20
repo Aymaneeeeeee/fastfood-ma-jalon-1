@@ -1,17 +1,26 @@
 #!/bin/sh
 set -eu
 
+connect() {
+  attempts=0
+  until mc alias set local http://minio:9000 "$MINIO_ROOT_USER" "$MINIO_ROOT_PASSWORD"; do
+    attempts=$((attempts + 1))
+    if [ "$attempts" -ge 30 ]; then return 1; fi
+    sleep 2
+  done
+}
+
 case "${1:-}" in
   init)
-    until mc alias set local http://minio:9000 "$MINIO_ROOT_USER" "$MINIO_ROOT_PASSWORD"; do sleep 2; done
+    connect
     mc mb --ignore-existing local/lake
     ;;
   upload)
-    mc alias set local http://minio:9000 "$MINIO_ROOT_USER" "$MINIO_ROOT_PASSWORD"
+    connect
     mc cp /work/artifacts/orders_history.jsonl local/lake/bronze/history/orders_history.jsonl
     ;;
   list)
-    mc alias set local http://minio:9000 "$MINIO_ROOT_USER" "$MINIO_ROOT_PASSWORD" >/dev/null
+    connect >/dev/null
     mc ls --recursive local/lake/
     ;;
   *)

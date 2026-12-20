@@ -66,10 +66,18 @@ def main():
             # Advance event time and let the watermark propagate before injecting late data.
             batch(3, [event('ADVANCE', 'CREATED', '35')])
             query.processAllAvailable()
-            batch(4, [event('LATE', 'DELIVERED', '15')])
+            batch(4, [event('LATE', 'DELIVERED', '20')])
             query.processAllAvailable()
             assert spark.read.parquet(silver_path).filter("order_id = 'LATE'").count() == 0
             results['late_event_dropped_after_watermark'] = True
+            late_progress = next(p for p in query.recentProgress
+                                 if any(s.get('numRowsDroppedByWatermark', 0) > 0 for s in p.get('stateOperators', [])))
+            results['late_event_example'] = {
+                'event_time': '2026-11-09T12:20:00Z',
+                'max_event_time': '2026-11-09T12:35:00Z',
+                'lateness_minutes': 15,
+                'observed_watermark': late_progress['eventTime']['watermark'],
+                'dropped_rows': sum(s.get('numRowsDroppedByWatermark', 0) for s in late_progress['stateOperators'])}
             results['progress'] = query.recentProgress
         finally:
             query.stop()

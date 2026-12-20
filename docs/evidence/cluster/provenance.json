@@ -1,0 +1,8 @@
+{
+  "run_id": 50655680269,
+  "tested_commit": "d2e337bc9349b6870225830f39ef0270dc04d271",
+  "status": "success",
+  "concurrent_streaming": true,
+  "url": "https://github.com/Aymaneeeeeee/fastfood-ma-jalon-1/actions/runs/50655680269",
+  "scope": "All six parts, concurrent Bronze and production streaming, continuous producer, two-minute consumer pause, recovery and idempotent replay, Delta Gold and rendered Spark UI screenshots"
+}

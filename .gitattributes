@@ -6,3 +6,4 @@ restaurants.json -text
 *.pptx binary
 *.png binary
 *.zip binary
+docs/evidence/** -text -whitespace

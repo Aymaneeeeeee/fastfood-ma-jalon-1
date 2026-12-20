@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "events": 50000,
+  "unique_events": 48962,
+  "delivered": 15354,
+  "revenue_cents": 229010800,
+  "seed": 42
+}

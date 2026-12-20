@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "produced_events": 6085,
+  "bronze_input_events": 6085,
+  "committed_batches": 60,
+  "last_sources": [
+    {
+      "description": "KafkaV2[Subscribe[orders]]",
+      "startOffset": {
+        "orders": {
+          "2": 2009,
+          "1": 2050,
+          "0": 2026
+        }
+      },
+      "endOffset": {
+        "orders": {
+          "2": 2009,
+          "1": 2050,
+          "0": 2026
+        }
+      },
+      "latestOffset": {
+        "orders": {
+          "2": 2009,
+          "1": 2050,
+          "0": 2026
+        }
+      },
+      "numInputRows": 0,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 0.0,
+      "metrics": {
+        "avgOffsetsBehindLatest": "0.0",
+        "maxOffsetsBehindLatest": "0",
+        "minOffsetsBehindLatest": "0"
+      }
+    }
+  ],
+  "scope": "Kafka producer sent count equals inputs of successfully committed native Bronze file-sink batches. Business duplicates remain in Bronze."
+}

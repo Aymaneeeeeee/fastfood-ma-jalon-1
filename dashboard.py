@@ -19,8 +19,16 @@ ARTIFACTS = Path(os.environ.get('FASTFOOD_ARTIFACTS', ROOT / 'artifacts'))
 def pipeline_status():
     result = {'queries': [], 'gold': [], 'history': [], 'graph': None,
               'source': 'Métriques réelles enregistrées par les scripts Spark'}
+    def evidence_path(name):
+        current = ARTIFACTS / name
+        if not current.exists() and ARTIFACTS == ROOT / 'artifacts':
+            for folder in ('cluster', 'batch'):
+                snapshot = ROOT / 'docs' / 'evidence' / folder / name
+                if snapshot.exists():
+                    return snapshot
+        return current
     for name in ('partie_5_progress.jsonl', 'partie_6_progress.jsonl'):
-        path = ARTIFACTS / name
+        path = evidence_path(name)
         if path.exists():
             latest = {}
             for line in path.read_text(encoding='utf-8').splitlines():
@@ -36,7 +44,7 @@ def pipeline_status():
                     'dropped_late': sum(x.get('numRowsDroppedByWatermark', 0) for x in row.get('stateOperators', [])),
                     'sources': [{k: s.get(k) for k in ('description', 'startOffset', 'endOffset')} for s in row.get('sources', [])]})
     for filename, fields in [('partie_6.json', ('gold', 'history')), ('partie_4.json', ())]:
-        path = ARTIFACTS / filename
+        path = evidence_path(filename)
         if path.exists():
             try:
                 value = json.loads(path.read_text(encoding='utf-8'))

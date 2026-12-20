@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "rdd_equals_dataframe_equals_reference": true,
+  "silver_count_equals_reference": true,
+  "graph_revenue_equals_known_deliveries": true
+}

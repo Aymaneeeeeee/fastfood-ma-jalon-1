@@ -2,6 +2,8 @@
 
 Les deux jalons sont implémentés : batch RDD, SQL, graphes, Kafka Structured Streaming, Silver Parquet, trois types de fenêtres et Gold Delta Lake. L'application comporte six vues, dont Streaming & Gold et Graphes, alimentées par les métriques Spark réelles dans `artifacts/`.
 
+Le dépôt conserve son nom historique ; le périmètre actuel couvre le projet complet. Consulter le [parcours de soutenance de dix minutes](docs/demo.md).
+
 ## Streaming — parties 5 et 6
 
 Après le démarrage du cluster décrit ci-dessous, utiliser trois terminaux :
@@ -19,10 +21,14 @@ Pour une démonstration rapide, ajouter `--speed 120` au producteur : l'heure de
 
 ```sh
 docker compose exec jupyter sh run_streaming.sh 6 --inspect
-docker compose run --rm mc list
+docker compose run --rm --no-deps mc list
 ```
 
 Le dashboard lit `artifacts/partie_5_progress.jsonl`, `partie_6_progress.jsonl`, `partie_6.json` et `partie_4.json`. Il ne fabrique aucune télémétrie et indique quand les mesures manquent. Les vues streaming/graphes ne sont pas filtrées par les filtres de l'historique. `FASTFOOD_LAKE` configure la racine du lac ; `FASTFOOD_KAFKA` le broker ; `FASTFOOD_TOPIC` le topic. Conserver exactement les mêmes checkpoints et paramètres de requête pour reprendre. Ne pas démarrer plusieurs instances de la même requête ni plusieurs écrivains Gold.
+
+Chaque application streaming utilise deux cœurs afin que les parties 5 et 6 puissent fonctionner ensemble sur les quatre cœurs du cluster. Sans résultats locaux, l'interface utilise les instantanés réels fournis dans `docs/evidence/cluster` et `docs/evidence/batch`, explicitement présentés comme mesures enregistrées.
+
+Les connecteurs Kafka et Delta sont résolus et inclus dans l'image Jupyter pendant sa construction. Les lancements parallèles ne dépendent donc pas d'un téléchargement Maven partagé au démarrage. Les téléchargements de l'image disposent de retries et de miroirs Maven.
 
 ### Contrôles complets et reprise
 
@@ -53,9 +59,11 @@ Les calculs du dashboard utilisent Python standard sur le JSONL, indépendamment
 | Livrable | Fichier |
 | --- | --- |
 | Rapport français | [PDF](docs/Rapport_FastFood_ma.pdf) · [source Markdown](docs/rapport.md) |
-| Présentation, 12 diapositives | [PowerPoint](docs/Presentation_FastFood_ma.pptx) |
-| Captures réelles desktop / mobile | [6 PNG](docs/screenshots) |
+| Présentation, 15 diapositives | [PowerPoint](docs/Presentation_FastFood_ma.pptx) |
+| Captures réelles desktop / mobile | [9 PNG](docs/screenshots) |
 | Validation navigateur | [Résultats JSON](docs/browser-results.json) |
+| Preuves du pipeline distribué | [Captures](docs/evidence/cluster/screenshots) · [logs et offsets](docs/evidence/cluster) |
+| DAG et stages Spark rendus | [Captures Spark History](docs/evidence/dag/screenshots) · [métadonnées des jobs](docs/evidence/dag/spark_history_jobs.json) |
 
 ![Vue d'ensemble de l'application](docs/screenshots/01-vue-ensemble.png)
 
@@ -66,12 +74,13 @@ python -m unittest discover -s tests -v
 python -m pip install -r requirements-dev.txt
 # Garder python dashboard.py actif dans un autre terminal.
 python tests/browser_check.py
+python tools/update_validation.py
 python tools/build_documents.py
 ```
 
-Le contrôle navigateur utilise Google Chrome installé (`channel=chrome`). Six tests unitaires valident les agrégats, arrondis, doublons, références absentes et filtres. Les tests navigateur vérifient les interactions, l'export, les résultats vides, les erreurs JavaScript et l'absence de débordement sur mobile. GitHub Actions exécute les tests unitaires et la compilation syntaxique des scripts principaux.
+Le contrôle navigateur utilise Google Chrome installé (`channel=chrome`). Sept tests unitaires valident les agrégats, arrondis, doublons, références absentes, filtres et métriques. Les tests navigateur vérifient les interactions, l'export, les résultats vides, les erreurs JavaScript et l'absence de débordement sur mobile. GitHub Actions exécute les tests unitaires, la compilation syntaxique et le test d’intégration Spark/Delta sur Linux.
 
-**Validation effectuée :** contrôles locaux Python et Chrome. Les totaux correspondent au contrôle indépendant fourni : 50 000 événements, 48 962 uniques, 15 354 livraisons et 2 290 108,00 MAD de CA. **Docker est indisponible sur la machine de validation** : les commandes ci-dessous, le cluster et les algorithmes GraphFrames n'ont pas été réexécutés. Les captures de l'application ne remplacent pas les preuves Spark (Workers, DAG, stockage, métriques). Les fichiers anciens `livraison/Rapport_Jalon_1_FastFood.pdf`, l'archive ZIP et `preparer_remise.py` sont conservés comme préparation historique ; utiliser les livrables actuels de `docs/`.
+**Validation effectuée :** contrôles locaux Python/Chrome, test Spark/Delta sur Linux et exécution des parties 1 à 4 sur le cluster Docker GitHub. Les totaux batch concordent : 50 000 événements, 48 962 uniques, 15 354 livraisons et 2 290 108,00 MAD de CA. Voir [validation.md](docs/validation.md) pour le résultat final du pipeline streaming distribué et ses preuves. Les fichiers anciens `livraison/Rapport_Jalon_1_FastFood.pdf`, l'archive ZIP et `preparer_remise.py` sont conservés comme préparation historique ; utiliser les livrables actuels de `docs/`.
 
 ## Environnement Big Data distribué
 
@@ -115,7 +124,7 @@ docker compose exec jupyter /opt/spark/bin/spark-submit partie_1_cluster.py
 ```sh
 docker compose exec jupyter mkdir -p artifacts
 docker compose exec jupyter python3 producer.py --mode file --n 50000 --output artifacts/orders_history.jsonl
-docker compose run --rm mc upload
+docker compose run --rm --no-deps mc upload
 docker compose exec jupyter /opt/spark/bin/spark-submit partie_2_rdd.py
 ```
 
@@ -125,7 +134,7 @@ Les commandes livrées sont dédoublonnées par identifiant avant l'agrégation.
 
 ```sh
 docker compose exec jupyter /opt/spark/bin/spark-submit partie_3_dataframes.py
-docker compose run --rm mc list
+docker compose run --rm --no-deps mc list
 ```
 
 Silver conserve les quatre statuts et une seule ligne par couple `order_id, status`. La jointure externe gauche préserve les événements dont le restaurant est absent du référentiel. Le répertoire Silver est réécrit en Parquet partitionné par ville. Le plan intégral est généré dans `artifacts/partie_3_explain.txt`. Pour le DAG, ouvrir un job de CA DataFrame de la Partie 3 dans Spark History Server.

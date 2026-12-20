@@ -1,0 +1,60 @@
+{
+  "applicationId": "app-20261220172042-0001",
+  "villes": [
+    {
+      "ville": "Casablanca",
+      "livrees": 6772,
+      "ca_centimes": 100141150,
+      "panier_mad": 147.8752953337271
+    },
+    {
+      "ville": "Marrakech",
+      "livrees": 2805,
+      "ca_centimes": 40714800,
+      "panier_mad": 145.15080213903744
+    },
+    {
+      "ville": "Rabat",
+      "livrees": 3533,
+      "ca_centimes": 54262400,
+      "panier_mad": 153.5873195584489
+    },
+    {
+      "ville": "Tanger",
+      "livrees": 2244,
+      "ca_centimes": 33892450,
+      "panier_mad": 151.0358734402852
+    }
+  ],
+  "top_5": [
+    [
+      "R-157",
+      572
+    ],
+    [
+      "R-188",
+      357
+    ],
+    [
+      "R-013",
+      282
+    ],
+    [
+      "R-147",
+      245
+    ],
+    [
+      "R-012",
+      243
+    ]
+  ],
+  "timing_ca": {
+    "secondes": [
+      6.791058878000001,
+      1.5483973919999983,
+      1.400995746999996
+    ],
+    "mediane_s": 1.5483973919999983
+  },
+  "lineage": "(4) PythonRDD[14] at RDD at PythonRDD.scala:53 []\n |  MapPartitionsRDD[13] at mapPartitions at PythonRDD.scala:160 []\n |  ShuffledRDD[12] at partitionBy at NativeMethodAccessorImpl.java:0 []\n +-(4) PairwiseRDD[11] at reduceByKey at /work/partie_2_rdd.py:30 []\n    |  PythonRDD[10] at reduceByKey at /work/partie_2_rdd.py:30 []\n    |  MapPartitionsRDD[9] at mapPartitions at PythonRDD.scala:160 []\n    |  ShuffledRDD[8] at partitionBy at NativeMethodAccessorImpl.java:0 []\n    +-(4) PairwiseRDD[7] at reduceByKey at /work/partie_2_rdd.py:12 []\n       |  PythonRDD[6] at reduceByKey at /work/partie_2_rdd.py:12 []\n       |  s3a://lake/bronze/history/orders_history.jsonl MapPartitionsRDD[1] at textFile at NativeMethodAccessorImpl.java:0 []\n       |  s3a://lake/bronze/history/orders_history.jsonl HadoopRDD[0] at textFile at NativeMethodAccessorImpl.java:0 []"
+}

@@ -1,0 +1,206 @@
+26/12/20 17:22:25 INFO SparkContext: Running Spark version 3.5.6
+26/12/20 17:22:25 INFO SparkContext: OS info Linux, 7.0.0-1024-azure, amd64
+26/12/20 17:22:25 INFO SparkContext: Java version 17.0.15
+26/12/20 17:22:25 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/20 17:22:26 INFO ResourceUtils: ==============================================================
+26/12/20 17:22:26 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/20 17:22:26 INFO ResourceUtils: ==============================================================
+26/12/20 17:22:26 INFO SparkContext: Submitted application: FastFood - Partie 6 - Production
+26/12/20 17:22:26 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/20 17:22:26 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
+26/12/20 17:22:26 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/20 17:22:26 INFO SecurityManager: Changing view acls to: root
+26/12/20 17:22:26 INFO SecurityManager: Changing modify acls to: root
+26/12/20 17:22:26 INFO SecurityManager: Changing view acls groups to: 
+26/12/20 17:22:26 INFO SecurityManager: Changing modify acls groups to: 
+26/12/20 17:22:26 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/12/20 17:22:26 INFO Utils: Successfully started service 'sparkDriver' on port 36373.
+26/12/20 17:22:26 INFO SparkEnv: Registering MapOutputTracker
+26/12/20 17:22:26 INFO SparkEnv: Registering BlockManagerMaster
+26/12/20 17:22:26 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/20 17:22:26 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/20 17:22:26 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/20 17:22:26 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-31ed0a46-8a04-4773-963f-48a7d3ae9fb5
+26/12/20 17:22:26 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/12/20 17:22:26 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/20 17:22:26 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/20 17:22:26 WARN Utils: Service 'SparkUI' could not bind on port 4040. Attempting port 4041.
+26/12/20 17:22:26 INFO Utils: Successfully started service 'SparkUI' on port 4041.
+26/12/20 17:22:26 INFO SparkContext: Added JAR /opt/deps/aws-java-sdk-bundle.jar at spark://jupyter:36373/jars/aws-java-sdk-bundle.jar with timestamp 1797787345882
+26/12/20 17:22:26 INFO SparkContext: Added JAR /opt/deps/com.google.code.findbugs_jsr305-3.0.0.jar at spark://jupyter:36373/jars/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1797787345882
+26/12/20 17:22:26 INFO SparkContext: Added JAR /opt/deps/commons-logging_commons-logging-1.1.3.jar at spark://jupyter:36373/jars/commons-logging_commons-logging-1.1.3.jar with timestamp 1797787345882
+26/12/20 17:22:26 INFO SparkContext: Added JAR /opt/deps/graphframes.jar at spark://jupyter:36373/jars/graphframes.jar with timestamp 1797787345882
+26/12/20 17:22:26 INFO SparkContext: Added JAR /opt/deps/hadoop-aws.jar at spark://jupyter:36373/jars/hadoop-aws.jar with timestamp 1797787345882
+26/12/20 17:22:26 INFO SparkContext: Added JAR /opt/deps/io.delta_delta-spark_2.12-3.2.0.jar at spark://jupyter:36373/jars/io.delta_delta-spark_2.12-3.2.0.jar with timestamp 1797787345882
+26/12/20 17:22:26 INFO SparkContext: Added JAR /opt/deps/io.delta_delta-storage-3.2.0.jar at spark://jupyter:36373/jars/io.delta_delta-storage-3.2.0.jar with timestamp 1797787345882
+26/12/20 17:22:26 INFO SparkContext: Added JAR /opt/deps/org.antlr_antlr4-runtime-4.9.3.jar at spark://jupyter:36373/jars/org.antlr_antlr4-runtime-4.9.3.jar with timestamp 1797787345882
+26/12/20 17:22:26 INFO SparkContext: Added JAR /opt/deps/org.apache.commons_commons-pool2-2.11.1.jar at spark://jupyter:36373/jars/org.apache.commons_commons-pool2-2.11.1.jar with timestamp 1797787345882
+26/12/20 17:22:26 INFO SparkContext: Added JAR /opt/deps/org.apache.hadoop_hadoop-client-api-3.3.4.jar at spark://jupyter:36373/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar with timestamp 1797787345882
+26/12/20 17:22:26 INFO SparkContext: Added JAR /opt/deps/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar at spark://jupyter:36373/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar with timestamp 1797787345882
+26/12/20 17:22:26 INFO SparkContext: Added JAR /opt/deps/org.apache.kafka_kafka-clients-3.4.1.jar at spark://jupyter:36373/jars/org.apache.kafka_kafka-clients-3.4.1.jar with timestamp 1797787345882
+26/12/20 17:22:26 INFO SparkContext: Added JAR /opt/deps/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.6.jar at spark://jupyter:36373/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.6.jar with timestamp 1797787345882
+26/12/20 17:22:26 INFO SparkContext: Added JAR /opt/deps/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.6.jar at spark://jupyter:36373/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.6.jar with timestamp 1797787345882
+26/12/20 17:22:26 INFO SparkContext: Added JAR /opt/deps/org.lz4_lz4-java-1.8.0.jar at spark://jupyter:36373/jars/org.lz4_lz4-java-1.8.0.jar with timestamp 1797787345882
+26/12/20 17:22:26 INFO SparkContext: Added JAR /opt/deps/org.slf4j_slf4j-api-2.0.7.jar at spark://jupyter:36373/jars/org.slf4j_slf4j-api-2.0.7.jar with timestamp 1797787345882
+26/12/20 17:22:26 INFO SparkContext: Added JAR /opt/deps/org.xerial.snappy_snappy-java-1.1.10.5.jar at spark://jupyter:36373/jars/org.xerial.snappy_snappy-java-1.1.10.5.jar with timestamp 1797787345882
+26/12/20 17:22:27 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+26/12/20 17:22:27 INFO TransportClientFactory: Successfully created connection to spark-master/172.18.0.5:7077 after 60 ms (0 ms spent in bootstraps)
+26/12/20 17:22:27 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261220172227-0005
+26/12/20 17:22:27 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261220172227-0005/0 on worker-20261220172020-spark-worker-2-43891 (spark-worker-2:43891) with 2 core(s)
+26/12/20 17:22:27 INFO StandaloneSchedulerBackend: Granted executor ID app-20261220172227-0005/0 on hostPort spark-worker-2:43891 with 2 core(s), 1024.0 MiB RAM
+26/12/20 17:22:27 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 35589.
+26/12/20 17:22:27 INFO NettyBlockTransferService: Server created on jupyter 0.0.0.0:35589
+26/12/20 17:22:27 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/20 17:22:27 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261220172227-0005/0 is now RUNNING
+26/12/20 17:22:27 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, jupyter, 35589, None)
+26/12/20 17:22:27 INFO BlockManagerMasterEndpoint: Registering block manager jupyter:35589 with 434.4 MiB RAM, BlockManagerId(driver, jupyter, 35589, None)
+26/12/20 17:22:27 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, jupyter, 35589, None)
+26/12/20 17:22:27 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, jupyter, 35589, None)
+26/12/20 17:22:27 INFO SingleEventLogFileWriter: Logging events to file:/spark-events/app-20261220172227-0005.inprogress
+26/12/20 17:22:30 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.18.0.7:56646) with ID 0,  ResourceProfileId 0
+26/12/20 17:22:30 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 1.0
+26/12/20 17:22:30 INFO BlockManagerMasterEndpoint: Registering block manager spark-worker-2:45653 with 434.4 MiB RAM, BlockManagerId(0, spark-worker-2, 45653, None)
+26/12/20 17:22:31 WARN MetricsConfig: Cannot locate configuration: tried hadoop-metrics2-s3a-file-system.properties,hadoop-metrics2.properties
+26/12/20 17:22:36 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/12/20 17:22:38 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, auto.offset.reset]' were supplied but are not used yet.
+26/12/20 17:22:41 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/12/20 17:22:41 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/12/20 17:22:42 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/12/20 17:22:56 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 19550 milliseconds
+26/12/20 17:23:07 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 7129 milliseconds
+26/12/20 17:23:07 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 7816 milliseconds
+26/12/20 17:23:13 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 8083 milliseconds
+26/12/20 17:23:13 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6562 milliseconds
+26/12/20 17:23:14 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6763 milliseconds
+26/12/20 17:23:14 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 14752 milliseconds
+26/12/20 17:23:18 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.
+26/12/20 17:23:25 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5336 milliseconds
+26/12/20 17:23:27 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 7352 milliseconds
+26/12/20 17:23:29 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 14411 milliseconds
+26/12/20 17:23:35 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5219 milliseconds
+26/12/20 17:23:40 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5776 milliseconds
+26/12/20 17:23:42 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 7581 milliseconds
+26/12/20 17:23:43 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 14557 milliseconds
+26/12/20 17:23:54 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 10823 milliseconds
+26/12/20 17:23:59 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5455 milliseconds
+26/12/20 17:24:18 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5202 milliseconds
+26/12/20 17:24:23 ERROR DeltaFileFormatWriter: Aborting job 292b1614-6894-4c2b-a562-3cef59597fea.
+java.lang.InterruptedException
+	at java.base/java.util.concurrent.locks.AbstractQueuedSynchronizer.acquireSharedInterruptibly(AbstractQueuedSynchronizer.java:1048)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryAwait(Promise.scala:242)
+	at scala.concurrent.impl.Promise$DefaultPromise.ready(Promise.scala:258)
+	at scala.concurrent.impl.Promise$DefaultPromise.ready(Promise.scala:187)
+	at org.apache.spark.util.ThreadUtils$.awaitReady(ThreadUtils.scala:342)
+	at org.apache.spark.scheduler.DAGScheduler.runJob(DAGScheduler.scala:986)
+	at org.apache.spark.SparkContext.runJob(SparkContext.scala:2393)
+	at org.apache.spark.sql.delta.files.DeltaFileFormatWriter$.$anonfun$executeWrite$1(DeltaFileFormatWriter.scala:263)
+	at org.apache.spark.sql.delta.files.DeltaFileFormatWriter$.writeAndCommit(DeltaFileFormatWriter.scala:295)
+	at org.apache.spark.sql.delta.files.DeltaFileFormatWriter$.executeWrite(DeltaFileFormatWriter.scala:234)
+	at org.apache.spark.sql.delta.files.DeltaFileFormatWriter$.write(DeltaFileFormatWriter.scala:214)
+	at org.apache.spark.sql.delta.files.TransactionalWrite.$anonfun$writeFiles$1(TransactionalWrite.scala:440)
+	at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId$6(SQLExecution.scala:125)
+	at org.apache.spark.sql.execution.SQLExecution$.withSQLConfPropagated(SQLExecution.scala:201)
+	at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId$1(SQLExecution.scala:108)
+	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:900)
+	at org.apache.spark.sql.execution.SQLExecution$.withNewExecutionId(SQLExecution.scala:66)
+	at org.apache.spark.sql.delta.files.TransactionalWrite.writeFiles(TransactionalWrite.scala:398)
+	at org.apache.spark.sql.delta.files.TransactionalWrite.writeFiles$(TransactionalWrite.scala:371)
+	at org.apache.spark.sql.delta.OptimisticTransaction.writeFiles(OptimisticTransaction.scala:147)
+	at org.apache.spark.sql.delta.files.TransactionalWrite.writeFiles(TransactionalWrite.scala:246)
+	at org.apache.spark.sql.delta.files.TransactionalWrite.writeFiles$(TransactionalWrite.scala:242)
+	at org.apache.spark.sql.delta.OptimisticTransaction.writeFiles(OptimisticTransaction.scala:147)
+	at org.apache.spark.sql.delta.files.TransactionalWrite.writeFiles(TransactionalWrite.scala:235)
+	at org.apache.spark.sql.delta.files.TransactionalWrite.writeFiles$(TransactionalWrite.scala:232)
+	at org.apache.spark.sql.delta.OptimisticTransaction.writeFiles(OptimisticTransaction.scala:147)
+	at org.apache.spark.sql.delta.sources.DeltaSink.$anonfun$addBatchWithStatusImpl$4(DeltaSink.scala:139)
+	at org.apache.spark.util.Utils$.timeTakenMs(Utils.scala:552)
+	at org.apache.spark.sql.delta.sources.DeltaSink.addBatchWithStatusImpl(DeltaSink.scala:139)
+	at org.apache.spark.sql.delta.sources.DeltaSink.addBatch(DeltaSink.scala:97)
+	at org.apache.spark.sql.execution.streaming.MicroBatchExecution.$anonfun$runBatch$17(MicroBatchExecution.scala:732)
+	at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId$6(SQLExecution.scala:125)
+	at org.apache.spark.sql.execution.SQLExecution$.withSQLConfPropagated(SQLExecution.scala:201)
+	at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId$1(SQLExecution.scala:108)
+	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:900)
+	at org.apache.spark.sql.execution.SQLExecution$.withNewExecutionId(SQLExecution.scala:66)
+	at org.apache.spark.sql.execution.streaming.MicroBatchExecution.$anonfun$runBatch$16(MicroBatchExecution.scala:729)
+	at org.apache.spark.sql.execution.streaming.ProgressReporter.reportTimeTaken(ProgressReporter.scala:427)
+	at org.apache.spark.sql.execution.streaming.ProgressReporter.reportTimeTaken$(ProgressReporter.scala:425)
+	at org.apache.spark.sql.execution.streaming.StreamExecution.reportTimeTaken(StreamExecution.scala:67)
+	at org.apache.spark.sql.execution.streaming.MicroBatchExecution.runBatch(MicroBatchExecution.scala:729)
+	at org.apache.spark.sql.execution.streaming.MicroBatchExecution.$anonfun$runActivatedStream$2(MicroBatchExecution.scala:286)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+	at org.apache.spark.sql.execution.streaming.ProgressReporter.reportTimeTaken(ProgressReporter.scala:427)
+	at org.apache.spark.sql.execution.streaming.ProgressReporter.reportTimeTaken$(ProgressReporter.scala:425)
+	at org.apache.spark.sql.execution.streaming.StreamExecution.reportTimeTaken(StreamExecution.scala:67)
+	at org.apache.spark.sql.execution.streaming.MicroBatchExecution.$anonfun$runActivatedStream$1(MicroBatchExecution.scala:249)
+	at org.apache.spark.sql.execution.streaming.ProcessingTimeExecutor.execute(TriggerExecutor.scala:67)
+	at org.apache.spark.sql.execution.streaming.MicroBatchExecution.runActivatedStream(MicroBatchExecution.scala:239)
+	at org.apache.spark.sql.execution.streaming.StreamExecution.$anonfun$runStream$1(StreamExecution.scala:311)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:900)
+	at org.apache.spark.sql.execution.streaming.StreamExecution.org$apache$spark$sql$execution$streaming$StreamExecution$$runStream(StreamExecution.scala:289)
+	at org.apache.spark.sql.execution.streaming.StreamExecution$$anon$1.$anonfun$run$1(StreamExecution.scala:211)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+	at org.apache.spark.JobArtifactSet$.withActiveJobArtifactState(JobArtifactSet.scala:94)
+	at org.apache.spark.sql.execution.streaming.StreamExecution$$anon$1.run(StreamExecution.scala:211)
+26/12/20 17:24:23 WARN TaskSetManager: Lost task 3.0 in stage 192.0 (TID 1057) (spark-worker-2 executor 0): TaskKilled (Stage cancelled: Job 111 cancelled part of cancelled job group b823c958-0c31-446b-af6f-eb5f658b4fb2)
++----------+-------------------+-------------------+---------+-------+-----------+
+|city      |window_start       |window_end         |commandes|livrees|ca_centimes|
++----------+-------------------+-------------------+---------+-------+-----------+
+|Casablanca|2026-12-20 17:10:00|2026-12-20 17:20:00|0        |0      |0          |
+|Marrakech |2026-12-20 17:10:00|2026-12-20 17:20:00|0        |1      |14050      |
+|Casablanca|2026-12-20 17:20:00|2026-12-20 17:30:00|10       |9      |176700     |
+|Marrakech |2026-12-20 17:20:00|2026-12-20 17:30:00|2        |4      |45700      |
+|Rabat     |2026-12-20 17:20:00|2026-12-20 17:30:00|5        |6      |65850      |
+|Tanger    |2026-12-20 17:20:00|2026-12-20 17:30:00|7        |4      |75800      |
+|Casablanca|2026-12-20 17:30:00|2026-12-20 17:40:00|15       |23     |379250     |
+|Marrakech |2026-12-20 17:30:00|2026-12-20 17:40:00|2        |6      |82550      |
+|Rabat     |2026-12-20 17:30:00|2026-12-20 17:40:00|9        |7      |93900      |
+|Tanger    |2026-12-20 17:30:00|2026-12-20 17:40:00|7        |5      |59350      |
+|Casablanca|2026-12-20 17:40:00|2026-12-20 17:50:00|18       |14     |185700     |
+|Marrakech |2026-12-20 17:40:00|2026-12-20 17:50:00|6        |5      |82150      |
+|Rabat     |2026-12-20 17:40:00|2026-12-20 17:50:00|9        |7      |125050     |
+|Tanger    |2026-12-20 17:40:00|2026-12-20 17:50:00|4        |2      |23600      |
+|Casablanca|2026-12-20 17:50:00|2026-12-20 18:00:00|21       |14     |239550     |
+|Marrakech |2026-12-20 17:50:00|2026-12-20 18:00:00|5        |5      |56850      |
+|Rabat     |2026-12-20 17:50:00|2026-12-20 18:00:00|6        |7      |85150      |
+|Tanger    |2026-12-20 17:50:00|2026-12-20 18:00:00|6        |8      |111300     |
+|Casablanca|2026-12-20 18:00:00|2026-12-20 18:10:00|16       |17     |280950     |
+|Marrakech |2026-12-20 18:00:00|2026-12-20 18:10:00|4        |3      |35650      |
+|Rabat     |2026-12-20 18:00:00|2026-12-20 18:10:00|5        |13     |204650     |
+|Tanger    |2026-12-20 18:00:00|2026-12-20 18:10:00|11       |6      |48750      |
+|Casablanca|2026-12-20 18:10:00|2026-12-20 18:20:00|17       |22     |261800     |
+|Marrakech |2026-12-20 18:10:00|2026-12-20 18:20:00|7        |4      |34100      |
+|Rabat     |2026-12-20 18:10:00|2026-12-20 18:20:00|7        |11     |152850     |
+|Tanger    |2026-12-20 18:10:00|2026-12-20 18:20:00|7        |3      |74950      |
+|Casablanca|2026-12-20 18:20:00|2026-12-20 18:30:00|12       |12     |257850     |
+|Marrakech |2026-12-20 18:20:00|2026-12-20 18:30:00|6        |5      |106900     |
+|Rabat     |2026-12-20 18:20:00|2026-12-20 18:30:00|7        |4      |39750      |
+|Tanger    |2026-12-20 18:20:00|2026-12-20 18:30:00|3        |6      |103600     |
+|Casablanca|2026-12-20 18:30:00|2026-12-20 18:40:00|15       |9      |155050     |
+|Marrakech |2026-12-20 18:30:00|2026-12-20 18:40:00|4        |3      |28500      |
+|Rabat     |2026-12-20 18:30:00|2026-12-20 18:40:00|6        |4      |56700      |
+|Tanger    |2026-12-20 18:30:00|2026-12-20 18:40:00|6        |7      |78350      |
+|Casablanca|2026-12-20 18:40:00|2026-12-20 18:50:00|11       |14     |190150     |
+|Marrakech |2026-12-20 18:40:00|2026-12-20 18:50:00|4        |6      |61500      |
+|Rabat     |2026-12-20 18:40:00|2026-12-20 18:50:00|7        |5      |59400      |
+|Tanger    |2026-12-20 18:40:00|2026-12-20 18:50:00|4        |7      |77950      |
+|Casablanca|2026-12-20 18:50:00|2026-12-20 19:00:00|11       |14     |200450     |
+|Marrakech |2026-12-20 18:50:00|2026-12-20 19:00:00|2        |4      |81750      |
++----------+-------------------+-------------------+---------+-------+-----------+
+only showing top 40 rows
+
++-------+-------------------+------+--------+----------------+-------------------------------------------------------------------------------------+----+--------+---------+-----------+--------------+-------------+---------------------------------------------------------------------------------------+------------+-----------------------------------+
+|version|timestamp          |userId|userName|operation       |operationParameters                                                                  |job |notebook|clusterId|readVersion|isolationLevel|isBlindAppend|operationMetrics                                                                       |userMetadata|engineInfo                         |
++-------+-------------------+------+--------+----------------+-------------------------------------------------------------------------------------+----+--------+---------+-----------+--------------+-------------+---------------------------------------------------------------------------------------+------------+-----------------------------------+
+|8      |2026-12-20 17:24:18|NULL  |NULL    |STREAMING UPDATE|{outputMode -> Append, queryId -> 6738b501-6578-4d57-9935-425f340e94cc, epochId -> 8}|NULL|NULL    |NULL     |7          |Serializable  |true         |{numRemovedFiles -> 0, numOutputRows -> 4, numOutputBytes -> 5653, numAddedFiles -> 3} |NULL        |Apache-Spark/3.5.6 Delta-Lake/3.2.0|
+|7      |2026-12-20 17:24:13|NULL  |NULL    |STREAMING UPDATE|{outputMode -> Append, queryId -> 6738b501-6578-4d57-9935-425f340e94cc, epochId -> 7}|NULL|NULL    |NULL     |6          |Serializable  |true         |{numRemovedFiles -> 0, numOutputRows -> 4, numOutputBytes -> 6399, numAddedFiles -> 3} |NULL        |Apache-Spark/3.5.6 Delta-Lake/3.2.0|
+|6      |2026-12-20 17:24:09|NULL  |NULL    |STREAMING UPDATE|{outputMode -> Append, queryId -> 6738b501-6578-4d57-9935-425f340e94cc, epochId -> 6}|NULL|NULL    |NULL     |5          |Serializable  |true         |{numRemovedFiles -> 0, numOutputRows -> 4, numOutputBytes -> 7493, numAddedFiles -> 4} |NULL        |Apache-Spark/3.5.6 Delta-Lake/3.2.0|
+|5      |2026-12-20 17:24:04|NULL  |NULL    |STREAMING UPDATE|{outputMode -> Append, queryId -> 6738b501-6578-4d57-9935-425f340e94cc, epochId -> 5}|NULL|NULL    |NULL     |4          |Serializable  |true         |{numRemovedFiles -> 0, numOutputRows -> 12, numOutputBytes -> 7556, numAddedFiles -> 4}|NULL        |Apache-Spark/3.5.6 Delta-Lake/3.2.0|
+|4      |2026-12-20 17:23:59|NULL  |NULL    |STREAMING UPDATE|{outputMode -> Append, queryId -> 6738b501-6578-4d57-9935-425f340e94cc, epochId -> 4}|NULL|NULL    |NULL     |3          |Serializable  |true         |{numRemovedFiles -> 0, numOutputRows -> 12, numOutputBytes -> 7595, numAddedFiles -> 4}|NULL        |Apache-Spark/3.5.6 Delta-Lake/3.2.0|
+|3      |2026-12-20 17:23:52|NULL  |NULL    |STREAMING UPDATE|{outputMode -> Append, queryId -> 6738b501-6578-4d57-9935-425f340e94cc, epochId -> 3}|NULL|NULL    |NULL     |2          |Serializable  |true         |{numRemovedFiles -> 0, numOutputRows -> 12, numOutputBytes -> 7591, numAddedFiles -> 4}|NULL        |Apache-Spark/3.5.6 Delta-Lake/3.2.0|
+|2      |2026-12-20 17:23:42|NULL  |NULL    |STREAMING UPDATE|{outputMode -> Append, queryId -> 6738b501-6578-4d57-9935-425f340e94cc, epochId -> 2}|NULL|NULL    |NULL     |1          |Serializable  |true         |{numRemovedFiles -> 0, numOutputRows -> 4, numOutputBytes -> 5640, numAddedFiles -> 3} |NULL        |Apache-Spark/3.5.6 Delta-Lake/3.2.0|
+|1      |2026-12-20 17:23:27|NULL  |NULL    |STREAMING UPDATE|{outputMode -> Append, queryId -> 6738b501-6578-4d57-9935-425f340e94cc, epochId -> 1}|NULL|NULL    |NULL     |0          |Serializable  |true         |{numRemovedFiles -> 0, numOutputRows -> 26, numOutputBytes -> 8073, numAddedFiles -> 4}|NULL        |Apache-Spark/3.5.6 Delta-Lake/3.2.0|
+|0      |2026-12-20 17:23:11|NULL  |NULL    |STREAMING UPDATE|{outputMode -> Append, queryId -> 6738b501-6578-4d57-9935-425f340e94cc, epochId -> 0}|NULL|NULL    |NULL     |NULL       |Serializable  |true         |{numRemovedFiles -> 0, numOutputRows -> 0, numOutputBytes -> 747, numAddedFiles -> 0}  |NULL        |Apache-Spark/3.5.6 Delta-Lake/3.2.0|
++-------+-------------------+------+--------+----------------+-------------------------------------------------------------------------------------+----+--------+---------+-----------+--------------+-------------+---------------------------------------------------------------------------------------+------------+-----------------------------------+
+

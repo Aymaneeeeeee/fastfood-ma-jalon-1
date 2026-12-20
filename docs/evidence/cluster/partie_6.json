@@ -1,0 +1,2222 @@
+{
+  "gold": [
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 17:10:00",
+      "window_end": "2026-12-20 17:20:00",
+      "commandes": 0,
+      "livrees": 0,
+      "ca_centimes": 0
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 17:10:00",
+      "window_end": "2026-12-20 17:20:00",
+      "commandes": 0,
+      "livrees": 1,
+      "ca_centimes": 14050
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 17:20:00",
+      "window_end": "2026-12-20 17:30:00",
+      "commandes": 10,
+      "livrees": 9,
+      "ca_centimes": 176700
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 17:20:00",
+      "window_end": "2026-12-20 17:30:00",
+      "commandes": 2,
+      "livrees": 4,
+      "ca_centimes": 45700
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 17:20:00",
+      "window_end": "2026-12-20 17:30:00",
+      "commandes": 5,
+      "livrees": 6,
+      "ca_centimes": 65850
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 17:20:00",
+      "window_end": "2026-12-20 17:30:00",
+      "commandes": 7,
+      "livrees": 4,
+      "ca_centimes": 75800
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 17:30:00",
+      "window_end": "2026-12-20 17:40:00",
+      "commandes": 15,
+      "livrees": 23,
+      "ca_centimes": 379250
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 17:30:00",
+      "window_end": "2026-12-20 17:40:00",
+      "commandes": 2,
+      "livrees": 6,
+      "ca_centimes": 82550
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 17:30:00",
+      "window_end": "2026-12-20 17:40:00",
+      "commandes": 9,
+      "livrees": 7,
+      "ca_centimes": 93900
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 17:30:00",
+      "window_end": "2026-12-20 17:40:00",
+      "commandes": 7,
+      "livrees": 5,
+      "ca_centimes": 59350
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 17:40:00",
+      "window_end": "2026-12-20 17:50:00",
+      "commandes": 18,
+      "livrees": 14,
+      "ca_centimes": 185700
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 17:40:00",
+      "window_end": "2026-12-20 17:50:00",
+      "commandes": 6,
+      "livrees": 5,
+      "ca_centimes": 82150
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 17:40:00",
+      "window_end": "2026-12-20 17:50:00",
+      "commandes": 9,
+      "livrees": 7,
+      "ca_centimes": 125050
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 17:40:00",
+      "window_end": "2026-12-20 17:50:00",
+      "commandes": 4,
+      "livrees": 2,
+      "ca_centimes": 23600
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 17:50:00",
+      "window_end": "2026-12-20 18:00:00",
+      "commandes": 21,
+      "livrees": 14,
+      "ca_centimes": 239550
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 17:50:00",
+      "window_end": "2026-12-20 18:00:00",
+      "commandes": 5,
+      "livrees": 5,
+      "ca_centimes": 56850
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 17:50:00",
+      "window_end": "2026-12-20 18:00:00",
+      "commandes": 6,
+      "livrees": 7,
+      "ca_centimes": 85150
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 17:50:00",
+      "window_end": "2026-12-20 18:00:00",
+      "commandes": 6,
+      "livrees": 8,
+      "ca_centimes": 111300
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 18:00:00",
+      "window_end": "2026-12-20 18:10:00",
+      "commandes": 16,
+      "livrees": 17,
+      "ca_centimes": 280950
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 18:00:00",
+      "window_end": "2026-12-20 18:10:00",
+      "commandes": 4,
+      "livrees": 3,
+      "ca_centimes": 35650
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 18:00:00",
+      "window_end": "2026-12-20 18:10:00",
+      "commandes": 5,
+      "livrees": 13,
+      "ca_centimes": 204650
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 18:00:00",
+      "window_end": "2026-12-20 18:10:00",
+      "commandes": 11,
+      "livrees": 6,
+      "ca_centimes": 48750
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 18:10:00",
+      "window_end": "2026-12-20 18:20:00",
+      "commandes": 17,
+      "livrees": 22,
+      "ca_centimes": 261800
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 18:10:00",
+      "window_end": "2026-12-20 18:20:00",
+      "commandes": 7,
+      "livrees": 4,
+      "ca_centimes": 34100
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 18:10:00",
+      "window_end": "2026-12-20 18:20:00",
+      "commandes": 7,
+      "livrees": 11,
+      "ca_centimes": 152850
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 18:10:00",
+      "window_end": "2026-12-20 18:20:00",
+      "commandes": 7,
+      "livrees": 3,
+      "ca_centimes": 74950
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 18:20:00",
+      "window_end": "2026-12-20 18:30:00",
+      "commandes": 12,
+      "livrees": 12,
+      "ca_centimes": 257850
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 18:20:00",
+      "window_end": "2026-12-20 18:30:00",
+      "commandes": 6,
+      "livrees": 5,
+      "ca_centimes": 106900
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 18:20:00",
+      "window_end": "2026-12-20 18:30:00",
+      "commandes": 7,
+      "livrees": 4,
+      "ca_centimes": 39750
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 18:20:00",
+      "window_end": "2026-12-20 18:30:00",
+      "commandes": 3,
+      "livrees": 6,
+      "ca_centimes": 103600
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 18:30:00",
+      "window_end": "2026-12-20 18:40:00",
+      "commandes": 15,
+      "livrees": 9,
+      "ca_centimes": 155050
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 18:30:00",
+      "window_end": "2026-12-20 18:40:00",
+      "commandes": 4,
+      "livrees": 3,
+      "ca_centimes": 28500
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 18:30:00",
+      "window_end": "2026-12-20 18:40:00",
+      "commandes": 6,
+      "livrees": 4,
+      "ca_centimes": 56700
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 18:30:00",
+      "window_end": "2026-12-20 18:40:00",
+      "commandes": 6,
+      "livrees": 7,
+      "ca_centimes": 78350
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 18:40:00",
+      "window_end": "2026-12-20 18:50:00",
+      "commandes": 11,
+      "livrees": 14,
+      "ca_centimes": 190150
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 18:40:00",
+      "window_end": "2026-12-20 18:50:00",
+      "commandes": 4,
+      "livrees": 6,
+      "ca_centimes": 61500
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 18:40:00",
+      "window_end": "2026-12-20 18:50:00",
+      "commandes": 7,
+      "livrees": 5,
+      "ca_centimes": 59400
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 18:40:00",
+      "window_end": "2026-12-20 18:50:00",
+      "commandes": 4,
+      "livrees": 7,
+      "ca_centimes": 77950
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 18:50:00",
+      "window_end": "2026-12-20 19:00:00",
+      "commandes": 11,
+      "livrees": 14,
+      "ca_centimes": 200450
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 18:50:00",
+      "window_end": "2026-12-20 19:00:00",
+      "commandes": 2,
+      "livrees": 4,
+      "ca_centimes": 81750
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 18:50:00",
+      "window_end": "2026-12-20 19:00:00",
+      "commandes": 6,
+      "livrees": 6,
+      "ca_centimes": 92550
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 18:50:00",
+      "window_end": "2026-12-20 19:00:00",
+      "commandes": 3,
+      "livrees": 5,
+      "ca_centimes": 97200
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 19:00:00",
+      "window_end": "2026-12-20 19:10:00",
+      "commandes": 13,
+      "livrees": 18,
+      "ca_centimes": 279750
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 19:00:00",
+      "window_end": "2026-12-20 19:10:00",
+      "commandes": 5,
+      "livrees": 4,
+      "ca_centimes": 39950
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 19:00:00",
+      "window_end": "2026-12-20 19:10:00",
+      "commandes": 7,
+      "livrees": 7,
+      "ca_centimes": 105150
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 19:00:00",
+      "window_end": "2026-12-20 19:10:00",
+      "commandes": 4,
+      "livrees": 4,
+      "ca_centimes": 76500
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 19:10:00",
+      "window_end": "2026-12-20 19:20:00",
+      "commandes": 18,
+      "livrees": 8,
+      "ca_centimes": 151550
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 19:10:00",
+      "window_end": "2026-12-20 19:20:00",
+      "commandes": 10,
+      "livrees": 4,
+      "ca_centimes": 56100
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 19:10:00",
+      "window_end": "2026-12-20 19:20:00",
+      "commandes": 13,
+      "livrees": 7,
+      "ca_centimes": 80450
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 19:10:00",
+      "window_end": "2026-12-20 19:20:00",
+      "commandes": 4,
+      "livrees": 3,
+      "ca_centimes": 50500
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 19:20:00",
+      "window_end": "2026-12-20 19:30:00",
+      "commandes": 13,
+      "livrees": 12,
+      "ca_centimes": 152850
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 19:20:00",
+      "window_end": "2026-12-20 19:30:00",
+      "commandes": 2,
+      "livrees": 4,
+      "ca_centimes": 62050
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 19:20:00",
+      "window_end": "2026-12-20 19:30:00",
+      "commandes": 11,
+      "livrees": 3,
+      "ca_centimes": 37600
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 19:20:00",
+      "window_end": "2026-12-20 19:30:00",
+      "commandes": 5,
+      "livrees": 4,
+      "ca_centimes": 34500
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 19:30:00",
+      "window_end": "2026-12-20 19:40:00",
+      "commandes": 10,
+      "livrees": 7,
+      "ca_centimes": 83150
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 19:30:00",
+      "window_end": "2026-12-20 19:40:00",
+      "commandes": 2,
+      "livrees": 4,
+      "ca_centimes": 77400
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 19:30:00",
+      "window_end": "2026-12-20 19:40:00",
+      "commandes": 9,
+      "livrees": 10,
+      "ca_centimes": 106150
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 19:30:00",
+      "window_end": "2026-12-20 19:40:00",
+      "commandes": 5,
+      "livrees": 2,
+      "ca_centimes": 22050
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 19:40:00",
+      "window_end": "2026-12-20 19:50:00",
+      "commandes": 20,
+      "livrees": 11,
+      "ca_centimes": 169050
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 19:40:00",
+      "window_end": "2026-12-20 19:50:00",
+      "commandes": 4,
+      "livrees": 3,
+      "ca_centimes": 14900
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 19:40:00",
+      "window_end": "2026-12-20 19:50:00",
+      "commandes": 9,
+      "livrees": 6,
+      "ca_centimes": 90150
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 19:40:00",
+      "window_end": "2026-12-20 19:50:00",
+      "commandes": 7,
+      "livrees": 3,
+      "ca_centimes": 45850
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 19:50:00",
+      "window_end": "2026-12-20 20:00:00",
+      "commandes": 14,
+      "livrees": 11,
+      "ca_centimes": 133000
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 19:50:00",
+      "window_end": "2026-12-20 20:00:00",
+      "commandes": 5,
+      "livrees": 5,
+      "ca_centimes": 79050
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 19:50:00",
+      "window_end": "2026-12-20 20:00:00",
+      "commandes": 9,
+      "livrees": 9,
+      "ca_centimes": 146300
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 19:50:00",
+      "window_end": "2026-12-20 20:00:00",
+      "commandes": 5,
+      "livrees": 5,
+      "ca_centimes": 88350
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 20:00:00",
+      "window_end": "2026-12-20 20:10:00",
+      "commandes": 15,
+      "livrees": 13,
+      "ca_centimes": 229700
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 20:00:00",
+      "window_end": "2026-12-20 20:10:00",
+      "commandes": 8,
+      "livrees": 3,
+      "ca_centimes": 21500
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 20:00:00",
+      "window_end": "2026-12-20 20:10:00",
+      "commandes": 10,
+      "livrees": 6,
+      "ca_centimes": 108250
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 20:00:00",
+      "window_end": "2026-12-20 20:10:00",
+      "commandes": 5,
+      "livrees": 2,
+      "ca_centimes": 24850
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 20:10:00",
+      "window_end": "2026-12-20 20:20:00",
+      "commandes": 13,
+      "livrees": 9,
+      "ca_centimes": 169200
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 20:10:00",
+      "window_end": "2026-12-20 20:20:00",
+      "commandes": 5,
+      "livrees": 2,
+      "ca_centimes": 47750
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 20:10:00",
+      "window_end": "2026-12-20 20:20:00",
+      "commandes": 5,
+      "livrees": 8,
+      "ca_centimes": 145950
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 20:10:00",
+      "window_end": "2026-12-20 20:20:00",
+      "commandes": 2,
+      "livrees": 3,
+      "ca_centimes": 25750
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 20:20:00",
+      "window_end": "2026-12-20 20:30:00",
+      "commandes": 9,
+      "livrees": 18,
+      "ca_centimes": 291100
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 20:20:00",
+      "window_end": "2026-12-20 20:30:00",
+      "commandes": 8,
+      "livrees": 4,
+      "ca_centimes": 40050
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 20:20:00",
+      "window_end": "2026-12-20 20:30:00",
+      "commandes": 7,
+      "livrees": 10,
+      "ca_centimes": 136850
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 20:20:00",
+      "window_end": "2026-12-20 20:30:00",
+      "commandes": 6,
+      "livrees": 8,
+      "ca_centimes": 103300
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 20:30:00",
+      "window_end": "2026-12-20 20:40:00",
+      "commandes": 16,
+      "livrees": 10,
+      "ca_centimes": 129250
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 20:30:00",
+      "window_end": "2026-12-20 20:40:00",
+      "commandes": 9,
+      "livrees": 4,
+      "ca_centimes": 81100
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 20:30:00",
+      "window_end": "2026-12-20 20:40:00",
+      "commandes": 4,
+      "livrees": 7,
+      "ca_centimes": 115350
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 20:30:00",
+      "window_end": "2026-12-20 20:40:00",
+      "commandes": 4,
+      "livrees": 5,
+      "ca_centimes": 87950
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 20:40:00",
+      "window_end": "2026-12-20 20:50:00",
+      "commandes": 18,
+      "livrees": 10,
+      "ca_centimes": 140350
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 20:40:00",
+      "window_end": "2026-12-20 20:50:00",
+      "commandes": 8,
+      "livrees": 6,
+      "ca_centimes": 70100
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 20:40:00",
+      "window_end": "2026-12-20 20:50:00",
+      "commandes": 3,
+      "livrees": 8,
+      "ca_centimes": 119950
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 20:40:00",
+      "window_end": "2026-12-20 20:50:00",
+      "commandes": 5,
+      "livrees": 1,
+      "ca_centimes": 16500
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 20:50:00",
+      "window_end": "2026-12-20 21:00:00",
+      "commandes": 9,
+      "livrees": 15,
+      "ca_centimes": 204000
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 20:50:00",
+      "window_end": "2026-12-20 21:00:00",
+      "commandes": 5,
+      "livrees": 5,
+      "ca_centimes": 62900
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 20:50:00",
+      "window_end": "2026-12-20 21:00:00",
+      "commandes": 6,
+      "livrees": 2,
+      "ca_centimes": 37900
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 20:50:00",
+      "window_end": "2026-12-20 21:00:00",
+      "commandes": 8,
+      "livrees": 6,
+      "ca_centimes": 92850
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 21:00:00",
+      "window_end": "2026-12-20 21:10:00",
+      "commandes": 13,
+      "livrees": 13,
+      "ca_centimes": 136500
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 21:00:00",
+      "window_end": "2026-12-20 21:10:00",
+      "commandes": 7,
+      "livrees": 8,
+      "ca_centimes": 113650
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 21:00:00",
+      "window_end": "2026-12-20 21:10:00",
+      "commandes": 11,
+      "livrees": 6,
+      "ca_centimes": 48050
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 21:00:00",
+      "window_end": "2026-12-20 21:10:00",
+      "commandes": 4,
+      "livrees": 4,
+      "ca_centimes": 91150
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 21:10:00",
+      "window_end": "2026-12-20 21:20:00",
+      "commandes": 12,
+      "livrees": 11,
+      "ca_centimes": 161300
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 21:10:00",
+      "window_end": "2026-12-20 21:20:00",
+      "commandes": 7,
+      "livrees": 7,
+      "ca_centimes": 113950
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 21:10:00",
+      "window_end": "2026-12-20 21:20:00",
+      "commandes": 10,
+      "livrees": 5,
+      "ca_centimes": 74050
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 21:10:00",
+      "window_end": "2026-12-20 21:20:00",
+      "commandes": 8,
+      "livrees": 3,
+      "ca_centimes": 48450
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 21:20:00",
+      "window_end": "2026-12-20 21:30:00",
+      "commandes": 18,
+      "livrees": 12,
+      "ca_centimes": 226950
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 21:20:00",
+      "window_end": "2026-12-20 21:30:00",
+      "commandes": 6,
+      "livrees": 8,
+      "ca_centimes": 139350
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 21:20:00",
+      "window_end": "2026-12-20 21:30:00",
+      "commandes": 7,
+      "livrees": 6,
+      "ca_centimes": 69750
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 21:20:00",
+      "window_end": "2026-12-20 21:30:00",
+      "commandes": 11,
+      "livrees": 7,
+      "ca_centimes": 105750
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 21:30:00",
+      "window_end": "2026-12-20 21:40:00",
+      "commandes": 13,
+      "livrees": 11,
+      "ca_centimes": 116250
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 21:30:00",
+      "window_end": "2026-12-20 21:40:00",
+      "commandes": 3,
+      "livrees": 6,
+      "ca_centimes": 87500
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 21:30:00",
+      "window_end": "2026-12-20 21:40:00",
+      "commandes": 8,
+      "livrees": 7,
+      "ca_centimes": 117050
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 21:30:00",
+      "window_end": "2026-12-20 21:40:00",
+      "commandes": 7,
+      "livrees": 10,
+      "ca_centimes": 102200
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 21:40:00",
+      "window_end": "2026-12-20 21:50:00",
+      "commandes": 22,
+      "livrees": 15,
+      "ca_centimes": 160400
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 21:40:00",
+      "window_end": "2026-12-20 21:50:00",
+      "commandes": 5,
+      "livrees": 9,
+      "ca_centimes": 143000
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 21:40:00",
+      "window_end": "2026-12-20 21:50:00",
+      "commandes": 7,
+      "livrees": 5,
+      "ca_centimes": 53950
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 21:40:00",
+      "window_end": "2026-12-20 21:50:00",
+      "commandes": 0,
+      "livrees": 4,
+      "ca_centimes": 50300
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 21:50:00",
+      "window_end": "2026-12-20 22:00:00",
+      "commandes": 11,
+      "livrees": 14,
+      "ca_centimes": 220450
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 21:50:00",
+      "window_end": "2026-12-20 22:00:00",
+      "commandes": 0,
+      "livrees": 3,
+      "ca_centimes": 34950
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 21:50:00",
+      "window_end": "2026-12-20 22:00:00",
+      "commandes": 11,
+      "livrees": 9,
+      "ca_centimes": 129400
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 21:50:00",
+      "window_end": "2026-12-20 22:00:00",
+      "commandes": 5,
+      "livrees": 8,
+      "ca_centimes": 111050
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 22:00:00",
+      "window_end": "2026-12-20 22:10:00",
+      "commandes": 11,
+      "livrees": 13,
+      "ca_centimes": 202950
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 22:00:00",
+      "window_end": "2026-12-20 22:10:00",
+      "commandes": 6,
+      "livrees": 6,
+      "ca_centimes": 117300
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 22:00:00",
+      "window_end": "2026-12-20 22:10:00",
+      "commandes": 10,
+      "livrees": 8,
+      "ca_centimes": 112600
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 22:00:00",
+      "window_end": "2026-12-20 22:10:00",
+      "commandes": 1,
+      "livrees": 4,
+      "ca_centimes": 34700
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 22:10:00",
+      "window_end": "2026-12-20 22:20:00",
+      "commandes": 16,
+      "livrees": 20,
+      "ca_centimes": 326550
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 22:10:00",
+      "window_end": "2026-12-20 22:20:00",
+      "commandes": 6,
+      "livrees": 4,
+      "ca_centimes": 77100
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 22:10:00",
+      "window_end": "2026-12-20 22:20:00",
+      "commandes": 7,
+      "livrees": 11,
+      "ca_centimes": 229000
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 22:10:00",
+      "window_end": "2026-12-20 22:20:00",
+      "commandes": 5,
+      "livrees": 3,
+      "ca_centimes": 38500
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 22:20:00",
+      "window_end": "2026-12-20 22:30:00",
+      "commandes": 16,
+      "livrees": 11,
+      "ca_centimes": 161400
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 22:20:00",
+      "window_end": "2026-12-20 22:30:00",
+      "commandes": 4,
+      "livrees": 3,
+      "ca_centimes": 46600
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 22:20:00",
+      "window_end": "2026-12-20 22:30:00",
+      "commandes": 7,
+      "livrees": 9,
+      "ca_centimes": 101950
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 22:20:00",
+      "window_end": "2026-12-20 22:30:00",
+      "commandes": 3,
+      "livrees": 4,
+      "ca_centimes": 27500
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 22:30:00",
+      "window_end": "2026-12-20 22:40:00",
+      "commandes": 25,
+      "livrees": 18,
+      "ca_centimes": 299250
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 22:30:00",
+      "window_end": "2026-12-20 22:40:00",
+      "commandes": 11,
+      "livrees": 4,
+      "ca_centimes": 43500
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 22:30:00",
+      "window_end": "2026-12-20 22:40:00",
+      "commandes": 4,
+      "livrees": 9,
+      "ca_centimes": 171400
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 22:30:00",
+      "window_end": "2026-12-20 22:40:00",
+      "commandes": 2,
+      "livrees": 3,
+      "ca_centimes": 31950
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 22:40:00",
+      "window_end": "2026-12-20 22:50:00",
+      "commandes": 15,
+      "livrees": 14,
+      "ca_centimes": 208000
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 22:40:00",
+      "window_end": "2026-12-20 22:50:00",
+      "commandes": 8,
+      "livrees": 5,
+      "ca_centimes": 65600
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 22:40:00",
+      "window_end": "2026-12-20 22:50:00",
+      "commandes": 10,
+      "livrees": 5,
+      "ca_centimes": 51700
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 22:40:00",
+      "window_end": "2026-12-20 22:50:00",
+      "commandes": 1,
+      "livrees": 2,
+      "ca_centimes": 40900
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 22:50:00",
+      "window_end": "2026-12-20 23:00:00",
+      "commandes": 23,
+      "livrees": 15,
+      "ca_centimes": 218000
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 22:50:00",
+      "window_end": "2026-12-20 23:00:00",
+      "commandes": 5,
+      "livrees": 2,
+      "ca_centimes": 34700
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 22:50:00",
+      "window_end": "2026-12-20 23:00:00",
+      "commandes": 8,
+      "livrees": 9,
+      "ca_centimes": 122850
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 22:50:00",
+      "window_end": "2026-12-20 23:00:00",
+      "commandes": 4,
+      "livrees": 2,
+      "ca_centimes": 65250
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 23:00:00",
+      "window_end": "2026-12-20 23:10:00",
+      "commandes": 16,
+      "livrees": 20,
+      "ca_centimes": 267700
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 23:00:00",
+      "window_end": "2026-12-20 23:10:00",
+      "commandes": 4,
+      "livrees": 6,
+      "ca_centimes": 104000
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 23:00:00",
+      "window_end": "2026-12-20 23:10:00",
+      "commandes": 6,
+      "livrees": 7,
+      "ca_centimes": 178200
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 23:00:00",
+      "window_end": "2026-12-20 23:10:00",
+      "commandes": 2,
+      "livrees": 3,
+      "ca_centimes": 45900
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 23:10:00",
+      "window_end": "2026-12-20 23:20:00",
+      "commandes": 11,
+      "livrees": 15,
+      "ca_centimes": 215650
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 23:10:00",
+      "window_end": "2026-12-20 23:20:00",
+      "commandes": 7,
+      "livrees": 14,
+      "ca_centimes": 288450
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 23:10:00",
+      "window_end": "2026-12-20 23:20:00",
+      "commandes": 7,
+      "livrees": 10,
+      "ca_centimes": 135250
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 23:10:00",
+      "window_end": "2026-12-20 23:20:00",
+      "commandes": 6,
+      "livrees": 2,
+      "ca_centimes": 23200
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 23:20:00",
+      "window_end": "2026-12-20 23:30:00",
+      "commandes": 19,
+      "livrees": 16,
+      "ca_centimes": 264200
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 23:20:00",
+      "window_end": "2026-12-20 23:30:00",
+      "commandes": 10,
+      "livrees": 2,
+      "ca_centimes": 29150
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 23:20:00",
+      "window_end": "2026-12-20 23:30:00",
+      "commandes": 9,
+      "livrees": 6,
+      "ca_centimes": 69400
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 23:20:00",
+      "window_end": "2026-12-20 23:30:00",
+      "commandes": 2,
+      "livrees": 4,
+      "ca_centimes": 87950
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 23:30:00",
+      "window_end": "2026-12-20 23:40:00",
+      "commandes": 16,
+      "livrees": 22,
+      "ca_centimes": 319200
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 23:30:00",
+      "window_end": "2026-12-20 23:40:00",
+      "commandes": 7,
+      "livrees": 9,
+      "ca_centimes": 123200
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 23:30:00",
+      "window_end": "2026-12-20 23:40:00",
+      "commandes": 12,
+      "livrees": 6,
+      "ca_centimes": 48300
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 23:30:00",
+      "window_end": "2026-12-20 23:40:00",
+      "commandes": 7,
+      "livrees": 2,
+      "ca_centimes": 29600
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 23:40:00",
+      "window_end": "2026-12-20 23:50:00",
+      "commandes": 15,
+      "livrees": 21,
+      "ca_centimes": 335850
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 23:40:00",
+      "window_end": "2026-12-20 23:50:00",
+      "commandes": 9,
+      "livrees": 5,
+      "ca_centimes": 79800
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 23:40:00",
+      "window_end": "2026-12-20 23:50:00",
+      "commandes": 8,
+      "livrees": 8,
+      "ca_centimes": 126300
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 23:40:00",
+      "window_end": "2026-12-20 23:50:00",
+      "commandes": 6,
+      "livrees": 4,
+      "ca_centimes": 32550
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-20 23:50:00",
+      "window_end": "2026-12-21 00:00:00",
+      "commandes": 13,
+      "livrees": 8,
+      "ca_centimes": 85600
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-20 23:50:00",
+      "window_end": "2026-12-21 00:00:00",
+      "commandes": 7,
+      "livrees": 10,
+      "ca_centimes": 123600
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-20 23:50:00",
+      "window_end": "2026-12-21 00:00:00",
+      "commandes": 10,
+      "livrees": 6,
+      "ca_centimes": 112050
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-20 23:50:00",
+      "window_end": "2026-12-21 00:00:00",
+      "commandes": 3,
+      "livrees": 6,
+      "ca_centimes": 75200
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-21 00:00:00",
+      "window_end": "2026-12-21 00:10:00",
+      "commandes": 15,
+      "livrees": 17,
+      "ca_centimes": 240800
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-21 00:00:00",
+      "window_end": "2026-12-21 00:10:00",
+      "commandes": 2,
+      "livrees": 6,
+      "ca_centimes": 66350
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-21 00:00:00",
+      "window_end": "2026-12-21 00:10:00",
+      "commandes": 6,
+      "livrees": 12,
+      "ca_centimes": 181850
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-21 00:00:00",
+      "window_end": "2026-12-21 00:10:00",
+      "commandes": 6,
+      "livrees": 3,
+      "ca_centimes": 53850
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-21 00:10:00",
+      "window_end": "2026-12-21 00:20:00",
+      "commandes": 11,
+      "livrees": 21,
+      "ca_centimes": 445600
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-21 00:10:00",
+      "window_end": "2026-12-21 00:20:00",
+      "commandes": 8,
+      "livrees": 9,
+      "ca_centimes": 128450
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-21 00:10:00",
+      "window_end": "2026-12-21 00:20:00",
+      "commandes": 3,
+      "livrees": 9,
+      "ca_centimes": 101600
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-21 00:10:00",
+      "window_end": "2026-12-21 00:20:00",
+      "commandes": 3,
+      "livrees": 6,
+      "ca_centimes": 90250
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-21 00:20:00",
+      "window_end": "2026-12-21 00:30:00",
+      "commandes": 9,
+      "livrees": 8,
+      "ca_centimes": 130750
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-21 00:20:00",
+      "window_end": "2026-12-21 00:30:00",
+      "commandes": 8,
+      "livrees": 4,
+      "ca_centimes": 54650
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-21 00:20:00",
+      "window_end": "2026-12-21 00:30:00",
+      "commandes": 6,
+      "livrees": 8,
+      "ca_centimes": 66850
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-21 00:20:00",
+      "window_end": "2026-12-21 00:30:00",
+      "commandes": 6,
+      "livrees": 4,
+      "ca_centimes": 78250
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-21 00:30:00",
+      "window_end": "2026-12-21 00:40:00",
+      "commandes": 12,
+      "livrees": 18,
+      "ca_centimes": 231200
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-21 00:30:00",
+      "window_end": "2026-12-21 00:40:00",
+      "commandes": 4,
+      "livrees": 5,
+      "ca_centimes": 97150
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-21 00:30:00",
+      "window_end": "2026-12-21 00:40:00",
+      "commandes": 11,
+      "livrees": 6,
+      "ca_centimes": 94250
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-21 00:30:00",
+      "window_end": "2026-12-21 00:40:00",
+      "commandes": 2,
+      "livrees": 5,
+      "ca_centimes": 93550
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-21 00:40:00",
+      "window_end": "2026-12-21 00:50:00",
+      "commandes": 20,
+      "livrees": 6,
+      "ca_centimes": 72650
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-21 00:40:00",
+      "window_end": "2026-12-21 00:50:00",
+      "commandes": 7,
+      "livrees": 7,
+      "ca_centimes": 47300
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-21 00:40:00",
+      "window_end": "2026-12-21 00:50:00",
+      "commandes": 7,
+      "livrees": 3,
+      "ca_centimes": 26350
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-21 00:40:00",
+      "window_end": "2026-12-21 00:50:00",
+      "commandes": 5,
+      "livrees": 3,
+      "ca_centimes": 26100
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-21 00:50:00",
+      "window_end": "2026-12-21 01:00:00",
+      "commandes": 14,
+      "livrees": 6,
+      "ca_centimes": 98900
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-21 00:50:00",
+      "window_end": "2026-12-21 01:00:00",
+      "commandes": 8,
+      "livrees": 5,
+      "ca_centimes": 102100
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-21 00:50:00",
+      "window_end": "2026-12-21 01:00:00",
+      "commandes": 8,
+      "livrees": 10,
+      "ca_centimes": 176500
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-21 00:50:00",
+      "window_end": "2026-12-21 01:00:00",
+      "commandes": 3,
+      "livrees": 4,
+      "ca_centimes": 117400
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-21 01:00:00",
+      "window_end": "2026-12-21 01:10:00",
+      "commandes": 15,
+      "livrees": 18,
+      "ca_centimes": 271300
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-21 01:00:00",
+      "window_end": "2026-12-21 01:10:00",
+      "commandes": 6,
+      "livrees": 8,
+      "ca_centimes": 100450
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-21 01:00:00",
+      "window_end": "2026-12-21 01:10:00",
+      "commandes": 6,
+      "livrees": 10,
+      "ca_centimes": 118700
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-21 01:00:00",
+      "window_end": "2026-12-21 01:10:00",
+      "commandes": 5,
+      "livrees": 2,
+      "ca_centimes": 23000
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-21 01:10:00",
+      "window_end": "2026-12-21 01:20:00",
+      "commandes": 21,
+      "livrees": 12,
+      "ca_centimes": 127850
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-21 01:10:00",
+      "window_end": "2026-12-21 01:20:00",
+      "commandes": 9,
+      "livrees": 5,
+      "ca_centimes": 110950
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-21 01:10:00",
+      "window_end": "2026-12-21 01:20:00",
+      "commandes": 2,
+      "livrees": 4,
+      "ca_centimes": 36250
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-21 01:10:00",
+      "window_end": "2026-12-21 01:20:00",
+      "commandes": 4,
+      "livrees": 8,
+      "ca_centimes": 134450
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-21 01:20:00",
+      "window_end": "2026-12-21 01:30:00",
+      "commandes": 15,
+      "livrees": 17,
+      "ca_centimes": 280900
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-21 01:20:00",
+      "window_end": "2026-12-21 01:30:00",
+      "commandes": 9,
+      "livrees": 7,
+      "ca_centimes": 129000
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-21 01:20:00",
+      "window_end": "2026-12-21 01:30:00",
+      "commandes": 5,
+      "livrees": 6,
+      "ca_centimes": 56400
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-21 01:20:00",
+      "window_end": "2026-12-21 01:30:00",
+      "commandes": 6,
+      "livrees": 2,
+      "ca_centimes": 15700
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-21 01:30:00",
+      "window_end": "2026-12-21 01:40:00",
+      "commandes": 16,
+      "livrees": 13,
+      "ca_centimes": 162150
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-21 01:30:00",
+      "window_end": "2026-12-21 01:40:00",
+      "commandes": 4,
+      "livrees": 10,
+      "ca_centimes": 150700
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-21 01:30:00",
+      "window_end": "2026-12-21 01:40:00",
+      "commandes": 9,
+      "livrees": 9,
+      "ca_centimes": 165800
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-21 01:30:00",
+      "window_end": "2026-12-21 01:40:00",
+      "commandes": 5,
+      "livrees": 3,
+      "ca_centimes": 55650
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-21 01:40:00",
+      "window_end": "2026-12-21 01:50:00",
+      "commandes": 16,
+      "livrees": 22,
+      "ca_centimes": 326450
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-21 01:40:00",
+      "window_end": "2026-12-21 01:50:00",
+      "commandes": 4,
+      "livrees": 7,
+      "ca_centimes": 177800
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-21 01:40:00",
+      "window_end": "2026-12-21 01:50:00",
+      "commandes": 6,
+      "livrees": 4,
+      "ca_centimes": 40250
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-21 01:40:00",
+      "window_end": "2026-12-21 01:50:00",
+      "commandes": 2,
+      "livrees": 4,
+      "ca_centimes": 28300
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-21 01:50:00",
+      "window_end": "2026-12-21 02:00:00",
+      "commandes": 17,
+      "livrees": 9,
+      "ca_centimes": 139400
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-21 01:50:00",
+      "window_end": "2026-12-21 02:00:00",
+      "commandes": 6,
+      "livrees": 6,
+      "ca_centimes": 80350
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-21 01:50:00",
+      "window_end": "2026-12-21 02:00:00",
+      "commandes": 8,
+      "livrees": 5,
+      "ca_centimes": 77850
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-21 01:50:00",
+      "window_end": "2026-12-21 02:00:00",
+      "commandes": 4,
+      "livrees": 8,
+      "ca_centimes": 105100
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-21 02:00:00",
+      "window_end": "2026-12-21 02:10:00",
+      "commandes": 20,
+      "livrees": 16,
+      "ca_centimes": 187300
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-21 02:00:00",
+      "window_end": "2026-12-21 02:10:00",
+      "commandes": 5,
+      "livrees": 6,
+      "ca_centimes": 61050
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-21 02:00:00",
+      "window_end": "2026-12-21 02:10:00",
+      "commandes": 9,
+      "livrees": 4,
+      "ca_centimes": 77550
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-21 02:00:00",
+      "window_end": "2026-12-21 02:10:00",
+      "commandes": 4,
+      "livrees": 2,
+      "ca_centimes": 21950
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-21 02:10:00",
+      "window_end": "2026-12-21 02:20:00",
+      "commandes": 8,
+      "livrees": 15,
+      "ca_centimes": 219800
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-21 02:10:00",
+      "window_end": "2026-12-21 02:20:00",
+      "commandes": 2,
+      "livrees": 7,
+      "ca_centimes": 132150
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-21 02:10:00",
+      "window_end": "2026-12-21 02:20:00",
+      "commandes": 8,
+      "livrees": 7,
+      "ca_centimes": 90050
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-21 02:10:00",
+      "window_end": "2026-12-21 02:20:00",
+      "commandes": 8,
+      "livrees": 3,
+      "ca_centimes": 43650
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-21 02:20:00",
+      "window_end": "2026-12-21 02:30:00",
+      "commandes": 16,
+      "livrees": 19,
+      "ca_centimes": 213200
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-21 02:20:00",
+      "window_end": "2026-12-21 02:30:00",
+      "commandes": 6,
+      "livrees": 1,
+      "ca_centimes": 4450
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-21 02:20:00",
+      "window_end": "2026-12-21 02:30:00",
+      "commandes": 12,
+      "livrees": 7,
+      "ca_centimes": 141200
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-21 02:20:00",
+      "window_end": "2026-12-21 02:30:00",
+      "commandes": 1,
+      "livrees": 2,
+      "ca_centimes": 15200
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-21 02:30:00",
+      "window_end": "2026-12-21 02:40:00",
+      "commandes": 16,
+      "livrees": 17,
+      "ca_centimes": 193000
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-21 02:30:00",
+      "window_end": "2026-12-21 02:40:00",
+      "commandes": 10,
+      "livrees": 3,
+      "ca_centimes": 38750
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-21 02:30:00",
+      "window_end": "2026-12-21 02:40:00",
+      "commandes": 9,
+      "livrees": 8,
+      "ca_centimes": 99950
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-21 02:30:00",
+      "window_end": "2026-12-21 02:40:00",
+      "commandes": 3,
+      "livrees": 5,
+      "ca_centimes": 57150
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-21 02:40:00",
+      "window_end": "2026-12-21 02:50:00",
+      "commandes": 20,
+      "livrees": 14,
+      "ca_centimes": 209950
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-21 02:40:00",
+      "window_end": "2026-12-21 02:50:00",
+      "commandes": 6,
+      "livrees": 4,
+      "ca_centimes": 70250
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-21 02:40:00",
+      "window_end": "2026-12-21 02:50:00",
+      "commandes": 7,
+      "livrees": 5,
+      "ca_centimes": 76850
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-21 02:40:00",
+      "window_end": "2026-12-21 02:50:00",
+      "commandes": 6,
+      "livrees": 8,
+      "ca_centimes": 136650
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-21 02:50:00",
+      "window_end": "2026-12-21 03:00:00",
+      "commandes": 8,
+      "livrees": 8,
+      "ca_centimes": 95150
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-21 02:50:00",
+      "window_end": "2026-12-21 03:00:00",
+      "commandes": 9,
+      "livrees": 6,
+      "ca_centimes": 70200
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-21 02:50:00",
+      "window_end": "2026-12-21 03:00:00",
+      "commandes": 7,
+      "livrees": 11,
+      "ca_centimes": 143400
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-21 02:50:00",
+      "window_end": "2026-12-21 03:00:00",
+      "commandes": 4,
+      "livrees": 3,
+      "ca_centimes": 60250
+    },
+    {
+      "city": "Casablanca",
+      "window_start": "2026-12-21 03:00:00",
+      "window_end": "2026-12-21 03:10:00",
+      "commandes": 19,
+      "livrees": 15,
+      "ca_centimes": 284500
+    },
+    {
+      "city": "Marrakech",
+      "window_start": "2026-12-21 03:00:00",
+      "window_end": "2026-12-21 03:10:00",
+      "commandes": 6,
+      "livrees": 10,
+      "ca_centimes": 105300
+    },
+    {
+      "city": "Rabat",
+      "window_start": "2026-12-21 03:00:00",
+      "window_end": "2026-12-21 03:10:00",
+      "commandes": 6,
+      "livrees": 10,
+      "ca_centimes": 180750
+    },
+    {
+      "city": "Tanger",
+      "window_start": "2026-12-21 03:00:00",
+      "window_end": "2026-12-21 03:10:00",
+      "commandes": 6,
+      "livrees": 4,
+      "ca_centimes": 81000
+    }
+  ],
+  "history": [
+    {
+      "version": 11,
+      "timestamp": "2026-12-20 17:28:11",
+      "userId": null,
+      "userName": null,
+      "operation": "STREAMING UPDATE",
+      "operationParameters": {
+        "epochId": "11",
+        "outputMode": "Append",
+        "queryId": "6738b501-6578-4d57-9935-425f340e94cc"
+      },
+      "job": null,
+      "notebook": null,
+      "clusterId": null,
+      "readVersion": 10,
+      "isolationLevel": "Serializable",
+      "isBlindAppend": true,
+      "operationMetrics": {
+        "numOutputRows": "152",
+        "numRemovedFiles": "0",
+        "numAddedFiles": "4",
+        "numOutputBytes": "10941"
+      },
+      "userMetadata": null,
+      "engineInfo": "Apache-Spark/3.5.6 Delta-Lake/3.2.0"
+    },
+    {
+      "version": 10,
+      "timestamp": "2026-12-20 17:28:04",
+      "userId": null,
+      "userName": null,
+      "operation": "STREAMING UPDATE",
+      "operationParameters": {
+        "epochId": "10",
+        "outputMode": "Append",
+        "queryId": "6738b501-6578-4d57-9935-425f340e94cc"
+      },
+      "job": null,
+      "notebook": null,
+      "clusterId": null,
+      "readVersion": 9,
+      "isolationLevel": "Serializable",
+      "isBlindAppend": true,
+      "operationMetrics": {
+        "numOutputRows": "4",
+        "numRemovedFiles": "0",
+        "numAddedFiles": "3",
+        "numOutputBytes": "6380"
+      },
+      "userMetadata": null,
+      "engineInfo": "Apache-Spark/3.5.6 Delta-Lake/3.2.0"
+    },
+    {
+      "version": 9,
+      "timestamp": "2026-12-20 17:27:58",
+      "userId": null,
+      "userName": null,
+      "operation": "STREAMING UPDATE",
+      "operationParameters": {
+        "epochId": "9",
+        "outputMode": "Append",
+        "queryId": "6738b501-6578-4d57-9935-425f340e94cc"
+      },
+      "job": null,
+      "notebook": null,
+      "clusterId": null,
+      "readVersion": 8,
+      "isolationLevel": "Serializable",
+      "isBlindAppend": true,
+      "operationMetrics": {
+        "numOutputRows": "4",
+        "numRemovedFiles": "0",
+        "numAddedFiles": "3",
+        "numOutputBytes": "6366"
+      },
+      "userMetadata": null,
+      "engineInfo": "Apache-Spark/3.5.6 Delta-Lake/3.2.0"
+    },
+    {
+      "version": 8,
+      "timestamp": "2026-12-20 17:24:18",
+      "userId": null,
+      "userName": null,
+      "operation": "STREAMING UPDATE",
+      "operationParameters": {
+        "epochId": "8",
+        "outputMode": "Append",
+        "queryId": "6738b501-6578-4d57-9935-425f340e94cc"
+      },
+      "job": null,
+      "notebook": null,
+      "clusterId": null,
+      "readVersion": 7,
+      "isolationLevel": "Serializable",
+      "isBlindAppend": true,
+      "operationMetrics": {
+        "numOutputRows": "4",
+        "numRemovedFiles": "0",
+        "numAddedFiles": "3",
+        "numOutputBytes": "5653"
+      },
+      "userMetadata": null,
+      "engineInfo": "Apache-Spark/3.5.6 Delta-Lake/3.2.0"
+    },
+    {
+      "version": 7,
+      "timestamp": "2026-12-20 17:24:13",
+      "userId": null,
+      "userName": null,
+      "operation": "STREAMING UPDATE",
+      "operationParameters": {
+        "epochId": "7",
+        "outputMode": "Append",
+        "queryId": "6738b501-6578-4d57-9935-425f340e94cc"
+      },
+      "job": null,
+      "notebook": null,
+      "clusterId": null,
+      "readVersion": 6,
+      "isolationLevel": "Serializable",
+      "isBlindAppend": true,
+      "operationMetrics": {
+        "numOutputRows": "4",
+        "numRemovedFiles": "0",
+        "numAddedFiles": "3",
+        "numOutputBytes": "6399"
+      },
+      "userMetadata": null,
+      "engineInfo": "Apache-Spark/3.5.6 Delta-Lake/3.2.0"
+    },
+    {
+      "version": 6,
+      "timestamp": "2026-12-20 17:24:09",
+      "userId": null,
+      "userName": null,
+      "operation": "STREAMING UPDATE",
+      "operationParameters": {
+        "epochId": "6",
+        "outputMode": "Append",
+        "queryId": "6738b501-6578-4d57-9935-425f340e94cc"
+      },
+      "job": null,
+      "notebook": null,
+      "clusterId": null,
+      "readVersion": 5,
+      "isolationLevel": "Serializable",
+      "isBlindAppend": true,
+      "operationMetrics": {
+        "numOutputRows": "4",
+        "numRemovedFiles": "0",
+        "numAddedFiles": "4",
+        "numOutputBytes": "7493"
+      },
+      "userMetadata": null,
+      "engineInfo": "Apache-Spark/3.5.6 Delta-Lake/3.2.0"
+    },
+    {
+      "version": 5,
+      "timestamp": "2026-12-20 17:24:04",
+      "userId": null,
+      "userName": null,
+      "operation": "STREAMING UPDATE",
+      "operationParameters": {
+        "epochId": "5",
+        "outputMode": "Append",
+        "queryId": "6738b501-6578-4d57-9935-425f340e94cc"
+      },
+      "job": null,
+      "notebook": null,
+      "clusterId": null,
+      "readVersion": 4,
+      "isolationLevel": "Serializable",
+      "isBlindAppend": true,
+      "operationMetrics": {
+        "numOutputRows": "12",
+        "numRemovedFiles": "0",
+        "numAddedFiles": "4",
+        "numOutputBytes": "7556"
+      },
+      "userMetadata": null,
+      "engineInfo": "Apache-Spark/3.5.6 Delta-Lake/3.2.0"
+    },
+    {
+      "version": 4,
+      "timestamp": "2026-12-20 17:23:59",
+      "userId": null,
+      "userName": null,
+      "operation": "STREAMING UPDATE",
+      "operationParameters": {
+        "epochId": "4",
+        "outputMode": "Append",
+        "queryId": "6738b501-6578-4d57-9935-425f340e94cc"
+      },
+      "job": null,
+      "notebook": null,
+      "clusterId": null,
+      "readVersion": 3,
+      "isolationLevel": "Serializable",
+      "isBlindAppend": true,
+      "operationMetrics": {
+        "numOutputRows": "12",
+        "numRemovedFiles": "0",
+        "numAddedFiles": "4",
+        "numOutputBytes": "7595"
+      },
+      "userMetadata": null,
+      "engineInfo": "Apache-Spark/3.5.6 Delta-Lake/3.2.0"
+    },
+    {
+      "version": 3,
+      "timestamp": "2026-12-20 17:23:52",
+      "userId": null,
+      "userName": null,
+      "operation": "STREAMING UPDATE",
+      "operationParameters": {
+        "epochId": "3",
+        "outputMode": "Append",
+        "queryId": "6738b501-6578-4d57-9935-425f340e94cc"
+      },
+      "job": null,
+      "notebook": null,
+      "clusterId": null,
+      "readVersion": 2,
+      "isolationLevel": "Serializable",
+      "isBlindAppend": true,
+      "operationMetrics": {
+        "numOutputRows": "12",
+        "numRemovedFiles": "0",
+        "numAddedFiles": "4",
+        "numOutputBytes": "7591"
+      },
+      "userMetadata": null,
+      "engineInfo": "Apache-Spark/3.5.6 Delta-Lake/3.2.0"
+    },
+    {
+      "version": 2,
+      "timestamp": "2026-12-20 17:23:42",
+      "userId": null,
+      "userName": null,
+      "operation": "STREAMING UPDATE",
+      "operationParameters": {
+        "epochId": "2",
+        "outputMode": "Append",
+        "queryId": "6738b501-6578-4d57-9935-425f340e94cc"
+      },
+      "job": null,
+      "notebook": null,
+      "clusterId": null,
+      "readVersion": 1,
+      "isolationLevel": "Serializable",
+      "isBlindAppend": true,
+      "operationMetrics": {
+        "numOutputRows": "4",
+        "numRemovedFiles": "0",
+        "numAddedFiles": "3",
+        "numOutputBytes": "5640"
+      },
+      "userMetadata": null,
+      "engineInfo": "Apache-Spark/3.5.6 Delta-Lake/3.2.0"
+    },
+    {
+      "version": 1,
+      "timestamp": "2026-12-20 17:23:27",
+      "userId": null,
+      "userName": null,
+      "operation": "STREAMING UPDATE",
+      "operationParameters": {
+        "epochId": "1",
+        "outputMode": "Append",
+        "queryId": "6738b501-6578-4d57-9935-425f340e94cc"
+      },
+      "job": null,
+      "notebook": null,
+      "clusterId": null,
+      "readVersion": 0,
+      "isolationLevel": "Serializable",
+      "isBlindAppend": true,
+      "operationMetrics": {
+        "numOutputRows": "26",
+        "numRemovedFiles": "0",
+        "numAddedFiles": "4",
+        "numOutputBytes": "8073"
+      },
+      "userMetadata": null,
+      "engineInfo": "Apache-Spark/3.5.6 Delta-Lake/3.2.0"
+    },
+    {
+      "version": 0,
+      "timestamp": "2026-12-20 17:23:11",
+      "userId": null,
+      "userName": null,
+      "operation": "STREAMING UPDATE",
+      "operationParameters": {
+        "epochId": "0",
+        "outputMode": "Append",
+        "queryId": "6738b501-6578-4d57-9935-425f340e94cc"
+      },
+      "job": null,
+      "notebook": null,
+      "clusterId": null,
+      "readVersion": null,
+      "isolationLevel": "Serializable",
+      "isBlindAppend": true,
+      "operationMetrics": {
+        "numOutputRows": "0",
+        "numRemovedFiles": "0",
+        "numAddedFiles": "0",
+        "numOutputBytes": "747"
+      },
+      "userMetadata": null,
+      "engineInfo": "Apache-Spark/3.5.6 Delta-Lake/3.2.0"
+    }
+  ]
+}

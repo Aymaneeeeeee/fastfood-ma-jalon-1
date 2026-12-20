@@ -1,0 +1,1078 @@
+{
+  "applicationId": "app-20261220172140-0003",
+  "sommets": 7138,
+  "aretes": 13006,
+  "commandes_orphelines": 41,
+  "top_degres_entrants": [
+    {
+      "id": "R-157",
+      "inDegree": 483,
+      "name": "Brothers Burger - Belvédère",
+      "city": "Casablanca"
+    },
+    {
+      "id": "R-188",
+      "inDegree": 279,
+      "name": "Smash Big - Agdal",
+      "city": "Rabat"
+    },
+    {
+      "id": "R-013",
+      "inDegree": 231,
+      "name": "Rôtisserie Golden - Guéliz",
+      "city": "Marrakech"
+    },
+    {
+      "id": "R-147",
+      "inDegree": 215,
+      "name": "Royal Tacos - Akkari",
+      "city": "Rabat"
+    },
+    {
+      "id": "R-153",
+      "inDegree": 211,
+      "name": "Restaurant Chez Hamid - Maârif",
+      "city": "Casablanca"
+    },
+    {
+      "id": "R-012",
+      "inDegree": 204,
+      "name": "Pizza Napoli - Bourgogne",
+      "city": "Casablanca"
+    },
+    {
+      "id": "R-098",
+      "inDegree": 195,
+      "name": "Restaurant Tafilalet - Akkari",
+      "city": "Rabat"
+    },
+    {
+      "id": "R-158",
+      "inDegree": 187,
+      "name": "Sicilia Pizza - Beni Makada",
+      "city": "Tanger"
+    },
+    {
+      "id": "R-062",
+      "inDegree": 175,
+      "name": "Saigon Asian Food - Agdal",
+      "city": "Rabat"
+    },
+    {
+      "id": "R-011",
+      "inDegree": 172,
+      "name": "Restaurant Lmima - Aïn Sebaâ",
+      "city": "Casablanca"
+    }
+  ],
+  "top_degres_sortants": [
+    {
+      "id": "C-03378",
+      "outDegree": 13
+    },
+    {
+      "id": "C-10221",
+      "outDegree": 10
+    },
+    {
+      "id": "C-10318",
+      "outDegree": 10
+    },
+    {
+      "id": "C-10879",
+      "outDegree": 10
+    },
+    {
+      "id": "C-00114",
+      "outDegree": 9
+    },
+    {
+      "id": "C-00870",
+      "outDegree": 9
+    },
+    {
+      "id": "C-02504",
+      "outDegree": 9
+    },
+    {
+      "id": "C-03771",
+      "outDegree": 9
+    },
+    {
+      "id": "C-06677",
+      "outDegree": 9
+    },
+    {
+      "id": "C-07025",
+      "outDegree": 9
+    }
+  ],
+  "top_pagerank": [
+    {
+      "id": "R-157",
+      "pagerank": 125.37173455,
+      "name": "Brothers Burger - Belvédère",
+      "city": "Casablanca"
+    },
+    {
+      "id": "R-188",
+      "pagerank": 72.72987676,
+      "name": "Smash Big - Agdal",
+      "city": "Rabat"
+    },
+    {
+      "id": "R-013",
+      "pagerank": 61.82130777,
+      "name": "Rôtisserie Golden - Guéliz",
+      "city": "Marrakech"
+    },
+    {
+      "id": "R-153",
+      "pagerank": 56.7677587,
+      "name": "Restaurant Chez Hamid - Maârif",
+      "city": "Casablanca"
+    },
+    {
+      "id": "R-147",
+      "pagerank": 54.20352408,
+      "name": "Royal Tacos - Akkari",
+      "city": "Rabat"
+    },
+    {
+      "id": "R-158",
+      "pagerank": 51.51180148,
+      "name": "Sicilia Pizza - Beni Makada",
+      "city": "Tanger"
+    },
+    {
+      "id": "R-012",
+      "pagerank": 50.61344205,
+      "name": "Pizza Napoli - Bourgogne",
+      "city": "Casablanca"
+    },
+    {
+      "id": "R-098",
+      "pagerank": 47.98931681,
+      "name": "Restaurant Tafilalet - Akkari",
+      "city": "Rabat"
+    },
+    {
+      "id": "R-062",
+      "pagerank": 45.83177539,
+      "name": "Saigon Asian Food - Agdal",
+      "city": "Rabat"
+    },
+    {
+      "id": "R-011",
+      "pagerank": 44.20107813,
+      "name": "Restaurant Lmima - Aïn Sebaâ",
+      "city": "Casablanca"
+    }
+  ],
+  "composantes": {
+    "composantes": 16,
+    "plus_grande": 3164,
+    "sommets": 7138
+  },
+  "exemples_motifs": [
+    {
+      "client": "C-00023",
+      "restaurant_1": "R-028",
+      "restaurant_2": "R-164",
+      "category": "sandwich",
+      "city": "Casablanca"
+    },
+    {
+      "client": "C-00033",
+      "restaurant_1": "R-097",
+      "restaurant_2": "R-099",
+      "category": "tacos",
+      "city": "Tanger"
+    },
+    {
+      "client": "C-00045",
+      "restaurant_1": "R-013",
+      "restaurant_2": "R-110",
+      "category": "poulet",
+      "city": "Marrakech"
+    },
+    {
+      "client": "C-00045",
+      "restaurant_1": "R-013",
+      "restaurant_2": "R-186",
+      "category": "poulet",
+      "city": "Marrakech"
+    },
+    {
+      "client": "C-00045",
+      "restaurant_1": "R-100",
+      "restaurant_2": "R-131",
+      "category": "burger",
+      "city": "Marrakech"
+    }
+  ],
+  "recommandation": [
+    {
+      "id": "R-159",
+      "category": "sandwich",
+      "city": "Casablanca",
+      "inDegree": 88,
+      "name": "Sandwicherie Rapido - Maârif"
+    }
+  ],
+  "ca_restaurants_extrait": [
+    {
+      "id": "R-157",
+      "ca_centimes": 8505700,
+      "ca_mad": 85057.0
+    },
+    {
+      "id": "R-188",
+      "ca_centimes": 5549100,
+      "ca_mad": 55491.0
+    },
+    {
+      "id": "R-062",
+      "ca_centimes": 3986900,
+      "ca_mad": 39869.0
+    },
+    {
+      "id": "R-012",
+      "ca_centimes": 3983850,
+      "ca_mad": 39838.5
+    },
+    {
+      "id": "R-158",
+      "ca_centimes": 3901200,
+      "ca_mad": 39012.0
+    },
+    {
+      "id": "R-013",
+      "ca_centimes": 3891150,
+      "ca_mad": 38911.5
+    },
+    {
+      "id": "R-109",
+      "ca_centimes": 3833200,
+      "ca_mad": 38332.0
+    },
+    {
+      "id": "R-153",
+      "ca_centimes": 3587500,
+      "ca_mad": 35875.0
+    },
+    {
+      "id": "R-130",
+      "ca_centimes": 3452950,
+      "ca_mad": 34529.5
+    },
+    {
+      "id": "R-098",
+      "ca_centimes": 3425400,
+      "ca_mad": 34254.0
+    }
+  ],
+  "ca_restaurants": [
+    {
+      "id": "R-001",
+      "ca_centimes": 924750
+    },
+    {
+      "id": "R-002",
+      "ca_centimes": 879750
+    },
+    {
+      "id": "R-003",
+      "ca_centimes": 2369350
+    },
+    {
+      "id": "R-004",
+      "ca_centimes": 695050
+    },
+    {
+      "id": "R-005",
+      "ca_centimes": 1155850
+    },
+    {
+      "id": "R-006",
+      "ca_centimes": 1115250
+    },
+    {
+      "id": "R-007",
+      "ca_centimes": 196450
+    },
+    {
+      "id": "R-008",
+      "ca_centimes": 2828200
+    },
+    {
+      "id": "R-009",
+      "ca_centimes": 854400
+    },
+    {
+      "id": "R-010",
+      "ca_centimes": 1933850
+    },
+    {
+      "id": "R-011",
+      "ca_centimes": 3009050
+    },
+    {
+      "id": "R-012",
+      "ca_centimes": 3983850
+    },
+    {
+      "id": "R-013",
+      "ca_centimes": 3891150
+    },
+    {
+      "id": "R-014",
+      "ca_centimes": 413500
+    },
+    {
+      "id": "R-015",
+      "ca_centimes": 3150400
+    },
+    {
+      "id": "R-016",
+      "ca_centimes": 2432650
+    },
+    {
+      "id": "R-017",
+      "ca_centimes": 607600
+    },
+    {
+      "id": "R-018",
+      "ca_centimes": 304000
+    },
+    {
+      "id": "R-019",
+      "ca_centimes": 236450
+    },
+    {
+      "id": "R-020",
+      "ca_centimes": 338100
+    },
+    {
+      "id": "R-021",
+      "ca_centimes": 1435700
+    },
+    {
+      "id": "R-022",
+      "ca_centimes": 771500
+    },
+    {
+      "id": "R-023",
+      "ca_centimes": 693700
+    },
+    {
+      "id": "R-024",
+      "ca_centimes": 254650
+    },
+    {
+      "id": "R-025",
+      "ca_centimes": 337150
+    },
+    {
+      "id": "R-026",
+      "ca_centimes": 1168400
+    },
+    {
+      "id": "R-027",
+      "ca_centimes": 234950
+    },
+    {
+      "id": "R-028",
+      "ca_centimes": 1060600
+    },
+    {
+      "id": "R-029",
+      "ca_centimes": 960150
+    },
+    {
+      "id": "R-030",
+      "ca_centimes": 2240200
+    },
+    {
+      "id": "R-031",
+      "ca_centimes": 949750
+    },
+    {
+      "id": "R-032",
+      "ca_centimes": 993400
+    },
+    {
+      "id": "R-033",
+      "ca_centimes": 2316600
+    },
+    {
+      "id": "R-034",
+      "ca_centimes": 677050
+    },
+    {
+      "id": "R-035",
+      "ca_centimes": 269800
+    },
+    {
+      "id": "R-036",
+      "ca_centimes": 1489600
+    },
+    {
+      "id": "R-037",
+      "ca_centimes": 416600
+    },
+    {
+      "id": "R-038",
+      "ca_centimes": 2614900
+    },
+    {
+      "id": "R-039",
+      "ca_centimes": 357950
+    },
+    {
+      "id": "R-040",
+      "ca_centimes": 488850
+    },
+    {
+      "id": "R-041",
+      "ca_centimes": 222900
+    },
+    {
+      "id": "R-042",
+      "ca_centimes": 1264300
+    },
+    {
+      "id": "R-043",
+      "ca_centimes": 1393400
+    },
+    {
+      "id": "R-044",
+      "ca_centimes": 630400
+    },
+    {
+      "id": "R-045",
+      "ca_centimes": 985900
+    },
+    {
+      "id": "R-046",
+      "ca_centimes": 1969350
+    },
+    {
+      "id": "R-047",
+      "ca_centimes": 1518300
+    },
+    {
+      "id": "R-048",
+      "ca_centimes": 765850
+    },
+    {
+      "id": "R-049",
+      "ca_centimes": 164050
+    },
+    {
+      "id": "R-050",
+      "ca_centimes": 1755200
+    },
+    {
+      "id": "R-051",
+      "ca_centimes": 743300
+    },
+    {
+      "id": "R-052",
+      "ca_centimes": 844200
+    },
+    {
+      "id": "R-053",
+      "ca_centimes": 1085600
+    },
+    {
+      "id": "R-054",
+      "ca_centimes": 546900
+    },
+    {
+      "id": "R-055",
+      "ca_centimes": 822400
+    },
+    {
+      "id": "R-056",
+      "ca_centimes": 221100
+    },
+    {
+      "id": "R-057",
+      "ca_centimes": 955550
+    },
+    {
+      "id": "R-058",
+      "ca_centimes": 701900
+    },
+    {
+      "id": "R-059",
+      "ca_centimes": 411550
+    },
+    {
+      "id": "R-060",
+      "ca_centimes": 391200
+    },
+    {
+      "id": "R-061",
+      "ca_centimes": 458050
+    },
+    {
+      "id": "R-062",
+      "ca_centimes": 3986900
+    },
+    {
+      "id": "R-063",
+      "ca_centimes": 875350
+    },
+    {
+      "id": "R-064",
+      "ca_centimes": 1924700
+    },
+    {
+      "id": "R-065",
+      "ca_centimes": 373800
+    },
+    {
+      "id": "R-066",
+      "ca_centimes": 942250
+    },
+    {
+      "id": "R-067",
+      "ca_centimes": 2218800
+    },
+    {
+      "id": "R-068",
+      "ca_centimes": 651050
+    },
+    {
+      "id": "R-069",
+      "ca_centimes": 1927050
+    },
+    {
+      "id": "R-070",
+      "ca_centimes": 175150
+    },
+    {
+      "id": "R-071",
+      "ca_centimes": 753800
+    },
+    {
+      "id": "R-072",
+      "ca_centimes": 347550
+    },
+    {
+      "id": "R-073",
+      "ca_centimes": 1051200
+    },
+    {
+      "id": "R-074",
+      "ca_centimes": 1282300
+    },
+    {
+      "id": "R-075",
+      "ca_centimes": 1057700
+    },
+    {
+      "id": "R-076",
+      "ca_centimes": 696600
+    },
+    {
+      "id": "R-077",
+      "ca_centimes": 411400
+    },
+    {
+      "id": "R-078",
+      "ca_centimes": 888150
+    },
+    {
+      "id": "R-079",
+      "ca_centimes": 1045200
+    },
+    {
+      "id": "R-080",
+      "ca_centimes": 502850
+    },
+    {
+      "id": "R-081",
+      "ca_centimes": 743950
+    },
+    {
+      "id": "R-082",
+      "ca_centimes": 257350
+    },
+    {
+      "id": "R-083",
+      "ca_centimes": 1119800
+    },
+    {
+      "id": "R-084",
+      "ca_centimes": 552800
+    },
+    {
+      "id": "R-085",
+      "ca_centimes": 1284050
+    },
+    {
+      "id": "R-086",
+      "ca_centimes": 1226900
+    },
+    {
+      "id": "R-087",
+      "ca_centimes": 1854550
+    },
+    {
+      "id": "R-088",
+      "ca_centimes": 745450
+    },
+    {
+      "id": "R-089",
+      "ca_centimes": 870000
+    },
+    {
+      "id": "R-090",
+      "ca_centimes": 1114900
+    },
+    {
+      "id": "R-091",
+      "ca_centimes": 261400
+    },
+    {
+      "id": "R-092",
+      "ca_centimes": 523500
+    },
+    {
+      "id": "R-093",
+      "ca_centimes": 829200
+    },
+    {
+      "id": "R-094",
+      "ca_centimes": 302600
+    },
+    {
+      "id": "R-095",
+      "ca_centimes": 314250
+    },
+    {
+      "id": "R-096",
+      "ca_centimes": 234250
+    },
+    {
+      "id": "R-097",
+      "ca_centimes": 657050
+    },
+    {
+      "id": "R-098",
+      "ca_centimes": 3425400
+    },
+    {
+      "id": "R-099",
+      "ca_centimes": 1578950
+    },
+    {
+      "id": "R-100",
+      "ca_centimes": 325450
+    },
+    {
+      "id": "R-101",
+      "ca_centimes": 656400
+    },
+    {
+      "id": "R-102",
+      "ca_centimes": 1925400
+    },
+    {
+      "id": "R-103",
+      "ca_centimes": 558000
+    },
+    {
+      "id": "R-104",
+      "ca_centimes": 960750
+    },
+    {
+      "id": "R-105",
+      "ca_centimes": 868600
+    },
+    {
+      "id": "R-106",
+      "ca_centimes": 939050
+    },
+    {
+      "id": "R-107",
+      "ca_centimes": 1733900
+    },
+    {
+      "id": "R-108",
+      "ca_centimes": 290450
+    },
+    {
+      "id": "R-109",
+      "ca_centimes": 3833200
+    },
+    {
+      "id": "R-110",
+      "ca_centimes": 1882450
+    },
+    {
+      "id": "R-111",
+      "ca_centimes": 505250
+    },
+    {
+      "id": "R-112",
+      "ca_centimes": 2265500
+    },
+    {
+      "id": "R-113",
+      "ca_centimes": 577150
+    },
+    {
+      "id": "R-114",
+      "ca_centimes": 983300
+    },
+    {
+      "id": "R-115",
+      "ca_centimes": 1501700
+    },
+    {
+      "id": "R-116",
+      "ca_centimes": 1484400
+    },
+    {
+      "id": "R-117",
+      "ca_centimes": 77500
+    },
+    {
+      "id": "R-118",
+      "ca_centimes": 1273750
+    },
+    {
+      "id": "R-119",
+      "ca_centimes": 1136850
+    },
+    {
+      "id": "R-120",
+      "ca_centimes": 204800
+    },
+    {
+      "id": "R-121",
+      "ca_centimes": 932050
+    },
+    {
+      "id": "R-122",
+      "ca_centimes": 1329900
+    },
+    {
+      "id": "R-123",
+      "ca_centimes": 2186100
+    },
+    {
+      "id": "R-124",
+      "ca_centimes": 426000
+    },
+    {
+      "id": "R-125",
+      "ca_centimes": 994200
+    },
+    {
+      "id": "R-126",
+      "ca_centimes": 1121350
+    },
+    {
+      "id": "R-127",
+      "ca_centimes": 738050
+    },
+    {
+      "id": "R-128",
+      "ca_centimes": 107900
+    },
+    {
+      "id": "R-129",
+      "ca_centimes": 1063200
+    },
+    {
+      "id": "R-130",
+      "ca_centimes": 3452950
+    },
+    {
+      "id": "R-131",
+      "ca_centimes": 568350
+    },
+    {
+      "id": "R-132",
+      "ca_centimes": 1316200
+    },
+    {
+      "id": "R-133",
+      "ca_centimes": 416550
+    },
+    {
+      "id": "R-134",
+      "ca_centimes": 646150
+    },
+    {
+      "id": "R-135",
+      "ca_centimes": 729100
+    },
+    {
+      "id": "R-136",
+      "ca_centimes": 875500
+    },
+    {
+      "id": "R-137",
+      "ca_centimes": 198850
+    },
+    {
+      "id": "R-138",
+      "ca_centimes": 2522950
+    },
+    {
+      "id": "R-139",
+      "ca_centimes": 479850
+    },
+    {
+      "id": "R-140",
+      "ca_centimes": 649700
+    },
+    {
+      "id": "R-141",
+      "ca_centimes": 1862100
+    },
+    {
+      "id": "R-142",
+      "ca_centimes": 605600
+    },
+    {
+      "id": "R-143",
+      "ca_centimes": 421750
+    },
+    {
+      "id": "R-144",
+      "ca_centimes": 1979900
+    },
+    {
+      "id": "R-145",
+      "ca_centimes": 240600
+    },
+    {
+      "id": "R-146",
+      "ca_centimes": 1686450
+    },
+    {
+      "id": "R-147",
+      "ca_centimes": 3156450
+    },
+    {
+      "id": "R-148",
+      "ca_centimes": 1237400
+    },
+    {
+      "id": "R-149",
+      "ca_centimes": 476750
+    },
+    {
+      "id": "R-150",
+      "ca_centimes": 795850
+    },
+    {
+      "id": "R-151",
+      "ca_centimes": 162050
+    },
+    {
+      "id": "R-152",
+      "ca_centimes": 1193700
+    },
+    {
+      "id": "R-153",
+      "ca_centimes": 3587500
+    },
+    {
+      "id": "R-154",
+      "ca_centimes": 617900
+    },
+    {
+      "id": "R-155",
+      "ca_centimes": 799300
+    },
+    {
+      "id": "R-156",
+      "ca_centimes": 1038450
+    },
+    {
+      "id": "R-157",
+      "ca_centimes": 8505700
+    },
+    {
+      "id": "R-158",
+      "ca_centimes": 3901200
+    },
+    {
+      "id": "R-159",
+      "ca_centimes": 923400
+    },
+    {
+      "id": "R-160",
+      "ca_centimes": 2528250
+    },
+    {
+      "id": "R-161",
+      "ca_centimes": 1244700
+    },
+    {
+      "id": "R-162",
+      "ca_centimes": 419450
+    },
+    {
+      "id": "R-163",
+      "ca_centimes": 1741700
+    },
+    {
+      "id": "R-164",
+      "ca_centimes": 542850
+    },
+    {
+      "id": "R-165",
+      "ca_centimes": 255900
+    },
+    {
+      "id": "R-166",
+      "ca_centimes": 1013350
+    },
+    {
+      "id": "R-167",
+      "ca_centimes": 866800
+    },
+    {
+      "id": "R-168",
+      "ca_centimes": 155500
+    },
+    {
+      "id": "R-169",
+      "ca_centimes": 1180750
+    },
+    {
+      "id": "R-170",
+      "ca_centimes": 877300
+    },
+    {
+      "id": "R-171",
+      "ca_centimes": 393250
+    },
+    {
+      "id": "R-172",
+      "ca_centimes": 379800
+    },
+    {
+      "id": "R-173",
+      "ca_centimes": 1597200
+    },
+    {
+      "id": "R-174",
+      "ca_centimes": 714850
+    },
+    {
+      "id": "R-175",
+      "ca_centimes": 543250
+    },
+    {
+      "id": "R-176",
+      "ca_centimes": 1023100
+    },
+    {
+      "id": "R-177",
+      "ca_centimes": 468200
+    },
+    {
+      "id": "R-178",
+      "ca_centimes": 529850
+    },
+    {
+      "id": "R-179",
+      "ca_centimes": 612800
+    },
+    {
+      "id": "R-180",
+      "ca_centimes": 514150
+    },
+    {
+      "id": "R-181",
+      "ca_centimes": 791200
+    },
+    {
+      "id": "R-182",
+      "ca_centimes": 1186500
+    },
+    {
+      "id": "R-183",
+      "ca_centimes": 661100
+    },
+    {
+      "id": "R-184",
+      "ca_centimes": 488600
+    },
+    {
+      "id": "R-185",
+      "ca_centimes": 270500
+    },
+    {
+      "id": "R-186",
+      "ca_centimes": 385200
+    },
+    {
+      "id": "R-187",
+      "ca_centimes": 1528200
+    },
+    {
+      "id": "R-188",
+      "ca_centimes": 5549100
+    },
+    {
+      "id": "R-189",
+      "ca_centimes": 246550
+    },
+    {
+      "id": "R-190",
+      "ca_centimes": 921750
+    },
+    {
+      "id": "R-191",
+      "ca_centimes": 955150
+    },
+    {
+      "id": "R-192",
+      "ca_centimes": 257600
+    },
+    {
+      "id": "R-193",
+      "ca_centimes": 1585950
+    },
+    {
+      "id": "R-194",
+      "ca_centimes": 2234700
+    },
+    {
+      "id": "R-195",
+      "ca_centimes": 269300
+    },
+    {
+      "id": "R-196",
+      "ca_centimes": 1556700
+    },
+    {
+      "id": "R-197",
+      "ca_centimes": 445400
+    },
+    {
+      "id": "R-198",
+      "ca_centimes": 2587200
+    },
+    {
+      "id": "R-199",
+      "ca_centimes": 1565800
+    },
+    {
+      "id": "R-200",
+      "ca_centimes": 1437350
+    }
+  ],
+  "aggregateMessages_egal_groupBy": true
+}

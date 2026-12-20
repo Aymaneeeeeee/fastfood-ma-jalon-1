@@ -7,7 +7,7 @@ Deux modes :
        python producer.py --mode file --n 50000
      -> écrit orders_history.jsonl (un événement JSON par ligne)
 
-  2) Kafka (flux temps réel pour les Parties 4 et 5) :
+  2) Kafka (flux temps réel pour les Parties 5 et 6) :
        python producer.py --mode kafka --rate 20
      -> publie environ 20 événements par seconde dans le topic "orders"
        (clé du message = order_id, valeur = événement JSON en UTF-8)

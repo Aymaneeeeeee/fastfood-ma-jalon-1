@@ -1,0 +1,160 @@
+26/12/20 17:21:38 INFO SparkContext: Running Spark version 3.5.6
+26/12/20 17:21:39 INFO SparkContext: OS info Linux, 7.0.0-1024-azure, amd64
+26/12/20 17:21:39 INFO SparkContext: Java version 17.0.15
+26/12/20 17:21:39 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/20 17:21:39 INFO ResourceUtils: ==============================================================
+26/12/20 17:21:39 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/20 17:21:39 INFO ResourceUtils: ==============================================================
+26/12/20 17:21:39 INFO SparkContext: Submitted application: FastFood J1 - Partie 4 - GraphFrames
+26/12/20 17:21:39 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/20 17:21:39 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
+26/12/20 17:21:39 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/20 17:21:39 INFO SecurityManager: Changing view acls to: root
+26/12/20 17:21:39 INFO SecurityManager: Changing modify acls to: root
+26/12/20 17:21:39 INFO SecurityManager: Changing view acls groups to: 
+26/12/20 17:21:39 INFO SecurityManager: Changing modify acls groups to: 
+26/12/20 17:21:39 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/12/20 17:21:39 INFO Utils: Successfully started service 'sparkDriver' on port 36629.
+26/12/20 17:21:39 INFO SparkEnv: Registering MapOutputTracker
+26/12/20 17:21:39 INFO SparkEnv: Registering BlockManagerMaster
+26/12/20 17:21:39 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/20 17:21:39 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/20 17:21:39 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/20 17:21:39 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-bc6a9726-91ef-43da-97ae-4732f0809a16
+26/12/20 17:21:39 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/12/20 17:21:39 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/20 17:21:39 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/20 17:21:39 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/20 17:21:39 INFO SparkContext: Added JAR /opt/deps/aws-java-sdk-bundle.jar at spark://jupyter:36629/jars/aws-java-sdk-bundle.jar with timestamp 1797787298991
+26/12/20 17:21:39 INFO SparkContext: Added JAR /opt/deps/com.google.code.findbugs_jsr305-3.0.0.jar at spark://jupyter:36629/jars/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1797787298991
+26/12/20 17:21:39 INFO SparkContext: Added JAR /opt/deps/commons-logging_commons-logging-1.1.3.jar at spark://jupyter:36629/jars/commons-logging_commons-logging-1.1.3.jar with timestamp 1797787298991
+26/12/20 17:21:39 INFO SparkContext: Added JAR /opt/deps/graphframes.jar at spark://jupyter:36629/jars/graphframes.jar with timestamp 1797787298991
+26/12/20 17:21:39 INFO SparkContext: Added JAR /opt/deps/hadoop-aws.jar at spark://jupyter:36629/jars/hadoop-aws.jar with timestamp 1797787298991
+26/12/20 17:21:39 INFO SparkContext: Added JAR /opt/deps/io.delta_delta-spark_2.12-3.2.0.jar at spark://jupyter:36629/jars/io.delta_delta-spark_2.12-3.2.0.jar with timestamp 1797787298991
+26/12/20 17:21:39 INFO SparkContext: Added JAR /opt/deps/io.delta_delta-storage-3.2.0.jar at spark://jupyter:36629/jars/io.delta_delta-storage-3.2.0.jar with timestamp 1797787298991
+26/12/20 17:21:39 INFO SparkContext: Added JAR /opt/deps/org.antlr_antlr4-runtime-4.9.3.jar at spark://jupyter:36629/jars/org.antlr_antlr4-runtime-4.9.3.jar with timestamp 1797787298991
+26/12/20 17:21:39 INFO SparkContext: Added JAR /opt/deps/org.apache.commons_commons-pool2-2.11.1.jar at spark://jupyter:36629/jars/org.apache.commons_commons-pool2-2.11.1.jar with timestamp 1797787298991
+26/12/20 17:21:39 INFO SparkContext: Added JAR /opt/deps/org.apache.hadoop_hadoop-client-api-3.3.4.jar at spark://jupyter:36629/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar with timestamp 1797787298991
+26/12/20 17:21:39 INFO SparkContext: Added JAR /opt/deps/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar at spark://jupyter:36629/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar with timestamp 1797787298991
+26/12/20 17:21:39 INFO SparkContext: Added JAR /opt/deps/org.apache.kafka_kafka-clients-3.4.1.jar at spark://jupyter:36629/jars/org.apache.kafka_kafka-clients-3.4.1.jar with timestamp 1797787298991
+26/12/20 17:21:39 INFO SparkContext: Added JAR /opt/deps/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.6.jar at spark://jupyter:36629/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.6.jar with timestamp 1797787298991
+26/12/20 17:21:39 INFO SparkContext: Added JAR /opt/deps/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.6.jar at spark://jupyter:36629/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.6.jar with timestamp 1797787298991
+26/12/20 17:21:39 INFO SparkContext: Added JAR /opt/deps/org.lz4_lz4-java-1.8.0.jar at spark://jupyter:36629/jars/org.lz4_lz4-java-1.8.0.jar with timestamp 1797787298991
+26/12/20 17:21:39 INFO SparkContext: Added JAR /opt/deps/org.slf4j_slf4j-api-2.0.7.jar at spark://jupyter:36629/jars/org.slf4j_slf4j-api-2.0.7.jar with timestamp 1797787298991
+26/12/20 17:21:39 INFO SparkContext: Added JAR /opt/deps/org.xerial.snappy_snappy-java-1.1.10.5.jar at spark://jupyter:36629/jars/org.xerial.snappy_snappy-java-1.1.10.5.jar with timestamp 1797787298991
+26/12/20 17:21:39 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+26/12/20 17:21:39 INFO TransportClientFactory: Successfully created connection to spark-master/172.18.0.5:7077 after 32 ms (0 ms spent in bootstraps)
+26/12/20 17:21:40 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261220172140-0003
+26/12/20 17:21:40 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261220172140-0003/0 on worker-20261220172019-spark-worker-1-45139 (spark-worker-1:45139) with 2 core(s)
+26/12/20 17:21:40 INFO StandaloneSchedulerBackend: Granted executor ID app-20261220172140-0003/0 on hostPort spark-worker-1:45139 with 2 core(s), 1024.0 MiB RAM
+26/12/20 17:21:40 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261220172140-0003/1 on worker-20261220172020-spark-worker-2-43891 (spark-worker-2:43891) with 2 core(s)
+26/12/20 17:21:40 INFO StandaloneSchedulerBackend: Granted executor ID app-20261220172140-0003/1 on hostPort spark-worker-2:43891 with 2 core(s), 1024.0 MiB RAM
+26/12/20 17:21:40 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 45347.
+26/12/20 17:21:40 INFO NettyBlockTransferService: Server created on jupyter 0.0.0.0:45347
+26/12/20 17:21:40 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/20 17:21:40 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, jupyter, 45347, None)
+26/12/20 17:21:40 INFO BlockManagerMasterEndpoint: Registering block manager jupyter:45347 with 434.4 MiB RAM, BlockManagerId(driver, jupyter, 45347, None)
+26/12/20 17:21:40 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, jupyter, 45347, None)
+26/12/20 17:21:40 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261220172140-0003/0 is now RUNNING
+26/12/20 17:21:40 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, jupyter, 45347, None)
+26/12/20 17:21:40 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261220172140-0003/1 is now RUNNING
+26/12/20 17:21:40 INFO SingleEventLogFileWriter: Logging events to file:/spark-events/app-20261220172140-0003.inprogress
+26/12/20 17:21:43 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.18.0.7:50568) with ID 1,  ResourceProfileId 0
+26/12/20 17:21:43 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.18.0.8:55106) with ID 0,  ResourceProfileId 0
+26/12/20 17:21:43 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 1.0
+26/12/20 17:21:43 INFO BlockManagerMasterEndpoint: Registering block manager spark-worker-2:35629 with 434.4 MiB RAM, BlockManagerId(1, spark-worker-2, 35629, None)
+26/12/20 17:21:43 INFO BlockManagerMasterEndpoint: Registering block manager spark-worker-1:44651 with 434.4 MiB RAM, BlockManagerId(0, spark-worker-1, 44651, None)
+26/12/20 17:21:43 WARN SparkContext: Spark is not running in local mode, therefore the checkpoint directory must not be on the local filesystem. Directory 'file:///spark-checkpoints/partie-4-6aaebef69bbc45ea852dfde4de31408e' appears to be on the local filesystem.
+26/12/20 17:21:44 WARN MetricsConfig: Cannot locate configuration: tried hadoop-metrics2-s3a-file-system.properties,hadoop-metrics2.properties
+Sommets : 7138 | Arêtes : 13006 | Commandes orphelines écartées : 41
+
+Top 10 des restaurants par nombre de clients distincts
++-----+--------+------------------------------+----------+
+|id   |inDegree|name                          |city      |
++-----+--------+------------------------------+----------+
+|R-157|483     |Brothers Burger - Belvédère   |Casablanca|
+|R-188|279     |Smash Big - Agdal             |Rabat     |
+|R-013|231     |Rôtisserie Golden - Guéliz    |Marrakech |
+|R-147|215     |Royal Tacos - Akkari          |Rabat     |
+|R-153|211     |Restaurant Chez Hamid - Maârif|Casablanca|
+|R-012|204     |Pizza Napoli - Bourgogne      |Casablanca|
+|R-098|195     |Restaurant Tafilalet - Akkari |Rabat     |
+|R-158|187     |Sicilia Pizza - Beni Makada   |Tanger    |
+|R-062|175     |Saigon Asian Food - Agdal     |Rabat     |
+|R-011|172     |Restaurant Lmima - Aïn Sebaâ  |Casablanca|
++-----+--------+------------------------------+----------+
+
+
+Top 10 des clients par nombre de restaurants distincts
++-------+---------+
+|id     |outDegree|
++-------+---------+
+|C-03378|13       |
+|C-10221|10       |
+|C-10318|10       |
+|C-10879|10       |
+|C-00114|9        |
+|C-00870|9        |
+|C-02504|9        |
+|C-03771|9        |
+|C-06677|9        |
+|C-07025|9        |
++-------+---------+
+
+
+Top 10 PageRank des restaurants (resetProbability=0.15, maxIter=10)
++-----+------------+------------------------------+----------+
+|id   |pagerank    |name                          |city      |
++-----+------------+------------------------------+----------+
+|R-157|125.37173455|Brothers Burger - Belvédère   |Casablanca|
+|R-188|72.72987676 |Smash Big - Agdal             |Rabat     |
+|R-013|61.82130777 |Rôtisserie Golden - Guéliz    |Marrakech |
+|R-153|56.7677587  |Restaurant Chez Hamid - Maârif|Casablanca|
+|R-147|54.20352408 |Royal Tacos - Akkari          |Rabat     |
+|R-158|51.51180148 |Sicilia Pizza - Beni Makada   |Tanger    |
+|R-012|50.61344205 |Pizza Napoli - Bourgogne      |Casablanca|
+|R-098|47.98931681 |Restaurant Tafilalet - Akkari |Rabat     |
+|R-062|45.83177539 |Saigon Asian Food - Agdal     |Rabat     |
+|R-011|44.20107813 |Restaurant Lmima - Aïn Sebaâ  |Casablanca|
++-----+------------+------------------------------+----------+
+
+Composantes connexes : 16 | Plus grande : 3164 sommets
+
+Exemples de motifs de même catégorie
++-------+------------+------------+--------+----------+
+|client |restaurant_1|restaurant_2|category|city      |
++-------+------------+------------+--------+----------+
+|C-00023|R-028       |R-164       |sandwich|Casablanca|
+|C-00033|R-097       |R-099       |tacos   |Tanger    |
+|C-00045|R-013       |R-110       |poulet  |Marrakech |
+|C-00045|R-013       |R-186       |poulet  |Marrakech |
+|C-00045|R-100       |R-131       |burger  |Marrakech |
++-------+------------+------------+--------+----------+
+
+
+Recommandation pour C-00023 : même ville et catégorie, restaurant non visité
++-----+--------+----------+--------+----------------------------+
+|id   |category|city      |inDegree|name                        |
++-----+--------+----------+--------+----------------------------+
+|R-159|sandwich|Casablanca|88      |Sandwicherie Rapido - Maârif|
++-----+--------+----------+--------+----------------------------+
+
+
+CA par restaurant : aggregateMessages = groupBy, égalité vérifiée sur tous les résultats.
+
+Extrait des CA calculés (MAD)
++-----+-----------+-------+
+|id   |ca_centimes|ca_mad |
++-----+-----------+-------+
+|R-157|8505700    |85057.0|
+|R-188|5549100    |55491.0|
+|R-062|3986900    |39869.0|
+|R-012|3983850    |39838.5|
+|R-158|3901200    |39012.0|
+|R-013|3891150    |38911.5|
+|R-109|3833200    |38332.0|
+|R-153|3587500    |35875.0|
+|R-130|3452950    |34529.5|
+|R-098|3425400    |34254.0|
++-----+-----------+-------+
+

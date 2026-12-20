@@ -1,0 +1,1095 @@
+mc-1  | mc: <ERROR> Unable to initialize new alias from the provided credentials. Get "http://minio:9000/probe-bsign-l0tjfx6clfge30bqemwlby9stnaq9n/?location=": dial tcp 172.18.0.4:9000: connect: connection refused.
+mc-1  | Added `local` successfully.
+mc-1  | Bucket created successfully `local/lake`.
+minio-1  | INFO: Formatting 1st pool, 1 set(s), 1 drives per set.
+jupyter-1  | [I 2026-12-20 17:20:22.031 ServerApp] jupyter_lsp | extension was successfully linked.
+jupyter-1  | [I 2026-12-20 17:20:22.034 ServerApp] jupyter_server_terminals | extension was successfully linked.
+jupyter-1  | [I 2026-12-20 17:20:22.038 ServerApp] jupyterlab | extension was successfully linked.
+minio-1    | INFO: WARNING: Host local has more than 0 drives of set. A host failure will result in data becoming unavailable.
+minio-1    | MinIO Object Storage Server
+minio-1    | Copyright: 2015-2026 MinIO, Inc.
+minio-1    | License: GNU AGPLv3 - https://www.gnu.org/licenses/agpl-3.0.html
+minio-1    | Version: RELEASE.2025-09-07T16-13-09Z (go1.24.6 linux/amd64)
+minio-1    | 
+minio-1    | API: http://172.18.0.4:9000  http://127.0.0.1:9000 
+minio-1    | WebUI: http://172.18.0.4:9001 http://127.0.0.1:9001  
+minio-1    | 
+minio-1    | Docs: https://docs.min.io
+jupyter-1  | [I 2026-12-20 17:20:22.039 ServerApp] Writing Jupyter server cookie secret to /root/.local/share/jupyter/runtime/jupyter_cookie_secret
+jupyter-1  | [I 2026-12-20 17:20:22.329 ServerApp] notebook_shim | extension was successfully linked.
+jupyter-1  | [I 2026-12-20 17:20:22.345 ServerApp] notebook_shim | extension was successfully loaded.
+jupyter-1  | [I 2026-12-20 17:20:22.348 ServerApp] jupyter_lsp | extension was successfully loaded.
+jupyter-1  | [I 2026-12-20 17:20:22.349 ServerApp] jupyter_server_terminals | extension was successfully loaded.
+jupyter-1  | [I 2026-12-20 17:20:22.351 LabApp] JupyterLab extension loaded from /opt/venv/lib/python3.10/site-packages/jupyterlab
+jupyter-1  | [I 2026-12-20 17:20:22.351 LabApp] JupyterLab application directory is /opt/venv/share/jupyter/lab
+jupyter-1  | [I 2026-12-20 17:20:22.351 LabApp] Extension Manager is 'pypi'.
+jupyter-1  | [I 2026-12-20 17:20:22.391 ServerApp] jupyterlab | extension was successfully loaded.
+jupyter-1  | [I 2026-12-20 17:20:22.392 ServerApp] Serving notebooks from local directory: /work
+jupyter-1  | [I 2026-12-20 17:20:22.392 ServerApp] Jupyter Server 2.21.3 is running at:
+jupyter-1  | [I 2026-12-20 17:20:22.392 ServerApp] http://0.0.0.0:8888/lab?token=...
+jupyter-1  | [I 2026-12-20 17:20:22.392 ServerApp]     http://127.0.0.1:8888/lab?token=...
+jupyter-1  | [I 2026-12-20 17:20:22.392 ServerApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
+jupyter-1  | [I 2026-12-20 17:20:22.409 ServerApp] Skipped non-installed server(s): basedpyright, bash-language-server, dockerfile-language-server-nodejs, javascript-typescript-langserver, jedi-language-server, julia-language-server, pyrefly, pyright, python-language-server, python-lsp-server, r-languageserver, sql-language-server, texlab, typescript-language-server, unified-language-server, vscode-css-languageserver-bin, vscode-html-languageserver-bin, vscode-json-languageserver-bin, yaml-language-server
+spark-worker-2-1  | Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+spark-worker-2-1  | 26/12/20 17:20:18 INFO Worker: Started daemon with process name: 1@spark-worker-2
+spark-worker-2-1  | 26/12/20 17:20:18 INFO SignalUtils: Registering signal handler for TERM
+spark-worker-2-1  | 26/12/20 17:20:18 INFO SignalUtils: Registering signal handler for HUP
+spark-worker-2-1  | 26/12/20 17:20:18 INFO SignalUtils: Registering signal handler for INT
+spark-worker-2-1  | 26/12/20 17:20:19 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+spark-worker-2-1  | 26/12/20 17:20:19 INFO SecurityManager: Changing view acls to: root
+spark-worker-2-1  | 26/12/20 17:20:19 INFO SecurityManager: Changing modify acls to: root
+spark-worker-2-1  | 26/12/20 17:20:19 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-2-1  | 26/12/20 17:20:19 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-2-1  | 26/12/20 17:20:19 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+spark-worker-2-1  | 26/12/20 17:20:19 INFO Utils: Successfully started service 'sparkWorker' on port 43891.
+spark-worker-2-1  | 26/12/20 17:20:19 INFO Worker: Worker decommissioning not enabled.
+spark-worker-2-1  | 26/12/20 17:20:20 INFO Worker: Starting Spark worker spark-worker-2:43891 with 2 cores, 1536.0 MiB RAM
+spark-worker-2-1  | 26/12/20 17:20:20 INFO Worker: Running Spark version 3.5.6
+spark-worker-2-1  | 26/12/20 17:20:20 INFO Worker: Spark home: /opt/spark
+spark-worker-2-1  | 26/12/20 17:20:20 INFO ResourceUtils: ==============================================================
+spark-worker-2-1  | 26/12/20 17:20:20 INFO ResourceUtils: No custom resources configured for spark.worker.
+spark-worker-2-1  | 26/12/20 17:20:20 INFO ResourceUtils: ==============================================================
+spark-worker-2-1  | 26/12/20 17:20:20 INFO JettyUtils: Start Jetty 0.0.0.0:8081 for WorkerUI
+spark-worker-2-1  | 26/12/20 17:20:20 INFO Utils: Successfully started service 'WorkerUI' on port 8081.
+spark-worker-2-1  | 26/12/20 17:20:20 INFO WorkerWebUI: Bound WorkerWebUI to 0.0.0.0, and started at http://spark-worker-2:8081
+spark-worker-2-1  | 26/12/20 17:20:20 INFO Worker: Connecting to master spark-master:7077...
+spark-worker-2-1  | 26/12/20 17:20:20 INFO TransportClientFactory: Successfully created connection to spark-master/172.18.0.5:7077 after 86 ms (0 ms spent in bootstraps)
+spark-worker-2-1  | 26/12/20 17:20:21 INFO Worker: Successfully registered with master spark://spark-master:7077
+spark-worker-2-1  | 26/12/20 17:20:29 INFO Worker: Asked to launch executor app-20261220172029-0000/1 for FastFood J1 - Partie 1 - Cluster
+spark-worker-2-1  | 26/12/20 17:20:29 INFO SecurityManager: Changing view acls to: root
+spark-worker-2-1  | 26/12/20 17:20:29 INFO SecurityManager: Changing modify acls to: root
+spark-worker-2-1  | 26/12/20 17:20:29 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-2-1  | 26/12/20 17:20:29 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-2-1  | 26/12/20 17:20:29 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+spark-worker-2-1  | 26/12/20 17:20:29 INFO ExecutorRunner: Launch command: "/opt/java/openjdk/bin/java" "-cp" "/opt/spark/conf:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=36433" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@jupyter:36433" "--executor-id" "1" "--hostname" "spark-worker-2" "--cores" "2" "--app-id" "app-20261220172029-0000" "--worker-url" "spark://Worker@spark-worker-2:43891" "--resourceProfileId" "0"
+spark-worker-2-1  | 26/12/20 17:20:38 INFO Worker: Asked to kill executor app-20261220172029-0000/1
+spark-worker-2-1  | 26/12/20 17:20:38 INFO ExecutorRunner: Runner thread for executor app-20261220172029-0000/1 interrupted
+spark-worker-2-1  | 26/12/20 17:20:38 INFO ExecutorRunner: Killing process!
+spark-worker-2-1  | 26/12/20 17:20:39 INFO Worker: Executor app-20261220172029-0000/1 finished with state KILLED exitStatus 143
+spark-worker-2-1  | 26/12/20 17:20:39 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 1
+spark-worker-2-1  | 26/12/20 17:20:39 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261220172029-0000, execId=1)
+spark-worker-2-1  | 26/12/20 17:20:39 INFO ExternalShuffleBlockResolver: Application app-20261220172029-0000 removed, cleanupLocalDirs = true
+spark-worker-2-1  | 26/12/20 17:20:39 INFO Worker: Cleaning up local directories for application app-20261220172029-0000
+spark-worker-2-1  | 26/12/20 17:20:42 INFO Worker: Asked to launch executor app-20261220172042-0001/1 for FastFood J1 - Partie 2 - RDD
+spark-worker-2-1  | 26/12/20 17:20:42 INFO SecurityManager: Changing view acls to: root
+spark-worker-2-1  | 26/12/20 17:20:42 INFO SecurityManager: Changing modify acls to: root
+spark-worker-2-1  | 26/12/20 17:20:42 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-2-1  | 26/12/20 17:20:42 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-2-1  | 26/12/20 17:20:42 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+spark-worker-2-1  | 26/12/20 17:20:42 INFO ExecutorRunner: Launch command: "/opt/java/openjdk/bin/java" "-cp" "/opt/spark/conf:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=38417" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@jupyter:38417" "--executor-id" "1" "--hostname" "spark-worker-2" "--cores" "2" "--app-id" "app-20261220172042-0001" "--worker-url" "spark://Worker@spark-worker-2:43891" "--resourceProfileId" "0"
+spark-worker-2-1  | 26/12/20 17:20:59 INFO Worker: Asked to kill executor app-20261220172042-0001/1
+spark-worker-2-1  | 26/12/20 17:20:59 INFO ExecutorRunner: Runner thread for executor app-20261220172042-0001/1 interrupted
+spark-worker-2-1  | 26/12/20 17:20:59 INFO ExecutorRunner: Killing process!
+spark-worker-2-1  | 26/12/20 17:20:59 INFO Worker: Executor app-20261220172042-0001/1 finished with state KILLED exitStatus 143
+spark-worker-2-1  | 26/12/20 17:20:59 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 1
+spark-worker-2-1  | 26/12/20 17:20:59 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261220172042-0001, execId=1)
+spark-worker-2-1  | 26/12/20 17:20:59 INFO ExternalShuffleBlockResolver: Application app-20261220172042-0001 removed, cleanupLocalDirs = true
+spark-worker-2-1  | 26/12/20 17:20:59 INFO Worker: Cleaning up local directories for application app-20261220172042-0001
+spark-worker-2-1  | 26/12/20 17:21:03 INFO Worker: Asked to launch executor app-20261220172103-0002/1 for FastFood J1 - Partie 3 - DataFrames
+spark-worker-2-1  | 26/12/20 17:21:03 INFO SecurityManager: Changing view acls to: root
+spark-worker-2-1  | 26/12/20 17:21:03 INFO SecurityManager: Changing modify acls to: root
+spark-worker-2-1  | 26/12/20 17:21:03 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-2-1  | 26/12/20 17:21:03 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-2-1  | 26/12/20 17:21:03 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+spark-worker-2-1  | 26/12/20 17:21:03 INFO ExecutorRunner: Launch command: "/opt/java/openjdk/bin/java" "-cp" "/opt/spark/conf:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=45853" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@jupyter:45853" "--executor-id" "1" "--hostname" "spark-worker-2" "--cores" "2" "--app-id" "app-20261220172103-0002" "--worker-url" "spark://Worker@spark-worker-2:43891" "--resourceProfileId" "0"
+spark-worker-2-1  | 26/12/20 17:21:36 INFO Worker: Asked to kill executor app-20261220172103-0002/1
+spark-worker-2-1  | 26/12/20 17:21:36 INFO ExecutorRunner: Runner thread for executor app-20261220172103-0002/1 interrupted
+spark-worker-2-1  | 26/12/20 17:21:36 INFO ExecutorRunner: Killing process!
+spark-worker-2-1  | 26/12/20 17:21:36 INFO Worker: Executor app-20261220172103-0002/1 finished with state KILLED exitStatus 143
+spark-worker-2-1  | 26/12/20 17:21:36 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 1
+spark-worker-2-1  | 26/12/20 17:21:36 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261220172103-0002, execId=1)
+spark-worker-2-1  | 26/12/20 17:21:36 INFO ExternalShuffleBlockResolver: Application app-20261220172103-0002 removed, cleanupLocalDirs = true
+spark-worker-2-1  | 26/12/20 17:21:36 INFO Worker: Cleaning up local directories for application app-20261220172103-0002
+spark-worker-2-1  | 26/12/20 17:21:40 INFO Worker: Asked to launch executor app-20261220172140-0003/1 for FastFood J1 - Partie 4 - GraphFrames
+spark-worker-2-1  | 26/12/20 17:21:40 INFO SecurityManager: Changing view acls to: root
+spark-worker-2-1  | 26/12/20 17:21:40 INFO SecurityManager: Changing modify acls to: root
+spark-worker-2-1  | 26/12/20 17:21:40 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-2-1  | 26/12/20 17:21:40 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-2-1  | 26/12/20 17:21:40 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+spark-worker-2-1  | 26/12/20 17:21:40 INFO ExecutorRunner: Launch command: "/opt/java/openjdk/bin/java" "-cp" "/opt/spark/conf:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=36629" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@jupyter:36629" "--executor-id" "1" "--hostname" "spark-worker-2" "--cores" "2" "--app-id" "app-20261220172140-0003" "--worker-url" "spark://Worker@spark-worker-2:43891" "--resourceProfileId" "0"
+spark-worker-2-1  | 26/12/20 17:22:21 INFO Worker: Asked to kill executor app-20261220172140-0003/1
+spark-worker-2-1  | 26/12/20 17:22:21 INFO ExecutorRunner: Runner thread for executor app-20261220172140-0003/1 interrupted
+spark-worker-2-1  | 26/12/20 17:22:21 INFO ExecutorRunner: Killing process!
+spark-worker-2-1  | 26/12/20 17:22:21 INFO Worker: Executor app-20261220172140-0003/1 finished with state KILLED exitStatus 143
+spark-worker-2-1  | 26/12/20 17:22:21 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 1
+spark-worker-2-1  | 26/12/20 17:22:21 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261220172140-0003, execId=1)
+spark-worker-2-1  | 26/12/20 17:22:21 INFO ExternalShuffleBlockResolver: Application app-20261220172140-0003 removed, cleanupLocalDirs = true
+spark-worker-2-1  | 26/12/20 17:22:21 INFO Worker: Cleaning up local directories for application app-20261220172140-0003
+spark-worker-2-1  | 26/12/20 17:22:27 INFO Worker: Asked to launch executor app-20261220172227-0005/0 for FastFood - Partie 6 - Production
+spark-worker-2-1  | 26/12/20 17:22:27 INFO SecurityManager: Changing view acls to: root
+spark-worker-2-1  | 26/12/20 17:22:27 INFO SecurityManager: Changing modify acls to: root
+spark-worker-2-1  | 26/12/20 17:22:27 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-2-1  | 26/12/20 17:22:27 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-2-1  | 26/12/20 17:22:27 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+spark-worker-2-1  | 26/12/20 17:22:27 INFO ExecutorRunner: Launch command: "/opt/java/openjdk/bin/java" "-cp" "/opt/spark/conf:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=36373" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@jupyter:36373" "--executor-id" "0" "--hostname" "spark-worker-2" "--cores" "2" "--app-id" "app-20261220172227-0005" "--worker-url" "spark://Worker@spark-worker-2:43891" "--resourceProfileId" "0"
+spark-worker-2-1  | 26/12/20 17:24:27 INFO Worker: Asked to kill executor app-20261220172227-0005/0
+spark-worker-2-1  | 26/12/20 17:24:27 INFO ExecutorRunner: Runner thread for executor app-20261220172227-0005/0 interrupted
+spark-worker-2-1  | 26/12/20 17:24:27 INFO ExecutorRunner: Killing process!
+spark-worker-2-1  | 26/12/20 17:24:27 INFO Worker: Executor app-20261220172227-0005/0 finished with state KILLED exitStatus 143
+spark-worker-2-1  | 26/12/20 17:24:27 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+spark-worker-2-1  | 26/12/20 17:24:27 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261220172227-0005, execId=0)
+spark-worker-2-1  | 26/12/20 17:24:27 INFO ExternalShuffleBlockResolver: Application app-20261220172227-0005 removed, cleanupLocalDirs = true
+spark-worker-2-1  | 26/12/20 17:24:27 INFO Worker: Cleaning up local directories for application app-20261220172227-0005
+spark-worker-2-1  | 26/12/20 17:24:31 INFO Worker: Asked to launch executor app-20261220172431-0006/0 for FastFood - Partie 6 - Production
+spark-worker-2-1  | 26/12/20 17:24:31 INFO SecurityManager: Changing view acls to: root
+spark-worker-2-1  | 26/12/20 17:24:31 INFO SecurityManager: Changing modify acls to: root
+spark-worker-2-1  | 26/12/20 17:24:31 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-2-1  | 26/12/20 17:24:31 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-2-1  | 26/12/20 17:24:31 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+spark-worker-2-1  | 26/12/20 17:24:31 INFO ExecutorRunner: Launch command: "/opt/java/openjdk/bin/java" "-cp" "/opt/spark/conf:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=44043" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@jupyter:44043" "--executor-id" "0" "--hostname" "spark-worker-2" "--cores" "2" "--app-id" "app-20261220172431-0006" "--worker-url" "spark://Worker@spark-worker-2:43891" "--resourceProfileId" "0"
+spark-worker-2-1  | 26/12/20 17:24:57 INFO Worker: Asked to kill executor app-20261220172431-0006/0
+spark-worker-2-1  | 26/12/20 17:24:57 INFO ExecutorRunner: Runner thread for executor app-20261220172431-0006/0 interrupted
+spark-worker-2-1  | 26/12/20 17:24:57 INFO ExecutorRunner: Killing process!
+spark-worker-2-1  | 26/12/20 17:24:57 INFO Worker: Executor app-20261220172431-0006/0 finished with state KILLED exitStatus 143
+spark-worker-2-1  | 26/12/20 17:24:57 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+spark-worker-2-1  | 26/12/20 17:24:57 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261220172431-0006, execId=0)
+spark-worker-2-1  | 26/12/20 17:24:57 INFO ExternalShuffleBlockResolver: Application app-20261220172431-0006 removed, cleanupLocalDirs = true
+spark-worker-2-1  | 26/12/20 17:24:57 INFO Worker: Cleaning up local directories for application app-20261220172431-0006
+spark-worker-2-1  | 26/12/20 17:25:01 INFO Worker: Asked to launch executor app-20261220172501-0007/0 for FastFood - Recovery snapshot
+spark-worker-2-1  | 26/12/20 17:25:01 INFO SecurityManager: Changing view acls to: root
+spark-worker-2-1  | 26/12/20 17:25:01 INFO SecurityManager: Changing modify acls to: root
+spark-worker-2-1  | 26/12/20 17:25:01 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-2-1  | 26/12/20 17:25:01 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-2-1  | 26/12/20 17:25:01 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+spark-worker-2-1  | 26/12/20 17:25:01 INFO ExecutorRunner: Launch command: "/opt/java/openjdk/bin/java" "-cp" "/opt/spark/conf:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=34053" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@jupyter:34053" "--executor-id" "0" "--hostname" "spark-worker-2" "--cores" "2" "--app-id" "app-20261220172501-0007" "--worker-url" "spark://Worker@spark-worker-2:43891" "--resourceProfileId" "0"
+spark-worker-2-1  | 26/12/20 17:25:25 INFO Worker: Asked to kill executor app-20261220172501-0007/0
+spark-worker-2-1  | 26/12/20 17:25:25 INFO ExecutorRunner: Runner thread for executor app-20261220172501-0007/0 interrupted
+spark-worker-2-1  | 26/12/20 17:25:25 INFO ExecutorRunner: Killing process!
+spark-worker-2-1  | 26/12/20 17:25:25 INFO Worker: Executor app-20261220172501-0007/0 finished with state KILLED exitStatus 143
+spark-worker-2-1  | 26/12/20 17:25:25 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+spark-worker-2-1  | 26/12/20 17:25:25 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261220172501-0007, execId=0)
+spark-worker-2-1  | 26/12/20 17:25:25 INFO Worker: Cleaning up local directories for application app-20261220172501-0007
+spark-worker-2-1  | 26/12/20 17:25:25 INFO ExternalShuffleBlockResolver: Application app-20261220172501-0007 removed, cleanupLocalDirs = true
+spark-worker-2-1  | 26/12/20 17:27:28 INFO Worker: Asked to launch executor app-20261220172728-0008/0 for FastFood - Partie 6 - Production
+spark-worker-2-1  | 26/12/20 17:27:28 INFO SecurityManager: Changing view acls to: root
+spark-worker-2-1  | 26/12/20 17:27:28 INFO SecurityManager: Changing modify acls to: root
+spark-worker-2-1  | 26/12/20 17:27:28 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-2-1  | 26/12/20 17:27:28 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-2-1  | 26/12/20 17:27:28 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+spark-worker-2-1  | 26/12/20 17:27:28 INFO ExecutorRunner: Launch command: "/opt/java/openjdk/bin/java" "-cp" "/opt/spark/conf:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=33281" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@jupyter:33281" "--executor-id" "0" "--hostname" "spark-worker-2" "--cores" "2" "--app-id" "app-20261220172728-0008" "--worker-url" "spark://Worker@spark-worker-2:43891" "--resourceProfileId" "0"
+spark-worker-2-1  | 26/12/20 17:29:28 INFO Worker: Asked to kill executor app-20261220172728-0008/0
+spark-worker-2-1  | 26/12/20 17:29:28 INFO ExecutorRunner: Runner thread for executor app-20261220172728-0008/0 interrupted
+spark-worker-2-1  | 26/12/20 17:29:28 INFO ExecutorRunner: Killing process!
+spark-worker-2-1  | 26/12/20 17:29:28 INFO Worker: Executor app-20261220172728-0008/0 finished with state KILLED exitStatus 143
+spark-worker-2-1  | 26/12/20 17:29:28 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+spark-worker-2-1  | 26/12/20 17:29:28 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261220172728-0008, execId=0)
+spark-worker-2-1  | 26/12/20 17:29:28 INFO ExternalShuffleBlockResolver: Application app-20261220172728-0008 removed, cleanupLocalDirs = true
+spark-worker-2-1  | 26/12/20 17:29:28 INFO Worker: Cleaning up local directories for application app-20261220172728-0008
+spark-worker-2-1  | 26/12/20 17:29:31 INFO Worker: Asked to launch executor app-20261220172931-0009/0 for FastFood - Recovery snapshot
+spark-worker-2-1  | 26/12/20 17:29:31 INFO SecurityManager: Changing view acls to: root
+spark-worker-2-1  | 26/12/20 17:29:31 INFO SecurityManager: Changing modify acls to: root
+spark-worker-2-1  | 26/12/20 17:29:31 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-2-1  | 26/12/20 17:29:31 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-2-1  | 26/12/20 17:29:31 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+spark-worker-2-1  | 26/12/20 17:29:31 INFO ExecutorRunner: Launch command: "/opt/java/openjdk/bin/java" "-cp" "/opt/spark/conf:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=46267" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@jupyter:46267" "--executor-id" "0" "--hostname" "spark-worker-2" "--cores" "2" "--app-id" "app-20261220172931-0009" "--worker-url" "spark://Worker@spark-worker-2:43891" "--resourceProfileId" "0"
+spark-worker-2-1  | 26/12/20 17:29:38 INFO ExternalShuffleBlockResolver: Application app-20261220172226-0004 removed, cleanupLocalDirs = true
+spark-worker-2-1  | 26/12/20 17:29:54 INFO Worker: Asked to kill executor app-20261220172931-0009/0
+spark-worker-2-1  | 26/12/20 17:29:54 INFO ExecutorRunner: Runner thread for executor app-20261220172931-0009/0 interrupted
+spark-worker-2-1  | 26/12/20 17:29:54 INFO ExecutorRunner: Killing process!
+spark-worker-2-1  | 26/12/20 17:29:54 INFO Worker: Executor app-20261220172931-0009/0 finished with state KILLED exitStatus 143
+spark-worker-2-1  | 26/12/20 17:29:54 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+spark-worker-2-1  | 26/12/20 17:29:54 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261220172931-0009, execId=0)
+spark-worker-2-1  | 26/12/20 17:29:54 INFO ExternalShuffleBlockResolver: Application app-20261220172931-0009 removed, cleanupLocalDirs = true
+spark-worker-2-1  | 26/12/20 17:29:54 INFO Worker: Cleaning up local directories for application app-20261220172931-0009
+spark-worker-2-1  | 26/12/20 17:31:14 INFO ExternalShuffleBlockResolver: Application app-20261220172957-0010 removed, cleanupLocalDirs = true
+spark-worker-2-1  | 26/12/20 17:31:38 INFO ExternalShuffleBlockResolver: Application app-20261220173117-0011 removed, cleanupLocalDirs = true
+spark-worker-2-1  | 26/12/20 17:32:05 INFO ExternalShuffleBlockResolver: Application app-20261220173141-0012 removed, cleanupLocalDirs = true
+spark-master-1    | Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+spark-master-1    | 26/12/20 17:20:12 INFO Master: Started daemon with process name: 1@spark-master
+spark-master-1    | 26/12/20 17:20:12 INFO SignalUtils: Registering signal handler for TERM
+spark-master-1    | 26/12/20 17:20:12 INFO SignalUtils: Registering signal handler for HUP
+spark-master-1    | 26/12/20 17:20:12 INFO SignalUtils: Registering signal handler for INT
+spark-master-1    | 26/12/20 17:20:12 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+spark-master-1    | 26/12/20 17:20:12 INFO SecurityManager: Changing view acls to: root
+spark-worker-1-1  | Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+spark-worker-1-1  | 26/12/20 17:20:18 INFO Worker: Started daemon with process name: 1@spark-worker-1
+spark-worker-1-1  | 26/12/20 17:20:18 INFO SignalUtils: Registering signal handler for TERM
+spark-worker-1-1  | 26/12/20 17:20:18 INFO SignalUtils: Registering signal handler for HUP
+spark-worker-1-1  | 26/12/20 17:20:18 INFO SignalUtils: Registering signal handler for INT
+spark-worker-1-1  | 26/12/20 17:20:19 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+spark-worker-1-1  | 26/12/20 17:20:19 INFO SecurityManager: Changing view acls to: root
+spark-worker-1-1  | 26/12/20 17:20:19 INFO SecurityManager: Changing modify acls to: root
+spark-worker-1-1  | 26/12/20 17:20:19 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-1-1  | 26/12/20 17:20:19 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-1-1  | 26/12/20 17:20:19 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+spark-worker-1-1  | 26/12/20 17:20:19 INFO Utils: Successfully started service 'sparkWorker' on port 45139.
+spark-worker-1-1  | 26/12/20 17:20:19 INFO Worker: Worker decommissioning not enabled.
+spark-worker-1-1  | 26/12/20 17:20:20 INFO Worker: Starting Spark worker spark-worker-1:45139 with 2 cores, 1536.0 MiB RAM
+spark-worker-1-1  | 26/12/20 17:20:20 INFO Worker: Running Spark version 3.5.6
+spark-master-1    | 26/12/20 17:20:12 INFO SecurityManager: Changing modify acls to: root
+spark-master-1    | 26/12/20 17:20:12 INFO SecurityManager: Changing view acls groups to: 
+spark-master-1    | 26/12/20 17:20:12 INFO SecurityManager: Changing modify acls groups to: 
+spark-master-1    | 26/12/20 17:20:12 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+spark-master-1    | 26/12/20 17:20:13 INFO Utils: Successfully started service 'sparkMaster' on port 7077.
+spark-master-1    | 26/12/20 17:20:13 INFO Master: Starting Spark master at spark://spark-master:7077
+spark-master-1    | 26/12/20 17:20:13 INFO Master: Running Spark version 3.5.6
+spark-master-1    | 26/12/20 17:20:13 INFO JettyUtils: Start Jetty 0.0.0.0:8080 for MasterUI
+spark-master-1    | 26/12/20 17:20:13 INFO Utils: Successfully started service 'MasterUI' on port 8080.
+spark-master-1    | 26/12/20 17:20:13 INFO MasterWebUI: Bound MasterWebUI to 0.0.0.0, and started at http://spark-master:8080
+spark-master-1    | 26/12/20 17:20:13 INFO Master: I have been elected leader! New state: ALIVE
+spark-master-1    | 26/12/20 17:20:21 INFO Master: Registering worker spark-worker-2:43891 with 2 cores, 1536.0 MiB RAM
+spark-master-1    | 26/12/20 17:20:21 INFO Master: Registering worker spark-worker-1:45139 with 2 cores, 1536.0 MiB RAM
+spark-master-1    | 26/12/20 17:20:29 INFO Master: Registering app FastFood J1 - Partie 1 - Cluster
+spark-master-1    | 26/12/20 17:20:29 INFO Master: Registered app FastFood J1 - Partie 1 - Cluster with ID app-20261220172029-0000
+spark-master-1    | 26/12/20 17:20:29 INFO Master: Start scheduling for app app-20261220172029-0000 with rpId: 0
+spark-master-1    | 26/12/20 17:20:29 INFO Master: Launching executor app-20261220172029-0000/0 on worker worker-20261220172019-spark-worker-1-45139
+spark-master-1    | 26/12/20 17:20:29 INFO Master: Launching executor app-20261220172029-0000/1 on worker worker-20261220172020-spark-worker-2-43891
+spark-master-1    | 26/12/20 17:20:29 INFO Master: Start scheduling for app app-20261220172029-0000 with rpId: 0
+spark-master-1    | 26/12/20 17:20:30 INFO Master: Start scheduling for app app-20261220172029-0000 with rpId: 0
+spark-master-1    | 26/12/20 17:20:38 INFO Master: Received unregister request from application app-20261220172029-0000
+spark-master-1    | 26/12/20 17:20:38 INFO Master: Removing app app-20261220172029-0000
+spark-master-1    | 26/12/20 17:20:39 INFO Master: 172.18.0.6:49868 got disassociated, removing it.
+spark-master-1    | 26/12/20 17:20:39 INFO Master: jupyter:36433 got disassociated, removing it.
+spark-master-1    | 26/12/20 17:20:39 WARN Master: Got status update for unknown executor app-20261220172029-0000/0
+spark-master-1    | 26/12/20 17:20:39 WARN Master: Got status update for unknown executor app-20261220172029-0000/1
+spark-master-1    | 26/12/20 17:20:42 INFO Master: Registering app FastFood J1 - Partie 2 - RDD
+spark-master-1    | 26/12/20 17:20:42 INFO Master: Registered app FastFood J1 - Partie 2 - RDD with ID app-20261220172042-0001
+spark-master-1    | 26/12/20 17:20:42 INFO Master: Start scheduling for app app-20261220172042-0001 with rpId: 0
+spark-master-1    | 26/12/20 17:20:42 INFO Master: Launching executor app-20261220172042-0001/0 on worker worker-20261220172019-spark-worker-1-45139
+spark-master-1    | 26/12/20 17:20:42 INFO Master: Launching executor app-20261220172042-0001/1 on worker worker-20261220172020-spark-worker-2-43891
+spark-master-1    | 26/12/20 17:20:42 INFO Master: Start scheduling for app app-20261220172042-0001 with rpId: 0
+spark-master-1    | 26/12/20 17:20:42 INFO Master: Start scheduling for app app-20261220172042-0001 with rpId: 0
+spark-master-1    | 26/12/20 17:20:59 INFO Master: Received unregister request from application app-20261220172042-0001
+spark-master-1    | 26/12/20 17:20:59 INFO Master: Removing app app-20261220172042-0001
+spark-master-1    | 26/12/20 17:20:59 INFO Master: 172.18.0.6:37640 got disassociated, removing it.
+kafka-1           | ===> User
+kafka-1           | uid=1000(appuser) gid=1000(appuser) groups=1000(appuser)
+kafka-1           | ===> Setting default values of environment variables if not already set.
+kafka-1           | ===> Configuring ...
+kafka-1           | Running in KRaft mode...
+kafka-1           | ===> Launching ... 
+kafka-1           | ===> Using provided cluster id 4L6g3nShT-eMCtK--X86sw ...
+kafka-1           | [0.002s][warning][cds] Unable to read generic CDS file map header from shared archive
+kafka-1           | [2026-12-20 17:20:13,606] INFO Registered kafka:type=kafka.Log4jController MBean (kafka.utils.Log4jControllerRegistration$)
+kafka-1           | [2026-12-20 17:20:13,856] INFO Setting -D jdk.tls.rejectClientInitiatedRenegotiation=true to disable client-initiated TLS renegotiation (org.apache.zookeeper.common.X509Util)
+kafka-1           | [2026-12-20 17:20:13,991] INFO Registered signal handlers for TERM, INT, HUP (org.apache.kafka.common.utils.LoggingSignalHandler)
+kafka-1           | [2026-12-20 17:20:13,993] INFO [ControllerServer id=1] Starting controller (kafka.server.ControllerServer)
+kafka-1           | [2026-12-20 17:20:14,266] INFO Updated connection-accept-rate max connection creation rate to 2147483647 (kafka.network.ConnectionQuotas)
+kafka-1           | [2026-12-20 17:20:14,290] INFO [SocketServer listenerType=CONTROLLER, nodeId=1] Created data-plane acceptor and processors for endpoint : ListenerName(CONTROLLER) (kafka.network.SocketServer)
+kafka-1           | [2026-12-20 17:20:14,292] INFO CONTROLLER: resolved wildcard host to 7dcc12abceff (org.apache.kafka.metadata.ListenerInfo)
+kafka-1           | [2026-12-20 17:20:14,295] INFO authorizerStart completed for endpoint CONTROLLER. Endpoint is now READY. (org.apache.kafka.server.network.EndpointReadyFutures)
+kafka-1           | [2026-12-20 17:20:14,296] INFO [SharedServer id=1] Starting SharedServer (kafka.server.SharedServer)
+kafka-1           | [2026-12-20 17:20:14,353] INFO [LogLoader partition=__cluster_metadata-0, dir=/var/lib/kafka/data] Loading producer state till offset 0 with message format version 2 (kafka.log.UnifiedLog$)
+kafka-1           | [2026-12-20 17:20:14,354] INFO [LogLoader partition=__cluster_metadata-0, dir=/var/lib/kafka/data] Reloading from producer snapshot and rebuilding producer state from offset 0 (kafka.log.UnifiedLog$)
+kafka-1           | [2026-12-20 17:20:14,354] INFO [LogLoader partition=__cluster_metadata-0, dir=/var/lib/kafka/data] Producer state recovery took 0ms for snapshot load and 0ms for segment recovery from offset 0 (kafka.log.UnifiedLog$)
+kafka-1           | [2026-12-20 17:20:14,547] INFO Initialized snapshots with IDs SortedSet() from /var/lib/kafka/data/__cluster_metadata-0 (kafka.raft.KafkaMetadataLog$)
+kafka-1           | [2026-12-20 17:20:14,557] INFO [raft-expiration-reaper]: Starting (kafka.raft.TimingWheelExpirationService$ExpiredOperationReaper)
+kafka-1           | [2026-12-20 17:20:14,567] INFO [RaftManager id=1] Reading KRaft snapshot and log as part of the initialization (org.apache.kafka.raft.KafkaRaftClient)
+kafka-1           | [2026-12-20 17:20:14,568] INFO [RaftManager id=1] Starting voters are VoterSet(voters={1=VoterNode(voterKey=ReplicaKey(id=1, directoryId=Optional.empty), listeners=Endpoints(endpoints={ListenerName(CONTROLLER)=kafka/172.18.0.3:9093}), supportedKRaftVersion=SupportedVersionRange[min_version:0, max_version:0])}) (org.apache.kafka.raft.KafkaRaftClient)
+spark-history-1   | Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+spark-history-1   | 26/12/20 17:20:12 INFO HistoryServer: Started daemon with process name: 1@def0ee737ae4
+spark-history-1   | 26/12/20 17:20:12 INFO SignalUtils: Registering signal handler for TERM
+spark-history-1   | 26/12/20 17:20:12 INFO SignalUtils: Registering signal handler for HUP
+spark-history-1   | 26/12/20 17:20:12 INFO SignalUtils: Registering signal handler for INT
+spark-history-1   | 26/12/20 17:20:12 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+spark-history-1   | 26/12/20 17:20:12 INFO SecurityManager: Changing view acls to: root
+spark-history-1   | 26/12/20 17:20:12 INFO SecurityManager: Changing modify acls to: root
+spark-history-1   | 26/12/20 17:20:12 INFO SecurityManager: Changing view acls groups to: 
+spark-history-1   | 26/12/20 17:20:12 INFO SecurityManager: Changing modify acls groups to: 
+spark-history-1   | 26/12/20 17:20:12 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+spark-history-1   | 26/12/20 17:20:12 INFO FsHistoryProvider: History server ui acls disabled; users with admin permissions: ; groups with admin permissions: 
+spark-history-1   | 26/12/20 17:20:13 INFO JettyUtils: Start Jetty 0.0.0.0:18080 for HistoryServerUI
+spark-history-1   | 26/12/20 17:20:13 INFO Utils: Successfully started service 'HistoryServerUI' on port 18080.
+spark-history-1   | 26/12/20 17:20:13 INFO HistoryServer: Bound HistoryServer to 0.0.0.0, and started at http://def0ee737ae4:18080
+spark-history-1   | 26/12/20 17:20:31 INFO FsHistoryProvider: Parsing file:/spark-events/app-20261220172029-0000.inprogress for listing data...
+spark-history-1   | 26/12/20 17:20:31 INFO FsHistoryProvider: Finished parsing file:/spark-events/app-20261220172029-0000.inprogress
+spark-history-1   | 26/12/20 17:20:40 INFO FsHistoryProvider: Parsing file:/spark-events/app-20261220172029-0000 for listing data...
+spark-history-1   | 26/12/20 17:20:40 INFO FsHistoryProvider: Finished parsing file:/spark-events/app-20261220172029-0000
+spark-history-1   | 26/12/20 17:20:43 INFO FsHistoryProvider: Parsing file:/spark-events/app-20261220172042-0001.inprogress for listing data...
+spark-history-1   | 26/12/20 17:20:43 INFO FsHistoryProvider: Finished parsing file:/spark-events/app-20261220172042-0001.inprogress
+spark-history-1   | 26/12/20 17:20:46 INFO FsHistoryProvider: Parsing file:/spark-events/app-20261220172042-0001.inprogress for listing data...
+spark-history-1   | 26/12/20 17:20:46 INFO FsHistoryProvider: Finished parsing file:/spark-events/app-20261220172042-0001.inprogress
+spark-history-1   | 26/12/20 17:21:01 INFO FsHistoryProvider: Parsing file:/spark-events/app-20261220172042-0001 for listing data...
+spark-history-1   | 26/12/20 17:21:01 INFO FsHistoryProvider: Finished parsing file:/spark-events/app-20261220172042-0001
+spark-history-1   | 26/12/20 17:21:04 INFO FsHistoryProvider: Parsing file:/spark-events/app-20261220172103-0002.inprogress for listing data...
+spark-history-1   | 26/12/20 17:21:04 INFO FsHistoryProvider: Finished parsing file:/spark-events/app-20261220172103-0002.inprogress
+spark-history-1   | 26/12/20 17:21:37 INFO FsHistoryProvider: Parsing file:/spark-events/app-20261220172103-0002 for listing data...
+spark-history-1   | 26/12/20 17:21:37 INFO FsHistoryProvider: Looking for end event; skipping 2171144 bytes from file:/spark-events/app-20261220172103-0002...
+spark-history-1   | 26/12/20 17:21:37 INFO FsHistoryProvider: Finished parsing file:/spark-events/app-20261220172103-0002
+spark-history-1   | 26/12/20 17:21:40 INFO FsHistoryProvider: Parsing file:/spark-events/app-20261220172140-0003.inprogress for listing data...
+spark-history-1   | 26/12/20 17:21:40 INFO FsHistoryProvider: Finished parsing file:/spark-events/app-20261220172140-0003.inprogress
+spark-history-1   | 26/12/20 17:21:43 INFO FsHistoryProvider: Parsing file:/spark-events/app-20261220172140-0003.inprogress for listing data...
+spark-history-1   | 26/12/20 17:21:43 INFO FsHistoryProvider: Finished parsing file:/spark-events/app-20261220172140-0003.inprogress
+spark-history-1   | 26/12/20 17:22:22 INFO FsHistoryProvider: Parsing file:/spark-events/app-20261220172140-0003 for listing data...
+spark-history-1   | 26/12/20 17:22:22 INFO FsHistoryProvider: Looking for end event; skipping 20946292 bytes from file:/spark-events/app-20261220172140-0003...
+spark-history-1   | 26/12/20 17:22:22 INFO FsHistoryProvider: Finished parsing file:/spark-events/app-20261220172140-0003
+spark-history-1   | 26/12/20 17:22:28 INFO FsHistoryProvider: Parsing file:/spark-events/app-20261220172227-0005.inprogress for listing data...
+spark-history-1   | 26/12/20 17:22:28 INFO FsHistoryProvider: Finished parsing file:/spark-events/app-20261220172227-0005.inprogress
+spark-history-1   | 26/12/20 17:22:28 INFO FsHistoryProvider: Parsing file:/spark-events/app-20261220172226-0004.inprogress for listing data...
+spark-history-1   | 26/12/20 17:22:28 INFO FsHistoryProvider: Finished parsing file:/spark-events/app-20261220172226-0004.inprogress
+spark-history-1   | 26/12/20 17:24:28 INFO FsHistoryProvider: Parsing file:/spark-events/app-20261220172227-0005 for listing data...
+spark-history-1   | 26/12/20 17:24:28 INFO FsHistoryProvider: Looking for end event; skipping 13617176 bytes from file:/spark-events/app-20261220172227-0005...
+spark-history-1   | 26/12/20 17:24:28 INFO FsHistoryProvider: Finished parsing file:/spark-events/app-20261220172227-0005
+spark-history-1   | 26/12/20 17:24:31 INFO FsHistoryProvider: Parsing file:/spark-events/app-20261220172431-0006.inprogress for listing data...
+spark-history-1   | 26/12/20 17:24:31 INFO FsHistoryProvider: Finished parsing file:/spark-events/app-20261220172431-0006.inprogress
+spark-history-1   | 26/12/20 17:24:58 INFO FsHistoryProvider: Parsing file:/spark-events/app-20261220172431-0006 for listing data...
+spark-history-1   | 26/12/20 17:24:58 INFO FsHistoryProvider: Looking for end event; skipping 511161 bytes from file:/spark-events/app-20261220172431-0006...
+spark-history-1   | 26/12/20 17:24:58 INFO FsHistoryProvider: Finished parsing file:/spark-events/app-20261220172431-0006
+spark-history-1   | 26/12/20 17:25:04 INFO FsHistoryProvider: Parsing file:/spark-events/app-20261220172501-0007.inprogress for listing data...
+spark-history-1   | 26/12/20 17:25:04 INFO FsHistoryProvider: Finished parsing file:/spark-events/app-20261220172501-0007.inprogress
+spark-history-1   | 26/12/20 17:25:25 INFO FsHistoryProvider: Parsing file:/spark-events/app-20261220172501-0007 for listing data...
+spark-history-1   | 26/12/20 17:25:25 INFO FsHistoryProvider: Finished parsing file:/spark-events/app-20261220172501-0007
+spark-history-1   | 26/12/20 17:27:31 INFO FsHistoryProvider: Parsing file:/spark-events/app-20261220172728-0008.inprogress for listing data...
+spark-history-1   | 26/12/20 17:27:31 INFO FsHistoryProvider: Finished parsing file:/spark-events/app-20261220172728-0008.inprogress
+spark-history-1   | 26/12/20 17:29:28 INFO FsHistoryProvider: Parsing file:/spark-events/app-20261220172728-0008 for listing data...
+spark-history-1   | 26/12/20 17:29:28 INFO FsHistoryProvider: Looking for end event; skipping 4795649 bytes from file:/spark-events/app-20261220172728-0008...
+spark-history-1   | 26/12/20 17:29:28 INFO FsHistoryProvider: Finished parsing file:/spark-events/app-20261220172728-0008
+spark-history-1   | 26/12/20 17:29:34 INFO FsHistoryProvider: Parsing file:/spark-events/app-20261220172931-0009.inprogress for listing data...
+spark-history-1   | 26/12/20 17:29:34 INFO FsHistoryProvider: Finished parsing file:/spark-events/app-20261220172931-0009.inprogress
+spark-history-1   | 26/12/20 17:29:40 INFO FsHistoryProvider: Parsing file:/spark-events/app-20261220172226-0004 for listing data...
+spark-history-1   | 26/12/20 17:29:40 INFO FsHistoryProvider: Looking for end event; skipping 19643892 bytes from file:/spark-events/app-20261220172226-0004...
+spark-history-1   | 26/12/20 17:29:40 INFO FsHistoryProvider: Finished parsing file:/spark-events/app-20261220172226-0004
+spark-history-1   | 26/12/20 17:29:55 INFO FsHistoryProvider: Parsing file:/spark-events/app-20261220172931-0009 for listing data...
+spark-history-1   | 26/12/20 17:29:55 INFO FsHistoryProvider: Finished parsing file:/spark-events/app-20261220172931-0009
+spark-history-1   | 26/12/20 17:29:58 INFO FsHistoryProvider: Parsing file:/spark-events/app-20261220172957-0010.inprogress for listing data...
+spark-history-1   | 26/12/20 17:29:58 INFO FsHistoryProvider: Finished parsing file:/spark-events/app-20261220172957-0010.inprogress
+spark-history-1   | 26/12/20 17:31:16 INFO FsHistoryProvider: Parsing file:/spark-events/app-20261220172957-0010 for listing data...
+spark-history-1   | 26/12/20 17:31:16 INFO FsHistoryProvider: Looking for end event; skipping 599918 bytes from file:/spark-events/app-20261220172957-0010...
+spark-history-1   | 26/12/20 17:31:16 INFO FsHistoryProvider: Finished parsing file:/spark-events/app-20261220172957-0010
+spark-history-1   | 26/12/20 17:31:19 INFO FsHistoryProvider: Parsing file:/spark-events/app-20261220173117-0011.inprogress for listing data...
+spark-history-1   | 26/12/20 17:31:19 INFO FsHistoryProvider: Finished parsing file:/spark-events/app-20261220173117-0011.inprogress
+spark-history-1   | 26/12/20 17:31:40 INFO FsHistoryProvider: Parsing file:/spark-events/app-20261220173117-0011 for listing data...
+spark-history-1   | 26/12/20 17:31:40 INFO FsHistoryProvider: Finished parsing file:/spark-events/app-20261220173117-0011
+spark-history-1   | 26/12/20 17:31:43 INFO FsHistoryProvider: Parsing file:/spark-events/app-20261220173141-0012.inprogress for listing data...
+spark-history-1   | 26/12/20 17:31:43 INFO FsHistoryProvider: Finished parsing file:/spark-events/app-20261220173141-0012.inprogress
+spark-history-1   | 26/12/20 17:32:07 INFO FsHistoryProvider: Parsing file:/spark-events/app-20261220173141-0012 for listing data...
+spark-history-1   | 26/12/20 17:32:07 INFO FsHistoryProvider: Looking for end event; skipping 593963 bytes from file:/spark-events/app-20261220173141-0012...
+spark-history-1   | 26/12/20 17:32:07 INFO FsHistoryProvider: Finished parsing file:/spark-events/app-20261220173141-0012
+spark-master-1    | 26/12/20 17:20:59 INFO Master: jupyter:38417 got disassociated, removing it.
+spark-master-1    | 26/12/20 17:20:59 WARN Master: Got status update for unknown executor app-20261220172042-0001/0
+spark-master-1    | 26/12/20 17:20:59 WARN Master: Got status update for unknown executor app-20261220172042-0001/1
+spark-master-1    | 26/12/20 17:21:03 INFO Master: Registering app FastFood J1 - Partie 3 - DataFrames
+spark-master-1    | 26/12/20 17:21:03 INFO Master: Registered app FastFood J1 - Partie 3 - DataFrames with ID app-20261220172103-0002
+spark-master-1    | 26/12/20 17:21:03 INFO Master: Start scheduling for app app-20261220172103-0002 with rpId: 0
+spark-master-1    | 26/12/20 17:21:03 INFO Master: Launching executor app-20261220172103-0002/0 on worker worker-20261220172019-spark-worker-1-45139
+spark-master-1    | 26/12/20 17:21:03 INFO Master: Launching executor app-20261220172103-0002/1 on worker worker-20261220172020-spark-worker-2-43891
+spark-master-1    | 26/12/20 17:21:03 INFO Master: Start scheduling for app app-20261220172103-0002 with rpId: 0
+spark-master-1    | 26/12/20 17:21:03 INFO Master: Start scheduling for app app-20261220172103-0002 with rpId: 0
+spark-master-1    | 26/12/20 17:21:36 INFO Master: Received unregister request from application app-20261220172103-0002
+spark-master-1    | 26/12/20 17:21:36 INFO Master: Removing app app-20261220172103-0002
+spark-master-1    | 26/12/20 17:21:36 INFO Master: 172.18.0.6:45300 got disassociated, removing it.
+spark-master-1    | 26/12/20 17:21:36 INFO Master: jupyter:45853 got disassociated, removing it.
+spark-master-1    | 26/12/20 17:21:36 WARN Master: Got status update for unknown executor app-20261220172103-0002/1
+spark-master-1    | 26/12/20 17:21:36 WARN Master: Got status update for unknown executor app-20261220172103-0002/0
+spark-master-1    | 26/12/20 17:21:40 INFO Master: Registering app FastFood J1 - Partie 4 - GraphFrames
+spark-master-1    | 26/12/20 17:21:40 INFO Master: Registered app FastFood J1 - Partie 4 - GraphFrames with ID app-20261220172140-0003
+spark-master-1    | 26/12/20 17:21:40 INFO Master: Start scheduling for app app-20261220172140-0003 with rpId: 0
+spark-master-1    | 26/12/20 17:21:40 INFO Master: Launching executor app-20261220172140-0003/0 on worker worker-20261220172019-spark-worker-1-45139
+spark-master-1    | 26/12/20 17:21:40 INFO Master: Launching executor app-20261220172140-0003/1 on worker worker-20261220172020-spark-worker-2-43891
+spark-master-1    | 26/12/20 17:21:40 INFO Master: Start scheduling for app app-20261220172140-0003 with rpId: 0
+spark-master-1    | 26/12/20 17:21:40 INFO Master: Start scheduling for app app-20261220172140-0003 with rpId: 0
+spark-master-1    | 26/12/20 17:22:21 INFO Master: Received unregister request from application app-20261220172140-0003
+spark-master-1    | 26/12/20 17:22:21 INFO Master: Removing app app-20261220172140-0003
+spark-master-1    | 26/12/20 17:22:21 INFO Master: 172.18.0.6:38118 got disassociated, removing it.
+spark-master-1    | 26/12/20 17:22:21 INFO Master: jupyter:36629 got disassociated, removing it.
+spark-master-1    | 26/12/20 17:22:21 WARN Master: Got status update for unknown executor app-20261220172140-0003/1
+spark-master-1    | 26/12/20 17:22:21 WARN Master: Got status update for unknown executor app-20261220172140-0003/0
+spark-master-1    | 26/12/20 17:22:26 INFO Master: Registering app FastFood - Partie 5 - Kafka streaming
+spark-master-1    | 26/12/20 17:22:26 INFO Master: Registered app FastFood - Partie 5 - Kafka streaming with ID app-20261220172226-0004
+spark-master-1    | 26/12/20 17:22:26 INFO Master: Start scheduling for app app-20261220172226-0004 with rpId: 0
+spark-master-1    | 26/12/20 17:22:26 INFO Master: Launching executor app-20261220172226-0004/0 on worker worker-20261220172019-spark-worker-1-45139
+spark-master-1    | 26/12/20 17:22:26 INFO Master: Start scheduling for app app-20261220172226-0004 with rpId: 0
+spark-master-1    | 26/12/20 17:22:27 INFO Master: Registering app FastFood - Partie 6 - Production
+spark-master-1    | 26/12/20 17:22:27 INFO Master: Registered app FastFood - Partie 6 - Production with ID app-20261220172227-0005
+spark-master-1    | 26/12/20 17:22:27 INFO Master: Start scheduling for app app-20261220172226-0004 with rpId: 0
+spark-master-1    | 26/12/20 17:22:27 INFO Master: Start scheduling for app app-20261220172227-0005 with rpId: 0
+spark-master-1    | 26/12/20 17:22:27 INFO Master: Launching executor app-20261220172227-0005/0 on worker worker-20261220172020-spark-worker-2-43891
+spark-master-1    | 26/12/20 17:22:27 INFO Master: Start scheduling for app app-20261220172226-0004 with rpId: 0
+spark-master-1    | 26/12/20 17:22:27 INFO Master: Start scheduling for app app-20261220172227-0005 with rpId: 0
+spark-master-1    | 26/12/20 17:24:27 INFO Master: Received unregister request from application app-20261220172227-0005
+spark-master-1    | 26/12/20 17:24:27 INFO Master: Removing app app-20261220172227-0005
+spark-master-1    | 26/12/20 17:24:27 INFO Master: Start scheduling for app app-20261220172226-0004 with rpId: 0
+spark-master-1    | 26/12/20 17:24:27 INFO Master: 172.18.0.6:52972 got disassociated, removing it.
+spark-master-1    | 26/12/20 17:24:27 INFO Master: jupyter:36373 got disassociated, removing it.
+spark-master-1    | 26/12/20 17:24:27 WARN Master: Got status update for unknown executor app-20261220172227-0005/0
+spark-master-1    | 26/12/20 17:24:31 INFO Master: Registering app FastFood - Partie 6 - Production
+spark-master-1    | 26/12/20 17:24:31 INFO Master: Registered app FastFood - Partie 6 - Production with ID app-20261220172431-0006
+spark-master-1    | 26/12/20 17:24:31 INFO Master: Start scheduling for app app-20261220172226-0004 with rpId: 0
+spark-master-1    | 26/12/20 17:24:31 INFO Master: Start scheduling for app app-20261220172431-0006 with rpId: 0
+spark-master-1    | 26/12/20 17:24:31 INFO Master: Launching executor app-20261220172431-0006/0 on worker worker-20261220172020-spark-worker-2-43891
+spark-master-1    | 26/12/20 17:24:31 INFO Master: Start scheduling for app app-20261220172226-0004 with rpId: 0
+spark-master-1    | 26/12/20 17:24:31 INFO Master: Start scheduling for app app-20261220172431-0006 with rpId: 0
+spark-master-1    | 26/12/20 17:24:57 INFO Master: Received unregister request from application app-20261220172431-0006
+spark-master-1    | 26/12/20 17:24:57 INFO Master: Removing app app-20261220172431-0006
+spark-master-1    | 26/12/20 17:24:57 INFO Master: Start scheduling for app app-20261220172226-0004 with rpId: 0
+spark-master-1    | 26/12/20 17:24:57 INFO Master: 172.18.0.6:48948 got disassociated, removing it.
+spark-master-1    | 26/12/20 17:24:57 INFO Master: jupyter:44043 got disassociated, removing it.
+spark-master-1    | 26/12/20 17:24:57 WARN Master: Got status update for unknown executor app-20261220172431-0006/0
+spark-master-1    | 26/12/20 17:25:01 INFO Master: Registering app FastFood - Recovery snapshot
+spark-master-1    | 26/12/20 17:25:01 INFO Master: Registered app FastFood - Recovery snapshot with ID app-20261220172501-0007
+spark-master-1    | 26/12/20 17:25:01 INFO Master: Start scheduling for app app-20261220172226-0004 with rpId: 0
+spark-master-1    | 26/12/20 17:25:01 INFO Master: Start scheduling for app app-20261220172501-0007 with rpId: 0
+spark-master-1    | 26/12/20 17:25:01 INFO Master: Launching executor app-20261220172501-0007/0 on worker worker-20261220172020-spark-worker-2-43891
+spark-master-1    | 26/12/20 17:25:01 INFO Master: Start scheduling for app app-20261220172226-0004 with rpId: 0
+spark-master-1    | 26/12/20 17:25:01 INFO Master: Start scheduling for app app-20261220172501-0007 with rpId: 0
+spark-master-1    | 26/12/20 17:25:25 INFO Master: Received unregister request from application app-20261220172501-0007
+spark-master-1    | 26/12/20 17:25:25 INFO Master: Removing app app-20261220172501-0007
+spark-master-1    | 26/12/20 17:25:25 INFO Master: Start scheduling for app app-20261220172226-0004 with rpId: 0
+spark-master-1    | 26/12/20 17:25:25 INFO Master: 172.18.0.6:45128 got disassociated, removing it.
+spark-master-1    | 26/12/20 17:25:25 INFO Master: jupyter:34053 got disassociated, removing it.
+spark-master-1    | 26/12/20 17:25:25 WARN Master: Got status update for unknown executor app-20261220172501-0007/0
+spark-master-1    | 26/12/20 17:27:28 INFO Master: Registering app FastFood - Partie 6 - Production
+spark-master-1    | 26/12/20 17:27:28 INFO Master: Registered app FastFood - Partie 6 - Production with ID app-20261220172728-0008
+spark-master-1    | 26/12/20 17:27:28 INFO Master: Start scheduling for app app-20261220172226-0004 with rpId: 0
+spark-master-1    | 26/12/20 17:27:28 INFO Master: Start scheduling for app app-20261220172728-0008 with rpId: 0
+spark-master-1    | 26/12/20 17:27:28 INFO Master: Launching executor app-20261220172728-0008/0 on worker worker-20261220172020-spark-worker-2-43891
+spark-master-1    | 26/12/20 17:27:28 INFO Master: Start scheduling for app app-20261220172226-0004 with rpId: 0
+spark-master-1    | 26/12/20 17:27:28 INFO Master: Start scheduling for app app-20261220172728-0008 with rpId: 0
+spark-master-1    | 26/12/20 17:29:28 INFO Master: Received unregister request from application app-20261220172728-0008
+spark-master-1    | 26/12/20 17:29:28 INFO Master: Removing app app-20261220172728-0008
+spark-master-1    | 26/12/20 17:29:28 INFO Master: Start scheduling for app app-20261220172226-0004 with rpId: 0
+spark-master-1    | 26/12/20 17:29:28 INFO Master: 172.18.0.6:53732 got disassociated, removing it.
+spark-master-1    | 26/12/20 17:29:28 INFO Master: jupyter:33281 got disassociated, removing it.
+spark-master-1    | 26/12/20 17:29:28 WARN Master: Got status update for unknown executor app-20261220172728-0008/0
+spark-master-1    | 26/12/20 17:29:31 INFO Master: Registering app FastFood - Recovery snapshot
+spark-master-1    | 26/12/20 17:29:31 INFO Master: Registered app FastFood - Recovery snapshot with ID app-20261220172931-0009
+spark-master-1    | 26/12/20 17:29:31 INFO Master: Start scheduling for app app-20261220172226-0004 with rpId: 0
+spark-master-1    | 26/12/20 17:29:31 INFO Master: Start scheduling for app app-20261220172931-0009 with rpId: 0
+spark-master-1    | 26/12/20 17:29:31 INFO Master: Launching executor app-20261220172931-0009/0 on worker worker-20261220172020-spark-worker-2-43891
+spark-master-1    | 26/12/20 17:29:31 INFO Master: Start scheduling for app app-20261220172226-0004 with rpId: 0
+spark-master-1    | 26/12/20 17:29:31 INFO Master: Start scheduling for app app-20261220172931-0009 with rpId: 0
+spark-master-1    | 26/12/20 17:29:38 INFO Master: Received unregister request from application app-20261220172226-0004
+spark-master-1    | 26/12/20 17:29:38 INFO Master: Removing app app-20261220172226-0004
+spark-master-1    | 26/12/20 17:29:38 INFO Master: Start scheduling for app app-20261220172931-0009 with rpId: 0
+spark-master-1    | 26/12/20 17:29:38 INFO Master: 172.18.0.6:52958 got disassociated, removing it.
+spark-master-1    | 26/12/20 17:29:38 INFO Master: jupyter:38445 got disassociated, removing it.
+spark-master-1    | 26/12/20 17:29:38 WARN Master: Got status update for unknown executor app-20261220172226-0004/0
+spark-master-1    | 26/12/20 17:29:54 INFO Master: Received unregister request from application app-20261220172931-0009
+spark-master-1    | 26/12/20 17:29:54 INFO Master: Removing app app-20261220172931-0009
+spark-master-1    | 26/12/20 17:29:54 INFO Master: 172.18.0.6:35160 got disassociated, removing it.
+spark-master-1    | 26/12/20 17:29:54 INFO Master: jupyter:46267 got disassociated, removing it.
+spark-master-1    | 26/12/20 17:29:54 WARN Master: Got status update for unknown executor app-20261220172931-0009/0
+spark-master-1    | 26/12/20 17:29:57 INFO Master: Registering app FastFood - Partie 6 - Production
+spark-master-1    | 26/12/20 17:29:57 INFO Master: Registered app FastFood - Partie 6 - Production with ID app-20261220172957-0010
+spark-master-1    | 26/12/20 17:29:57 INFO Master: Start scheduling for app app-20261220172957-0010 with rpId: 0
+spark-master-1    | 26/12/20 17:29:57 INFO Master: Launching executor app-20261220172957-0010/0 on worker worker-20261220172019-spark-worker-1-45139
+spark-master-1    | 26/12/20 17:29:57 INFO Master: Start scheduling for app app-20261220172957-0010 with rpId: 0
+spark-master-1    | 26/12/20 17:31:14 INFO Master: Received unregister request from application app-20261220172957-0010
+spark-master-1    | 26/12/20 17:31:14 INFO Master: Removing app app-20261220172957-0010
+spark-master-1    | 26/12/20 17:31:14 INFO Master: 172.18.0.6:37432 got disassociated, removing it.
+spark-master-1    | 26/12/20 17:31:14 INFO Master: jupyter:40957 got disassociated, removing it.
+spark-master-1    | 26/12/20 17:31:14 WARN Master: Got status update for unknown executor app-20261220172957-0010/0
+spark-master-1    | 26/12/20 17:31:17 INFO Master: Registering app FastFood - Recovery snapshot
+spark-master-1    | 26/12/20 17:31:17 INFO Master: Registered app FastFood - Recovery snapshot with ID app-20261220173117-0011
+spark-master-1    | 26/12/20 17:31:17 INFO Master: Start scheduling for app app-20261220173117-0011 with rpId: 0
+spark-master-1    | 26/12/20 17:31:17 INFO Master: Launching executor app-20261220173117-0011/0 on worker worker-20261220172019-spark-worker-1-45139
+spark-master-1    | 26/12/20 17:31:17 INFO Master: Start scheduling for app app-20261220173117-0011 with rpId: 0
+spark-master-1    | 26/12/20 17:31:38 INFO Master: Received unregister request from application app-20261220173117-0011
+spark-master-1    | 26/12/20 17:31:38 INFO Master: Removing app app-20261220173117-0011
+spark-master-1    | 26/12/20 17:31:38 INFO Master: 172.18.0.6:59186 got disassociated, removing it.
+spark-master-1    | 26/12/20 17:31:38 INFO Master: jupyter:35095 got disassociated, removing it.
+spark-master-1    | 26/12/20 17:31:38 WARN Master: Got status update for unknown executor app-20261220173117-0011/0
+spark-master-1    | 26/12/20 17:31:41 INFO Master: Registering app FastFood - Partie 6 - Production
+spark-master-1    | 26/12/20 17:31:41 INFO Master: Registered app FastFood - Partie 6 - Production with ID app-20261220173141-0012
+spark-master-1    | 26/12/20 17:31:41 INFO Master: Start scheduling for app app-20261220173141-0012 with rpId: 0
+spark-master-1    | 26/12/20 17:31:41 INFO Master: Launching executor app-20261220173141-0012/0 on worker worker-20261220172019-spark-worker-1-45139
+spark-master-1    | 26/12/20 17:31:41 INFO Master: Start scheduling for app app-20261220173141-0012 with rpId: 0
+spark-master-1    | 26/12/20 17:32:05 INFO Master: Received unregister request from application app-20261220173141-0012
+spark-master-1    | 26/12/20 17:32:05 INFO Master: Removing app app-20261220173141-0012
+spark-master-1    | 26/12/20 17:32:05 INFO Master: 172.18.0.6:40976 got disassociated, removing it.
+spark-master-1    | 26/12/20 17:32:05 INFO Master: jupyter:40057 got disassociated, removing it.
+spark-master-1    | 26/12/20 17:32:06 WARN Master: Got status update for unknown executor app-20261220173141-0012/0
+spark-worker-1-1  | 26/12/20 17:20:20 INFO Worker: Spark home: /opt/spark
+spark-worker-1-1  | 26/12/20 17:20:20 INFO ResourceUtils: ==============================================================
+spark-worker-1-1  | 26/12/20 17:20:20 INFO ResourceUtils: No custom resources configured for spark.worker.
+spark-worker-1-1  | 26/12/20 17:20:20 INFO ResourceUtils: ==============================================================
+spark-worker-1-1  | 26/12/20 17:20:20 INFO JettyUtils: Start Jetty 0.0.0.0:8081 for WorkerUI
+spark-worker-1-1  | 26/12/20 17:20:20 INFO Utils: Successfully started service 'WorkerUI' on port 8081.
+spark-worker-1-1  | 26/12/20 17:20:20 INFO WorkerWebUI: Bound WorkerWebUI to 0.0.0.0, and started at http://spark-worker-1:8081
+kafka-1           | [2026-12-20 17:20:14,569] INFO [RaftManager id=1] Starting request manager with static voters: [kafka:9093 (id: 1 rack: null)] (org.apache.kafka.raft.KafkaRaftClient)
+kafka-1           | [2026-12-20 17:20:14,573] INFO [RaftManager id=1] Attempting durable transition to Unattached(epoch=0, votedKey=null, voters=[1], electionTimeoutMs=1779, highWatermark=Optional.empty) from null (org.apache.kafka.raft.QuorumState)
+kafka-1           | [2026-12-20 17:20:14,691] INFO [RaftManager id=1] Completed transition to Unattached(epoch=0, votedKey=null, voters=[1], electionTimeoutMs=1779, highWatermark=Optional.empty) from null (org.apache.kafka.raft.QuorumState)
+kafka-1           | [2026-12-20 17:20:14,694] INFO [RaftManager id=1] Attempting durable transition to CandidateState(localId=1, localDirectoryId=mHuuNDcaYkrHcCeUhHAnwQ,epoch=1, retries=1, voteStates={1=org.apache.kafka.raft.CandidateState$VoterState@60859f5a}, highWatermark=Optional.empty, electionTimeoutMs=1307) from Unattached(epoch=0, votedKey=null, voters=[1], electionTimeoutMs=1779, highWatermark=Optional.empty) (org.apache.kafka.raft.QuorumState)
+kafka-1           | [2026-12-20 17:20:14,696] INFO [RaftManager id=1] Completed transition to CandidateState(localId=1, localDirectoryId=mHuuNDcaYkrHcCeUhHAnwQ,epoch=1, retries=1, voteStates={1=org.apache.kafka.raft.CandidateState$VoterState@60859f5a}, highWatermark=Optional.empty, electionTimeoutMs=1307) from Unattached(epoch=0, votedKey=null, voters=[1], electionTimeoutMs=1779, highWatermark=Optional.empty) (org.apache.kafka.raft.QuorumState)
+kafka-1           | [2026-12-20 17:20:14,700] INFO [RaftManager id=1] Attempting durable transition to Leader(localReplicaKey=ReplicaKey(id=1, directoryId=Optional[mHuuNDcaYkrHcCeUhHAnwQ]), epoch=1, epochStartOffset=0, highWatermark=Optional.empty, voterStates={1=ReplicaState(replicaKey=ReplicaKey(id=1, directoryId=Optional.empty), endOffset=Optional.empty, lastFetchTimestamp=-1, lastCaughtUpTimestamp=-1, hasAcknowledgedLeader=true)}) from CandidateState(localId=1, localDirectoryId=mHuuNDcaYkrHcCeUhHAnwQ,epoch=1, retries=1, voteStates={1=org.apache.kafka.raft.CandidateState$VoterState@60859f5a}, highWatermark=Optional.empty, electionTimeoutMs=1307) (org.apache.kafka.raft.QuorumState)
+kafka-1           | [2026-12-20 17:20:14,702] INFO [RaftManager id=1] Completed transition to Leader(localReplicaKey=ReplicaKey(id=1, directoryId=Optional[mHuuNDcaYkrHcCeUhHAnwQ]), epoch=1, epochStartOffset=0, highWatermark=Optional.empty, voterStates={1=ReplicaState(replicaKey=ReplicaKey(id=1, directoryId=Optional.empty), endOffset=Optional.empty, lastFetchTimestamp=-1, lastCaughtUpTimestamp=-1, hasAcknowledgedLeader=true)}) from CandidateState(localId=1, localDirectoryId=mHuuNDcaYkrHcCeUhHAnwQ,epoch=1, retries=1, voteStates={1=org.apache.kafka.raft.CandidateState$VoterState@60859f5a}, highWatermark=Optional.empty, electionTimeoutMs=1307) (org.apache.kafka.raft.QuorumState)
+kafka-1           | [2026-12-20 17:20:14,719] INFO [kafka-1-raft-outbound-request-thread]: Starting (org.apache.kafka.raft.KafkaNetworkChannel$SendThread)
+kafka-1           | [2026-12-20 17:20:14,719] INFO [kafka-1-raft-io-thread]: Starting (org.apache.kafka.raft.KafkaRaftClientDriver)
+kafka-1           | [2026-12-20 17:20:14,734] INFO [ControllerServer id=1] Waiting for controller quorum voters future (kafka.server.ControllerServer)
+kafka-1           | [2026-12-20 17:20:14,734] INFO [MetadataLoader id=1] initializeNewPublishers: the loader is still catching up because we still don't know the high water mark yet. (org.apache.kafka.image.loader.MetadataLoader)
+kafka-1           | [2026-12-20 17:20:14,734] INFO [ControllerServer id=1] Finished waiting for controller quorum voters future (kafka.server.ControllerServer)
+kafka-1           | [2026-12-20 17:20:14,737] INFO [RaftManager id=1] High watermark set to LogOffsetMetadata(offset=1, metadata=Optional[(segmentBaseOffset=0,relativePositionInSegment=91)]) for the first time for epoch 1 based on indexOfHw 0 and voters [ReplicaState(replicaKey=ReplicaKey(id=1, directoryId=Optional.empty), endOffset=Optional[LogOffsetMetadata(offset=1, metadata=Optional[(segmentBaseOffset=0,relativePositionInSegment=91)])], lastFetchTimestamp=-1, lastCaughtUpTimestamp=-1, hasAcknowledgedLeader=true)] (org.apache.kafka.raft.LeaderState)
+kafka-1           | [2026-12-20 17:20:14,767] INFO [controller-1-ThrottledChannelReaper-Fetch]: Starting (kafka.server.ClientQuotaManager$ThrottledChannelReaper)
+kafka-1           | [2026-12-20 17:20:14,767] INFO [controller-1-ThrottledChannelReaper-Produce]: Starting (kafka.server.ClientQuotaManager$ThrottledChannelReaper)
+kafka-1           | [2026-12-20 17:20:14,768] INFO [controller-1-ThrottledChannelReaper-Request]: Starting (kafka.server.ClientQuotaManager$ThrottledChannelReaper)
+kafka-1           | [2026-12-20 17:20:14,769] INFO [controller-1-ThrottledChannelReaper-ControllerMutation]: Starting (kafka.server.ClientQuotaManager$ThrottledChannelReaper)
+kafka-1           | [2026-12-20 17:20:14,785] INFO [ExpirationReaper-1-AlterAcls]: Starting (kafka.server.DelayedOperationPurgatory$ExpiredOperationReaper)
+kafka-1           | [2026-12-20 17:20:14,796] INFO [ControllerServer id=1] Waiting for the controller metadata publishers to be installed (kafka.server.ControllerServer)
+kafka-1           | [2026-12-20 17:20:14,796] INFO [ControllerServer id=1] Finished waiting for the controller metadata publishers to be installed (kafka.server.ControllerServer)
+kafka-1           | [2026-12-20 17:20:14,796] INFO [MetadataLoader id=1] initializeNewPublishers: The loader is still catching up because we have loaded up to offset -1, but the high water mark is 1 (org.apache.kafka.image.loader.MetadataLoader)
+kafka-1           | [2026-12-20 17:20:14,797] INFO [SocketServer listenerType=CONTROLLER, nodeId=1] Enabling request processing. (kafka.network.SocketServer)
+kafka-1           | [2026-12-20 17:20:14,801] INFO Awaiting socket connections on 0.0.0.0:9093. (kafka.network.DataPlaneAcceptor)
+kafka-1           | [2026-12-20 17:20:14,808] INFO [controller-1-to-controller-registration-channel-manager]: Starting (kafka.server.NodeToControllerRequestThread)
+kafka-1           | [2026-12-20 17:20:14,809] INFO [ControllerRegistrationManager id=1 incarnation=NinfPpSaTqyZS3_VbEIKww] initialized channel manager. (kafka.server.ControllerRegistrationManager)
+kafka-1           | [2026-12-20 17:20:14,809] INFO [ControllerServer id=1] Waiting for all of the authorizer futures to be completed (kafka.server.ControllerServer)
+kafka-1           | [2026-12-20 17:20:14,893] INFO [ControllerServer id=1] Finished waiting for all of the authorizer futures to be completed (kafka.server.ControllerServer)
+kafka-1           | [2026-12-20 17:20:14,893] INFO [ControllerServer id=1] Waiting for all of the SocketServer Acceptors to be started (kafka.server.ControllerServer)
+kafka-1           | [2026-12-20 17:20:14,893] INFO [ControllerServer id=1] Finished waiting for all of the SocketServer Acceptors to be started (kafka.server.ControllerServer)
+kafka-1           | [2026-12-20 17:20:14,893] INFO [ControllerRegistrationManager id=1 incarnation=NinfPpSaTqyZS3_VbEIKww] maybeSendControllerRegistration: cannot register yet because the metadata.version is still 3.0-IV1, which does not support KIP-919 controller registration. (kafka.server.ControllerRegistrationManager)
+kafka-1           | [2026-12-20 17:20:14,893] INFO [controller-1-to-controller-registration-channel-manager]: Recorded new KRaft controller, from now on will use node kafka:9093 (id: 1 rack: null) (kafka.server.NodeToControllerRequestThread)
+kafka-1           | [2026-12-20 17:20:14,894] INFO [BrokerServer id=1] Transition from SHUTDOWN to STARTING (kafka.server.BrokerServer)
+kafka-1           | [2026-12-20 17:20:14,894] INFO [BrokerServer id=1] Starting broker (kafka.server.BrokerServer)
+kafka-1           | [2026-12-20 17:20:14,896] INFO [RaftManager id=1] Registered the listener org.apache.kafka.image.loader.MetadataLoader@211154195 (org.apache.kafka.raft.KafkaRaftClient)
+kafka-1           | [2026-12-20 17:20:14,896] INFO [MetadataLoader id=1] initializeNewPublishers: The loader is still catching up because we have loaded up to offset -1, but the high water mark is 1 (org.apache.kafka.image.loader.MetadataLoader)
+kafka-1           | [2026-12-20 17:20:14,896] INFO [RaftManager id=1] Registered the listener org.apache.kafka.controller.QuorumController$QuorumMetaLogListener@814574099 (org.apache.kafka.raft.KafkaRaftClient)
+kafka-1           | [2026-12-20 17:20:14,898] INFO [RaftManager id=1] Setting the next offset of org.apache.kafka.image.loader.MetadataLoader@211154195 to 0 since there are no snapshots (org.apache.kafka.raft.KafkaRaftClient)
+kafka-1           | [2026-12-20 17:20:14,898] INFO [RaftManager id=1] Setting the next offset of org.apache.kafka.controller.QuorumController$QuorumMetaLogListener@814574099 to 0 since there are no snapshots (org.apache.kafka.raft.KafkaRaftClient)
+kafka-1           | [2026-12-20 17:20:14,900] INFO [MetadataLoader id=1] maybePublishMetadata(LOG_DELTA): The loader is still catching up because we have not loaded a controller record as of offset 0 and high water mark is 1 (org.apache.kafka.image.loader.MetadataLoader)
+kafka-1           | [2026-12-20 17:20:14,900] INFO [broker-1-ThrottledChannelReaper-Produce]: Starting (kafka.server.ClientQuotaManager$ThrottledChannelReaper)
+kafka-1           | [2026-12-20 17:20:14,900] INFO [broker-1-ThrottledChannelReaper-Fetch]: Starting (kafka.server.ClientQuotaManager$ThrottledChannelReaper)
+kafka-1           | [2026-12-20 17:20:14,900] INFO [broker-1-ThrottledChannelReaper-Request]: Starting (kafka.server.ClientQuotaManager$ThrottledChannelReaper)
+kafka-1           | [2026-12-20 17:20:14,900] INFO [broker-1-ThrottledChannelReaper-ControllerMutation]: Starting (kafka.server.ClientQuotaManager$ThrottledChannelReaper)
+kafka-1           | [2026-12-20 17:20:14,915] INFO [BrokerServer id=1] Waiting for controller quorum voters future (kafka.server.BrokerServer)
+kafka-1           | [2026-12-20 17:20:14,916] INFO [BrokerServer id=1] Finished waiting for controller quorum voters future (kafka.server.BrokerServer)
+kafka-1           | [2026-12-20 17:20:14,917] INFO [broker-1-to-controller-forwarding-channel-manager]: Starting (kafka.server.NodeToControllerRequestThread)
+kafka-1           | [2026-12-20 17:20:14,917] INFO [broker-1-to-controller-forwarding-channel-manager]: Recorded new KRaft controller, from now on will use node kafka:9093 (id: 1 rack: null) (kafka.server.NodeToControllerRequestThread)
+kafka-1           | [2026-12-20 17:20:14,922] INFO [client-metrics-reaper]: Starting (org.apache.kafka.server.util.timer.SystemTimerReaper$Reaper)
+kafka-1           | [2026-12-20 17:20:14,947] INFO Updated connection-accept-rate max connection creation rate to 2147483647 (kafka.network.ConnectionQuotas)
+kafka-1           | [2026-12-20 17:20:14,949] INFO [MetadataLoader id=1] maybePublishMetadata(LOG_DELTA): The loader finished catching up to the current high water mark of 5 (org.apache.kafka.image.loader.MetadataLoader)
+kafka-1           | [2026-12-20 17:20:14,950] INFO [SocketServer listenerType=BROKER, nodeId=1] Created data-plane acceptor and processors for endpoint : ListenerName(PLAINTEXT) (kafka.network.SocketServer)
+kafka-1           | [2026-12-20 17:20:14,954] INFO [MetadataLoader id=1] InitializeNewPublishers: initializing SnapshotGenerator with a snapshot at offset 4 (org.apache.kafka.image.loader.MetadataLoader)
+kafka-1           | [2026-12-20 17:20:14,955] INFO [MetadataLoader id=1] InitializeNewPublishers: initializing KRaftMetadataCachePublisher with a snapshot at offset 4 (org.apache.kafka.image.loader.MetadataLoader)
+kafka-1           | [2026-12-20 17:20:14,955] INFO [MetadataLoader id=1] InitializeNewPublishers: initializing FeaturesPublisher with a snapshot at offset 4 (org.apache.kafka.image.loader.MetadataLoader)
+kafka-1           | [2026-12-20 17:20:14,955] INFO [ControllerServer id=1] Loaded new metadata Features(metadataVersion=3.9-IV0, finalizedFeatures={metadata.version=21}, finalizedFeaturesEpoch=4). (org.apache.kafka.metadata.publisher.FeaturesPublisher)
+kafka-1           | [2026-12-20 17:20:14,955] INFO [MetadataLoader id=1] InitializeNewPublishers: initializing ControllerRegistrationsPublisher with a snapshot at offset 4 (org.apache.kafka.image.loader.MetadataLoader)
+kafka-1           | [2026-12-20 17:20:14,955] INFO [MetadataLoader id=1] InitializeNewPublishers: initializing ControllerRegistrationManager with a snapshot at offset 4 (org.apache.kafka.image.loader.MetadataLoader)
+kafka-1           | [2026-12-20 17:20:14,955] INFO [MetadataLoader id=1] InitializeNewPublishers: initializing DynamicConfigPublisher controller id=1 with a snapshot at offset 4 (org.apache.kafka.image.loader.MetadataLoader)
+kafka-1           | [2026-12-20 17:20:14,956] INFO [MetadataLoader id=1] InitializeNewPublishers: initializing DynamicClientQuotaPublisher controller id=1 with a snapshot at offset 4 (org.apache.kafka.image.loader.MetadataLoader)
+kafka-1           | [2026-12-20 17:20:14,958] INFO [broker-1-to-controller-alter-partition-channel-manager]: Starting (kafka.server.NodeToControllerRequestThread)
+kafka-1           | [2026-12-20 17:20:14,958] INFO [broker-1-to-controller-alter-partition-channel-manager]: Recorded new KRaft controller, from now on will use node kafka:9093 (id: 1 rack: null) (kafka.server.NodeToControllerRequestThread)
+kafka-1           | [2026-12-20 17:20:14,958] INFO [ControllerRegistrationManager id=1 incarnation=NinfPpSaTqyZS3_VbEIKww] sendControllerRegistration: attempting to send ControllerRegistrationRequestData(controllerId=1, incarnationId=NinfPpSaTqyZS3_VbEIKww, zkMigrationReady=false, listeners=[Listener(name='CONTROLLER', host='7dcc12abceff', port=9093, securityProtocol=0)], features=[Feature(name='kraft.version', minSupportedVersion=0, maxSupportedVersion=1), Feature(name='metadata.version', minSupportedVersion=1, maxSupportedVersion=21)]) (kafka.server.ControllerRegistrationManager)
+kafka-1           | [2026-12-20 17:20:14,958] INFO [MetadataLoader id=1] InitializeNewPublishers: initializing ScramPublisher controller id=1 with a snapshot at offset 4 (org.apache.kafka.image.loader.MetadataLoader)
+kafka-1           | [2026-12-20 17:20:14,959] INFO [MetadataLoader id=1] InitializeNewPublishers: initializing DelegationTokenPublisher controller id=1 with a snapshot at offset 4 (org.apache.kafka.image.loader.MetadataLoader)
+kafka-1           | [2026-12-20 17:20:14,962] INFO [MetadataLoader id=1] InitializeNewPublishers: initializing ControllerMetadataMetricsPublisher with a snapshot at offset 4 (org.apache.kafka.image.loader.MetadataLoader)
+kafka-1           | [2026-12-20 17:20:14,963] INFO [MetadataLoader id=1] InitializeNewPublishers: initializing AclPublisher controller id=1 with a snapshot at offset 4 (org.apache.kafka.image.loader.MetadataLoader)
+kafka-1           | [2026-12-20 17:20:14,967] INFO [broker-1-to-controller-directory-assignments-channel-manager]: Starting (kafka.server.NodeToControllerRequestThread)
+kafka-1           | [2026-12-20 17:20:14,967] INFO [broker-1-to-controller-directory-assignments-channel-manager]: Recorded new KRaft controller, from now on will use node kafka:9093 (id: 1 rack: null) (kafka.server.NodeToControllerRequestThread)
+kafka-1           | [2026-12-20 17:20:14,984] INFO [ExpirationReaper-1-Produce]: Starting (kafka.server.DelayedOperationPurgatory$ExpiredOperationReaper)
+kafka-1           | [2026-12-20 17:20:14,985] INFO [ExpirationReaper-1-Fetch]: Starting (kafka.server.DelayedOperationPurgatory$ExpiredOperationReaper)
+kafka-1           | [2026-12-20 17:20:14,985] INFO [ExpirationReaper-1-DeleteRecords]: Starting (kafka.server.DelayedOperationPurgatory$ExpiredOperationReaper)
+kafka-1           | [2026-12-20 17:20:14,986] INFO [ExpirationReaper-1-ElectLeader]: Starting (kafka.server.DelayedOperationPurgatory$ExpiredOperationReaper)
+kafka-1           | [2026-12-20 17:20:14,987] INFO [ExpirationReaper-1-RemoteFetch]: Starting (kafka.server.DelayedOperationPurgatory$ExpiredOperationReaper)
+kafka-1           | [2026-12-20 17:20:15,012] INFO [ExpirationReaper-1-Heartbeat]: Starting (kafka.server.DelayedOperationPurgatory$ExpiredOperationReaper)
+kafka-1           | [2026-12-20 17:20:15,013] INFO [ExpirationReaper-1-Rebalance]: Starting (kafka.server.DelayedOperationPurgatory$ExpiredOperationReaper)
+kafka-1           | [2026-12-20 17:20:15,047] INFO Unable to read the broker epoch in /var/lib/kafka/data. (kafka.log.LogManager)
+kafka-1           | [2026-12-20 17:20:15,048] INFO [broker-1-to-controller-heartbeat-channel-manager]: Starting (kafka.server.NodeToControllerRequestThread)
+kafka-1           | [2026-12-20 17:20:15,048] INFO [broker-1-to-controller-heartbeat-channel-manager]: Recorded new KRaft controller, from now on will use node kafka:9093 (id: 1 rack: null) (kafka.server.NodeToControllerRequestThread)
+kafka-1           | [2026-12-20 17:20:15,050] INFO [BrokerLifecycleManager id=1] Incarnation u9nXZSzARoqsYTA667aR8Q of broker 1 in cluster 4L6g3nShT-eMCtK--X86sw is now STARTING. (kafka.server.BrokerLifecycleManager)
+kafka-1           | [2026-12-20 17:20:15,072] INFO [ControllerRegistrationManager id=1 incarnation=NinfPpSaTqyZS3_VbEIKww] Our registration has been persisted to the metadata log. (kafka.server.ControllerRegistrationManager)
+kafka-1           | [2026-12-20 17:20:15,077] INFO [ControllerRegistrationManager id=1 incarnation=NinfPpSaTqyZS3_VbEIKww] RegistrationResponseHandler: controller acknowledged ControllerRegistrationRequest. (kafka.server.ControllerRegistrationManager)
+kafka-1           | [2026-12-20 17:20:15,079] INFO [BrokerLifecycleManager id=1] Successfully registered broker 1 with broker epoch 6 (kafka.server.BrokerLifecycleManager)
+kafka-1           | [2026-12-20 17:20:15,080] INFO [ExpirationReaper-1-AlterAcls]: Starting (kafka.server.DelayedOperationPurgatory$ExpiredOperationReaper)
+kafka-1           | [2026-12-20 17:20:15,089] INFO [BrokerLifecycleManager id=1] The broker has caught up. Transitioning from STARTING to RECOVERY. (kafka.server.BrokerLifecycleManager)
+kafka-1           | [2026-12-20 17:20:15,104] INFO [BrokerLifecycleManager id=1] The broker is in RECOVERY. (kafka.server.BrokerLifecycleManager)
+kafka-1           | [2026-12-20 17:20:15,105] INFO [BrokerServer id=1] Waiting for the broker metadata publishers to be installed (kafka.server.BrokerServer)
+kafka-1           | [2026-12-20 17:20:15,106] INFO [MetadataLoader id=1] InitializeNewPublishers: initializing MetadataVersionPublisher(id=1) with a snapshot at offset 6 (org.apache.kafka.image.loader.MetadataLoader)
+kafka-1           | [2026-12-20 17:20:15,106] INFO [MetadataLoader id=1] InitializeNewPublishers: initializing BrokerMetadataPublisher with a snapshot at offset 6 (org.apache.kafka.image.loader.MetadataLoader)
+kafka-1           | [2026-12-20 17:20:15,107] INFO [BrokerMetadataPublisher id=1] Publishing initial metadata at offset OffsetAndEpoch(offset=6, epoch=1) with metadata.version 3.9-IV0. (kafka.server.metadata.BrokerMetadataPublisher)
+kafka-1           | [2026-12-20 17:20:15,107] INFO [BrokerServer id=1] Finished waiting for the broker metadata publishers to be installed (kafka.server.BrokerServer)
+kafka-1           | [2026-12-20 17:20:15,107] INFO [BrokerServer id=1] Waiting for the controller to acknowledge that we are caught up (kafka.server.BrokerServer)
+kafka-1           | [2026-12-20 17:20:15,107] INFO [BrokerServer id=1] Finished waiting for the controller to acknowledge that we are caught up (kafka.server.BrokerServer)
+kafka-1           | [2026-12-20 17:20:15,107] INFO [BrokerServer id=1] Waiting for the initial broker metadata update to be published (kafka.server.BrokerServer)
+kafka-1           | [2026-12-20 17:20:15,108] INFO Loading logs from log dirs ArrayBuffer(/var/lib/kafka/data) (kafka.log.LogManager)
+kafka-1           | [2026-12-20 17:20:15,114] INFO No logs found to be loaded in /var/lib/kafka/data (kafka.log.LogManager)
+kafka-1           | [2026-12-20 17:20:15,119] INFO Loaded 0 logs in 11ms (kafka.log.LogManager)
+kafka-1           | [2026-12-20 17:20:15,120] INFO Starting log cleanup with a period of 300000 ms. (kafka.log.LogManager)
+kafka-1           | [2026-12-20 17:20:15,121] INFO Starting log flusher with a default period of 9223372036854775807 ms. (kafka.log.LogManager)
+kafka-1           | [2026-12-20 17:20:15,199] INFO [kafka-log-cleaner-thread-0]: Starting (kafka.log.LogCleaner$CleanerThread)
+kafka-1           | [2026-12-20 17:20:15,204] INFO [LogDirFailureHandler]: Starting (kafka.server.ReplicaManager$LogDirFailureHandler)
+kafka-1           | [2026-12-20 17:20:15,205] INFO [GroupCoordinator 1]: Starting up. (kafka.coordinator.group.GroupCoordinator)
+kafka-1           | [2026-12-20 17:20:15,206] INFO [AddPartitionsToTxnSenderThread-1]: Starting (kafka.server.AddPartitionsToTxnManager)
+kafka-1           | [2026-12-20 17:20:15,208] INFO [GroupCoordinator 1]: Startup complete. (kafka.coordinator.group.GroupCoordinator)
+kafka-1           | [2026-12-20 17:20:15,209] INFO [TransactionCoordinator id=1] Starting up. (kafka.coordinator.transaction.TransactionCoordinator)
+kafka-1           | [2026-12-20 17:20:15,210] INFO [TxnMarkerSenderThread-1]: Starting (kafka.coordinator.transaction.TransactionMarkerChannelManager)
+kafka-1           | [2026-12-20 17:20:15,212] INFO [TransactionCoordinator id=1] Startup complete. (kafka.coordinator.transaction.TransactionCoordinator)
+kafka-1           | [2026-12-20 17:20:15,217] INFO [MetadataLoader id=1] InitializeNewPublishers: initializing BrokerRegistrationTracker(id=1) with a snapshot at offset 6 (org.apache.kafka.image.loader.MetadataLoader)
+kafka-1           | [2026-12-20 17:20:15,217] INFO [BrokerServer id=1] Finished waiting for the initial broker metadata update to be published (kafka.server.BrokerServer)
+kafka-1           | [2026-12-20 17:20:15,219] INFO KafkaConfig values: 
+kafka-1           | 	advertised.listeners = PLAINTEXT://kafka:9092
+kafka-1           | 	alter.config.policy.class.name = null
+kafka-1           | 	alter.log.dirs.replication.quota.window.num = 11
+kafka-1           | 	alter.log.dirs.replication.quota.window.size.seconds = 1
+kafka-1           | 	authorizer.class.name = 
+kafka-1           | 	auto.create.topics.enable = false
+kafka-1           | 	auto.include.jmx.reporter = true
+kafka-1           | 	auto.leader.rebalance.enable = true
+kafka-1           | 	background.threads = 10
+kafka-1           | 	broker.heartbeat.interval.ms = 2000
+kafka-1           | 	broker.id = 1
+kafka-1           | 	broker.id.generation.enable = true
+kafka-1           | 	broker.rack = null
+kafka-1           | 	broker.session.timeout.ms = 9000
+kafka-1           | 	client.quota.callback.class = null
+kafka-1           | 	compression.gzip.level = -1
+kafka-1           | 	compression.lz4.level = 9
+kafka-1           | 	compression.type = producer
+kafka-1           | 	compression.zstd.level = 3
+kafka-1           | 	connection.failed.authentication.delay.ms = 100
+kafka-1           | 	connections.max.idle.ms = 600000
+kafka-1           | 	connections.max.reauth.ms = 0
+kafka-1           | 	control.plane.listener.name = null
+kafka-1           | 	controlled.shutdown.enable = true
+kafka-1           | 	controlled.shutdown.max.retries = 3
+kafka-1           | 	controlled.shutdown.retry.backoff.ms = 5000
+kafka-1           | 	controller.listener.names = CONTROLLER
+kafka-1           | 	controller.quorum.append.linger.ms = 25
+kafka-1           | 	controller.quorum.bootstrap.servers = []
+kafka-1           | 	controller.quorum.election.backoff.max.ms = 1000
+kafka-1           | 	controller.quorum.election.timeout.ms = 1000
+kafka-1           | 	controller.quorum.fetch.timeout.ms = 2000
+kafka-1           | 	controller.quorum.request.timeout.ms = 2000
+kafka-1           | 	controller.quorum.retry.backoff.ms = 20
+kafka-1           | 	controller.quorum.voters = [1@kafka:9093]
+kafka-1           | 	controller.quota.window.num = 11
+kafka-1           | 	controller.quota.window.size.seconds = 1
+kafka-1           | 	controller.socket.timeout.ms = 30000
+kafka-1           | 	create.topic.policy.class.name = null
+kafka-1           | 	default.replication.factor = 1
+kafka-1           | 	delegation.token.expiry.check.interval.ms = 3600000
+kafka-1           | 	delegation.token.expiry.time.ms = 86400000
+kafka-1           | 	delegation.token.master.key = null
+kafka-1           | 	delegation.token.max.lifetime.ms = 604800000
+kafka-1           | 	delegation.token.secret.key = null
+kafka-1           | 	delete.records.purgatory.purge.interval.requests = 1
+kafka-1           | 	delete.topic.enable = true
+kafka-1           | 	early.start.listeners = null
+kafka-1           | 	eligible.leader.replicas.enable = false
+kafka-1           | 	fetch.max.bytes = 57671680
+kafka-1           | 	fetch.purgatory.purge.interval.requests = 1000
+kafka-1           | 	group.consumer.assignors = [org.apache.kafka.coordinator.group.assignor.UniformAssignor, org.apache.kafka.coordinator.group.assignor.RangeAssignor]
+kafka-1           | 	group.consumer.heartbeat.interval.ms = 5000
+kafka-1           | 	group.consumer.max.heartbeat.interval.ms = 15000
+kafka-1           | 	group.consumer.max.session.timeout.ms = 60000
+kafka-1           | 	group.consumer.max.size = 2147483647
+kafka-1           | 	group.consumer.migration.policy = disabled
+kafka-1           | 	group.consumer.min.heartbeat.interval.ms = 5000
+kafka-1           | 	group.consumer.min.session.timeout.ms = 45000
+kafka-1           | 	group.consumer.session.timeout.ms = 45000
+kafka-1           | 	group.coordinator.append.linger.ms = 10
+kafka-1           | 	group.coordinator.new.enable = false
+kafka-1           | 	group.coordinator.rebalance.protocols = [classic]
+kafka-1           | 	group.coordinator.threads = 1
+kafka-1           | 	group.initial.rebalance.delay.ms = 3000
+kafka-1           | 	group.max.session.timeout.ms = 1800000
+kafka-1           | 	group.max.size = 2147483647
+kafka-1           | 	group.min.session.timeout.ms = 6000
+kafka-1           | 	group.share.delivery.count.limit = 5
+kafka-1           | 	group.share.enable = false
+kafka-1           | 	group.share.heartbeat.interval.ms = 5000
+kafka-1           | 	group.share.max.groups = 10
+kafka-1           | 	group.share.max.heartbeat.interval.ms = 15000
+kafka-1           | 	group.share.max.record.lock.duration.ms = 60000
+kafka-1           | 	group.share.max.session.timeout.ms = 60000
+kafka-1           | 	group.share.max.size = 200
+kafka-1           | 	group.share.min.heartbeat.interval.ms = 5000
+kafka-1           | 	group.share.min.record.lock.duration.ms = 15000
+kafka-1           | 	group.share.min.session.timeout.ms = 45000
+kafka-1           | 	group.share.partition.max.record.locks = 200
+kafka-1           | 	group.share.record.lock.duration.ms = 30000
+kafka-1           | 	group.share.session.timeout.ms = 45000
+kafka-1           | 	initial.broker.registration.timeout.ms = 60000
+kafka-1           | 	inter.broker.listener.name = PLAINTEXT
+kafka-1           | 	inter.broker.protocol.version = 3.9-IV0
+kafka-1           | 	kafka.metrics.polling.interval.secs = 10
+kafka-1           | 	kafka.metrics.reporters = []
+kafka-1           | 	leader.imbalance.check.interval.seconds = 300
+kafka-1           | 	leader.imbalance.per.broker.percentage = 10
+kafka-1           | 	listener.security.protocol.map = CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT
+kafka-1           | 	listeners = PLAINTEXT://:9092,CONTROLLER://:9093
+kafka-1           | 	log.cleaner.backoff.ms = 15000
+kafka-1           | 	log.cleaner.dedupe.buffer.size = 134217728
+kafka-1           | 	log.cleaner.delete.retention.ms = 86400000
+kafka-1           | 	log.cleaner.enable = true
+kafka-1           | 	log.cleaner.io.buffer.load.factor = 0.9
+kafka-1           | 	log.cleaner.io.buffer.size = 524288
+kafka-1           | 	log.cleaner.io.max.bytes.per.second = 1.7976931348623157E308
+kafka-1           | 	log.cleaner.max.compaction.lag.ms = 9223372036854775807
+kafka-1           | 	log.cleaner.min.cleanable.ratio = 0.5
+kafka-1           | 	log.cleaner.min.compaction.lag.ms = 0
+kafka-1           | 	log.cleaner.threads = 1
+kafka-1           | 	log.cleanup.policy = [delete]
+kafka-init-1      | Created topic orders.
+kafka-1           | 	log.dir = /tmp/kafka-logs
+kafka-1           | 	log.dir.failure.timeout.ms = 30000
+kafka-1           | 	log.dirs = /var/lib/kafka/data
+kafka-1           | 	log.flush.interval.messages = 9223372036854775807
+kafka-1           | 	log.flush.interval.ms = null
+kafka-1           | 	log.flush.offset.checkpoint.interval.ms = 60000
+kafka-1           | 	log.flush.scheduler.interval.ms = 9223372036854775807
+kafka-1           | 	log.flush.start.offset.checkpoint.interval.ms = 60000
+kafka-1           | 	log.index.interval.bytes = 4096
+kafka-1           | 	log.index.size.max.bytes = 10485760
+kafka-1           | 	log.initial.task.delay.ms = 30000
+kafka-1           | 	log.local.retention.bytes = -2
+kafka-1           | 	log.local.retention.ms = -2
+kafka-1           | 	log.message.downconversion.enable = true
+kafka-1           | 	log.message.format.version = 3.0-IV1
+kafka-1           | 	log.message.timestamp.after.max.ms = 9223372036854775807
+kafka-1           | 	log.message.timestamp.before.max.ms = 9223372036854775807
+kafka-1           | 	log.message.timestamp.difference.max.ms = 9223372036854775807
+kafka-1           | 	log.message.timestamp.type = CreateTime
+kafka-1           | 	log.preallocate = false
+kafka-1           | 	log.retention.bytes = -1
+kafka-1           | 	log.retention.check.interval.ms = 300000
+kafka-1           | 	log.retention.hours = 168
+kafka-1           | 	log.retention.minutes = null
+kafka-1           | 	log.retention.ms = null
+kafka-1           | 	log.roll.hours = 168
+kafka-1           | 	log.roll.jitter.hours = 0
+kafka-1           | 	log.roll.jitter.ms = null
+kafka-1           | 	log.roll.ms = null
+kafka-1           | 	log.segment.bytes = 1073741824
+kafka-1           | 	log.segment.delete.delay.ms = 60000
+spark-worker-1-1  | 26/12/20 17:20:20 INFO Worker: Connecting to master spark-master:7077...
+spark-worker-1-1  | 26/12/20 17:20:20 INFO TransportClientFactory: Successfully created connection to spark-master/172.18.0.5:7077 after 47 ms (0 ms spent in bootstraps)
+spark-worker-1-1  | 26/12/20 17:20:21 INFO Worker: Successfully registered with master spark://spark-master:7077
+spark-worker-1-1  | 26/12/20 17:20:29 INFO Worker: Asked to launch executor app-20261220172029-0000/0 for FastFood J1 - Partie 1 - Cluster
+spark-worker-1-1  | 26/12/20 17:20:29 INFO SecurityManager: Changing view acls to: root
+spark-worker-1-1  | 26/12/20 17:20:29 INFO SecurityManager: Changing modify acls to: root
+spark-worker-1-1  | 26/12/20 17:20:29 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-1-1  | 26/12/20 17:20:29 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-1-1  | 26/12/20 17:20:29 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+spark-worker-1-1  | 26/12/20 17:20:29 INFO ExecutorRunner: Launch command: "/opt/java/openjdk/bin/java" "-cp" "/opt/spark/conf:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=36433" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@jupyter:36433" "--executor-id" "0" "--hostname" "spark-worker-1" "--cores" "2" "--app-id" "app-20261220172029-0000" "--worker-url" "spark://Worker@spark-worker-1:45139" "--resourceProfileId" "0"
+kafka-1           | 	max.connection.creation.rate = 2147483647
+kafka-1           | 	max.connections = 2147483647
+kafka-1           | 	max.connections.per.ip = 2147483647
+kafka-1           | 	max.connections.per.ip.overrides = 
+kafka-1           | 	max.incremental.fetch.session.cache.slots = 1000
+kafka-1           | 	max.request.partition.size.limit = 2000
+kafka-1           | 	message.max.bytes = 1048588
+kafka-1           | 	metadata.log.dir = null
+kafka-1           | 	metadata.log.max.record.bytes.between.snapshots = 20971520
+kafka-1           | 	metadata.log.max.snapshot.interval.ms = 3600000
+kafka-1           | 	metadata.log.segment.bytes = 1073741824
+kafka-1           | 	metadata.log.segment.min.bytes = 8388608
+kafka-1           | 	metadata.log.segment.ms = 604800000
+kafka-1           | 	metadata.max.idle.interval.ms = 500
+kafka-1           | 	metadata.max.retention.bytes = 104857600
+kafka-1           | 	metadata.max.retention.ms = 604800000
+kafka-1           | 	metric.reporters = []
+kafka-1           | 	metrics.num.samples = 2
+kafka-1           | 	metrics.recording.level = INFO
+kafka-1           | 	metrics.sample.window.ms = 30000
+kafka-1           | 	min.insync.replicas = 1
+kafka-1           | 	node.id = 1
+kafka-1           | 	num.io.threads = 8
+kafka-1           | 	num.network.threads = 3
+kafka-1           | 	num.partitions = 1
+kafka-1           | 	num.recovery.threads.per.data.dir = 1
+kafka-1           | 	num.replica.alter.log.dirs.threads = null
+kafka-1           | 	num.replica.fetchers = 1
+kafka-1           | 	offset.metadata.max.bytes = 4096
+kafka-1           | 	offsets.commit.required.acks = -1
+kafka-1           | 	offsets.commit.timeout.ms = 5000
+kafka-1           | 	offsets.load.buffer.size = 5242880
+kafka-1           | 	offsets.retention.check.interval.ms = 600000
+kafka-1           | 	offsets.retention.minutes = 10080
+kafka-1           | 	offsets.topic.compression.codec = 0
+kafka-1           | 	offsets.topic.num.partitions = 50
+kafka-1           | 	offsets.topic.replication.factor = 1
+kafka-1           | 	offsets.topic.segment.bytes = 104857600
+kafka-1           | 	password.encoder.cipher.algorithm = AES/CBC/PKCS5Padding
+kafka-1           | 	password.encoder.iterations = 4096
+kafka-1           | 	password.encoder.key.length = 128
+kafka-1           | 	password.encoder.keyfactory.algorithm = null
+kafka-1           | 	password.encoder.old.secret = null
+kafka-1           | 	password.encoder.secret = null
+spark-worker-1-1  | 26/12/20 17:20:38 INFO Worker: Asked to kill executor app-20261220172029-0000/0
+spark-worker-1-1  | 26/12/20 17:20:38 INFO ExecutorRunner: Runner thread for executor app-20261220172029-0000/0 interrupted
+spark-worker-1-1  | 26/12/20 17:20:38 INFO ExecutorRunner: Killing process!
+spark-worker-1-1  | 26/12/20 17:20:39 INFO Worker: Executor app-20261220172029-0000/0 finished with state KILLED exitStatus 0
+spark-worker-1-1  | 26/12/20 17:20:39 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+spark-worker-1-1  | 26/12/20 17:20:39 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261220172029-0000, execId=0)
+spark-worker-1-1  | 26/12/20 17:20:39 INFO Worker: Cleaning up local directories for application app-20261220172029-0000
+spark-worker-1-1  | 26/12/20 17:20:39 INFO ExternalShuffleBlockResolver: Application app-20261220172029-0000 removed, cleanupLocalDirs = true
+spark-worker-1-1  | 26/12/20 17:20:42 INFO Worker: Asked to launch executor app-20261220172042-0001/0 for FastFood J1 - Partie 2 - RDD
+spark-worker-1-1  | 26/12/20 17:20:42 INFO SecurityManager: Changing view acls to: root
+spark-worker-1-1  | 26/12/20 17:20:42 INFO SecurityManager: Changing modify acls to: root
+spark-worker-1-1  | 26/12/20 17:20:42 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-1-1  | 26/12/20 17:20:42 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-1-1  | 26/12/20 17:20:42 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+spark-worker-1-1  | 26/12/20 17:20:42 INFO ExecutorRunner: Launch command: "/opt/java/openjdk/bin/java" "-cp" "/opt/spark/conf:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=38417" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@jupyter:38417" "--executor-id" "0" "--hostname" "spark-worker-1" "--cores" "2" "--app-id" "app-20261220172042-0001" "--worker-url" "spark://Worker@spark-worker-1:45139" "--resourceProfileId" "0"
+spark-worker-1-1  | 26/12/20 17:20:59 INFO Worker: Asked to kill executor app-20261220172042-0001/0
+spark-worker-1-1  | 26/12/20 17:20:59 INFO ExecutorRunner: Runner thread for executor app-20261220172042-0001/0 interrupted
+spark-worker-1-1  | 26/12/20 17:20:59 INFO ExecutorRunner: Killing process!
+kafka-1           | 	principal.builder.class = class org.apache.kafka.common.security.authenticator.DefaultKafkaPrincipalBuilder
+kafka-1           | 	process.roles = [broker, controller]
+kafka-1           | 	producer.id.expiration.check.interval.ms = 600000
+kafka-1           | 	producer.id.expiration.ms = 86400000
+kafka-1           | 	producer.purgatory.purge.interval.requests = 1000
+kafka-1           | 	queued.max.request.bytes = -1
+kafka-1           | 	queued.max.requests = 500
+kafka-1           | 	quota.window.num = 11
+kafka-1           | 	quota.window.size.seconds = 1
+kafka-1           | 	remote.fetch.max.wait.ms = 500
+kafka-1           | 	remote.log.index.file.cache.total.size.bytes = 1073741824
+kafka-1           | 	remote.log.manager.copier.thread.pool.size = -1
+kafka-1           | 	remote.log.manager.copy.max.bytes.per.second = 9223372036854775807
+kafka-1           | 	remote.log.manager.copy.quota.window.num = 11
+kafka-1           | 	remote.log.manager.copy.quota.window.size.seconds = 1
+kafka-1           | 	remote.log.manager.expiration.thread.pool.size = -1
+kafka-1           | 	remote.log.manager.fetch.max.bytes.per.second = 9223372036854775807
+kafka-1           | 	remote.log.manager.fetch.quota.window.num = 11
+kafka-1           | 	remote.log.manager.fetch.quota.window.size.seconds = 1
+kafka-1           | 	remote.log.manager.task.interval.ms = 30000
+kafka-1           | 	remote.log.manager.task.retry.backoff.max.ms = 30000
+kafka-1           | 	remote.log.manager.task.retry.backoff.ms = 500
+kafka-1           | 	remote.log.manager.task.retry.jitter = 0.2
+kafka-1           | 	remote.log.manager.thread.pool.size = 10
+kafka-1           | 	remote.log.metadata.custom.metadata.max.bytes = 128
+kafka-1           | 	remote.log.metadata.manager.class.name = org.apache.kafka.server.log.remote.metadata.storage.TopicBasedRemoteLogMetadataManager
+kafka-1           | 	remote.log.metadata.manager.class.path = null
+kafka-1           | 	remote.log.metadata.manager.impl.prefix = rlmm.config.
+kafka-1           | 	remote.log.metadata.manager.listener.name = null
+kafka-1           | 	remote.log.reader.max.pending.tasks = 100
+kafka-1           | 	remote.log.reader.threads = 10
+kafka-1           | 	remote.log.storage.manager.class.name = null
+kafka-1           | 	remote.log.storage.manager.class.path = null
+kafka-1           | 	remote.log.storage.manager.impl.prefix = rsm.config.
+kafka-1           | 	remote.log.storage.system.enable = false
+kafka-1           | 	replica.fetch.backoff.ms = 1000
+kafka-1           | 	replica.fetch.max.bytes = 1048576
+kafka-1           | 	replica.fetch.min.bytes = 1
+kafka-1           | 	replica.fetch.response.max.bytes = 10485760
+kafka-1           | 	replica.fetch.wait.max.ms = 500
+kafka-1           | 	replica.high.watermark.checkpoint.interval.ms = 5000
+kafka-1           | 	replica.lag.time.max.ms = 30000
+kafka-1           | 	replica.selector.class = null
+kafka-1           | 	replica.socket.receive.buffer.bytes = 65536
+kafka-1           | 	replica.socket.timeout.ms = 30000
+kafka-1           | 	replication.quota.window.num = 11
+kafka-1           | 	replication.quota.window.size.seconds = 1
+kafka-1           | 	request.timeout.ms = 30000
+kafka-1           | 	reserved.broker.max.id = 1000
+kafka-1           | 	sasl.client.callback.handler.class = null
+kafka-1           | 	sasl.enabled.mechanisms = [GSSAPI]
+kafka-1           | 	sasl.jaas.config = null
+kafka-1           | 	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+kafka-1           | 	sasl.kerberos.min.time.before.relogin = 60000
+kafka-1           | 	sasl.kerberos.principal.to.local.rules = [DEFAULT]
+kafka-1           | 	sasl.kerberos.service.name = null
+kafka-1           | 	sasl.kerberos.ticket.renew.jitter = 0.05
+kafka-1           | 	sasl.kerberos.ticket.renew.window.factor = 0.8
+kafka-1           | 	sasl.login.callback.handler.class = null
+kafka-1           | 	sasl.login.class = null
+kafka-1           | 	sasl.login.connect.timeout.ms = null
+kafka-1           | 	sasl.login.read.timeout.ms = null
+kafka-1           | 	sasl.login.refresh.buffer.seconds = 300
+kafka-1           | 	sasl.login.refresh.min.period.seconds = 60
+kafka-1           | 	sasl.login.refresh.window.factor = 0.8
+kafka-1           | 	sasl.login.refresh.window.jitter = 0.05
+kafka-1           | 	sasl.login.retry.backoff.max.ms = 10000
+kafka-1           | 	sasl.login.retry.backoff.ms = 100
+kafka-1           | 	sasl.mechanism.controller.protocol = GSSAPI
+kafka-1           | 	sasl.mechanism.inter.broker.protocol = GSSAPI
+kafka-1           | 	sasl.oauthbearer.clock.skew.seconds = 30
+kafka-1           | 	sasl.oauthbearer.expected.audience = null
+kafka-1           | 	sasl.oauthbearer.expected.issuer = null
+kafka-1           | 	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+kafka-1           | 	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+kafka-1           | 	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+kafka-1           | 	sasl.oauthbearer.jwks.endpoint.url = null
+kafka-1           | 	sasl.oauthbearer.scope.claim.name = scope
+kafka-1           | 	sasl.oauthbearer.sub.claim.name = sub
+kafka-1           | 	sasl.oauthbearer.token.endpoint.url = null
+kafka-1           | 	sasl.server.callback.handler.class = null
+kafka-1           | 	sasl.server.max.receive.size = 524288
+kafka-1           | 	security.inter.broker.protocol = PLAINTEXT
+kafka-1           | 	security.providers = null
+kafka-1           | 	server.max.startup.time.ms = 9223372036854775807
+kafka-1           | 	socket.connection.setup.timeout.max.ms = 30000
+kafka-1           | 	socket.connection.setup.timeout.ms = 10000
+kafka-1           | 	socket.listen.backlog.size = 50
+kafka-1           | 	socket.receive.buffer.bytes = 102400
+kafka-1           | 	socket.request.max.bytes = 104857600
+kafka-1           | 	socket.send.buffer.bytes = 102400
+kafka-1           | 	ssl.allow.dn.changes = false
+kafka-1           | 	ssl.allow.san.changes = false
+kafka-1           | 	ssl.cipher.suites = []
+kafka-1           | 	ssl.client.auth = none
+kafka-1           | 	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+kafka-1           | 	ssl.endpoint.identification.algorithm = https
+kafka-1           | 	ssl.engine.factory.class = null
+kafka-1           | 	ssl.key.password = null
+kafka-1           | 	ssl.keymanager.algorithm = SunX509
+kafka-1           | 	ssl.keystore.certificate.chain = null
+kafka-1           | 	ssl.keystore.key = null
+kafka-1           | 	ssl.keystore.location = null
+kafka-1           | 	ssl.keystore.password = null
+kafka-1           | 	ssl.keystore.type = JKS
+kafka-1           | 	ssl.principal.mapping.rules = DEFAULT
+kafka-1           | 	ssl.protocol = TLSv1.3
+kafka-1           | 	ssl.provider = null
+kafka-1           | 	ssl.secure.random.implementation = null
+kafka-1           | 	ssl.trustmanager.algorithm = PKIX
+kafka-1           | 	ssl.truststore.certificates = null
+kafka-1           | 	ssl.truststore.location = null
+kafka-1           | 	ssl.truststore.password = null
+kafka-1           | 	ssl.truststore.type = JKS
+kafka-1           | 	telemetry.max.bytes = 1048576
+kafka-1           | 	transaction.abort.timed.out.transaction.cleanup.interval.ms = 10000
+kafka-1           | 	transaction.max.timeout.ms = 900000
+kafka-1           | 	transaction.partition.verification.enable = true
+kafka-1           | 	transaction.remove.expired.transaction.cleanup.interval.ms = 3600000
+kafka-1           | 	transaction.state.log.load.buffer.size = 5242880
+kafka-1           | 	transaction.state.log.min.isr = 1
+kafka-1           | 	transaction.state.log.num.partitions = 50
+kafka-1           | 	transaction.state.log.replication.factor = 1
+kafka-1           | 	transaction.state.log.segment.bytes = 104857600
+kafka-1           | 	transactional.id.expiration.ms = 604800000
+kafka-1           | 	unclean.leader.election.enable = false
+kafka-1           | 	unclean.leader.election.interval.ms = 300000
+kafka-1           | 	unstable.api.versions.enable = false
+kafka-1           | 	unstable.feature.versions.enable = false
+kafka-1           | 	zookeeper.clientCnxnSocket = null
+kafka-1           | 	zookeeper.connect = null
+kafka-1           | 	zookeeper.connection.timeout.ms = null
+kafka-1           | 	zookeeper.max.in.flight.requests = 10
+kafka-1           | 	zookeeper.metadata.migration.enable = false
+kafka-1           | 	zookeeper.metadata.migration.min.batch.size = 200
+kafka-1           | 	zookeeper.session.timeout.ms = 18000
+kafka-1           | 	zookeeper.set.acl = false
+kafka-1           | 	zookeeper.ssl.cipher.suites = null
+kafka-1           | 	zookeeper.ssl.client.enable = false
+kafka-1           | 	zookeeper.ssl.crl.enable = false
+kafka-1           | 	zookeeper.ssl.enabled.protocols = null
+kafka-1           | 	zookeeper.ssl.endpoint.identification.algorithm = HTTPS
+kafka-1           | 	zookeeper.ssl.keystore.location = null
+kafka-1           | 	zookeeper.ssl.keystore.password = null
+kafka-1           | 	zookeeper.ssl.keystore.type = null
+kafka-1           | 	zookeeper.ssl.ocsp.enable = false
+kafka-1           | 	zookeeper.ssl.protocol = TLSv1.2
+kafka-1           | 	zookeeper.ssl.truststore.location = null
+spark-worker-1-1  | 26/12/20 17:20:59 INFO Worker: Executor app-20261220172042-0001/0 finished with state KILLED exitStatus 143
+kafka-1           | 	zookeeper.ssl.truststore.password = null
+kafka-1           | 	zookeeper.ssl.truststore.type = null
+kafka-1           |  (kafka.server.KafkaConfig)
+kafka-1           | [2026-12-20 17:20:15,226] INFO [BrokerServer id=1] Waiting for the broker to be unfenced (kafka.server.BrokerServer)
+kafka-1           | [2026-12-20 17:20:15,262] INFO [BrokerLifecycleManager id=1] The broker has been unfenced. Transitioning from RECOVERY to RUNNING. (kafka.server.BrokerLifecycleManager)
+kafka-1           | [2026-12-20 17:20:15,263] INFO [BrokerServer id=1] Finished waiting for the broker to be unfenced (kafka.server.BrokerServer)
+kafka-1           | [2026-12-20 17:20:15,264] INFO authorizerStart completed for endpoint PLAINTEXT. Endpoint is now READY. (org.apache.kafka.server.network.EndpointReadyFutures)
+kafka-1           | [2026-12-20 17:20:15,264] INFO [SocketServer listenerType=BROKER, nodeId=1] Enabling request processing. (kafka.network.SocketServer)
+kafka-1           | [2026-12-20 17:20:15,264] INFO Awaiting socket connections on 0.0.0.0:9092. (kafka.network.DataPlaneAcceptor)
+kafka-1           | [2026-12-20 17:20:15,265] INFO [BrokerServer id=1] Waiting for all of the authorizer futures to be completed (kafka.server.BrokerServer)
+kafka-1           | [2026-12-20 17:20:15,266] INFO [BrokerServer id=1] Finished waiting for all of the authorizer futures to be completed (kafka.server.BrokerServer)
+kafka-1           | [2026-12-20 17:20:15,266] INFO [BrokerServer id=1] Waiting for all of the SocketServer Acceptors to be started (kafka.server.BrokerServer)
+kafka-1           | [2026-12-20 17:20:15,266] INFO [BrokerServer id=1] Finished waiting for all of the SocketServer Acceptors to be started (kafka.server.BrokerServer)
+kafka-1           | [2026-12-20 17:20:15,266] INFO [BrokerServer id=1] Transition from STARTING to STARTED (kafka.server.BrokerServer)
+kafka-1           | [2026-12-20 17:20:15,266] INFO Kafka version: 3.9.1 (org.apache.kafka.common.utils.AppInfoParser)
+kafka-1           | [2026-12-20 17:20:15,266] INFO Kafka commitId: f745dfdcee2b9851 (org.apache.kafka.common.utils.AppInfoParser)
+kafka-1           | [2026-12-20 17:20:15,267] INFO Kafka startTimeMs: 1797787215266 (org.apache.kafka.common.utils.AppInfoParser)
+kafka-1           | [2026-12-20 17:20:15,268] INFO [KafkaRaftServer nodeId=1] Kafka Server started (kafka.server.KafkaRaftServer)
+kafka-1           | [2026-12-20 17:20:18,948] INFO [ReplicaFetcherManager on broker 1] Removed fetcher for partitions Set(orders-0, orders-1, orders-2) (kafka.server.ReplicaFetcherManager)
+kafka-1           | [2026-12-20 17:20:18,985] INFO [LogLoader partition=orders-0, dir=/var/lib/kafka/data] Loading producer state till offset 0 with message format version 2 (kafka.log.UnifiedLog$)
+kafka-1           | [2026-12-20 17:20:18,989] INFO Created log for partition orders-0 in /var/lib/kafka/data/orders-0 with properties {} (kafka.log.LogManager)
+kafka-1           | [2026-12-20 17:20:18,993] INFO [Partition orders-0 broker=1] No checkpointed highwatermark is found for partition orders-0 (kafka.cluster.Partition)
+kafka-1           | [2026-12-20 17:20:18,994] INFO [Partition orders-0 broker=1] Log loaded for partition orders-0 with initial high watermark 0 (kafka.cluster.Partition)
+kafka-1           | [2026-12-20 17:20:19,013] INFO [LogLoader partition=orders-1, dir=/var/lib/kafka/data] Loading producer state till offset 0 with message format version 2 (kafka.log.UnifiedLog$)
+kafka-1           | [2026-12-20 17:20:19,014] INFO Created log for partition orders-1 in /var/lib/kafka/data/orders-1 with properties {} (kafka.log.LogManager)
+kafka-1           | [2026-12-20 17:20:19,015] INFO [Partition orders-1 broker=1] No checkpointed highwatermark is found for partition orders-1 (kafka.cluster.Partition)
+kafka-1           | [2026-12-20 17:20:19,016] INFO [Partition orders-1 broker=1] Log loaded for partition orders-1 with initial high watermark 0 (kafka.cluster.Partition)
+spark-worker-1-1  | 26/12/20 17:20:59 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+spark-worker-1-1  | 26/12/20 17:20:59 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261220172042-0001, execId=0)
+spark-worker-1-1  | 26/12/20 17:20:59 INFO ExternalShuffleBlockResolver: Application app-20261220172042-0001 removed, cleanupLocalDirs = true
+spark-worker-1-1  | 26/12/20 17:20:59 INFO Worker: Cleaning up local directories for application app-20261220172042-0001
+spark-worker-1-1  | 26/12/20 17:21:03 INFO Worker: Asked to launch executor app-20261220172103-0002/0 for FastFood J1 - Partie 3 - DataFrames
+spark-worker-1-1  | 26/12/20 17:21:03 INFO SecurityManager: Changing view acls to: root
+spark-worker-1-1  | 26/12/20 17:21:03 INFO SecurityManager: Changing modify acls to: root
+spark-worker-1-1  | 26/12/20 17:21:03 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-1-1  | 26/12/20 17:21:03 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-1-1  | 26/12/20 17:21:03 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+spark-worker-1-1  | 26/12/20 17:21:03 INFO ExecutorRunner: Launch command: "/opt/java/openjdk/bin/java" "-cp" "/opt/spark/conf:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=45853" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@jupyter:45853" "--executor-id" "0" "--hostname" "spark-worker-1" "--cores" "2" "--app-id" "app-20261220172103-0002" "--worker-url" "spark://Worker@spark-worker-1:45139" "--resourceProfileId" "0"
+spark-worker-1-1  | 26/12/20 17:21:36 INFO Worker: Asked to kill executor app-20261220172103-0002/0
+spark-worker-1-1  | 26/12/20 17:21:36 INFO ExecutorRunner: Runner thread for executor app-20261220172103-0002/0 interrupted
+spark-worker-1-1  | 26/12/20 17:21:36 INFO ExecutorRunner: Killing process!
+spark-worker-1-1  | 26/12/20 17:21:36 INFO Worker: Executor app-20261220172103-0002/0 finished with state KILLED exitStatus 143
+spark-worker-1-1  | 26/12/20 17:21:36 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+spark-worker-1-1  | 26/12/20 17:21:36 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261220172103-0002, execId=0)
+spark-worker-1-1  | 26/12/20 17:21:36 INFO ExternalShuffleBlockResolver: Application app-20261220172103-0002 removed, cleanupLocalDirs = true
+spark-worker-1-1  | 26/12/20 17:21:36 INFO Worker: Cleaning up local directories for application app-20261220172103-0002
+spark-worker-1-1  | 26/12/20 17:21:40 INFO Worker: Asked to launch executor app-20261220172140-0003/0 for FastFood J1 - Partie 4 - GraphFrames
+spark-worker-1-1  | 26/12/20 17:21:40 INFO SecurityManager: Changing view acls to: root
+spark-worker-1-1  | 26/12/20 17:21:40 INFO SecurityManager: Changing modify acls to: root
+spark-worker-1-1  | 26/12/20 17:21:40 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-1-1  | 26/12/20 17:21:40 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-1-1  | 26/12/20 17:21:40 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+spark-worker-1-1  | 26/12/20 17:21:40 INFO ExecutorRunner: Launch command: "/opt/java/openjdk/bin/java" "-cp" "/opt/spark/conf:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=36629" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@jupyter:36629" "--executor-id" "0" "--hostname" "spark-worker-1" "--cores" "2" "--app-id" "app-20261220172140-0003" "--worker-url" "spark://Worker@spark-worker-1:45139" "--resourceProfileId" "0"
+spark-worker-1-1  | 26/12/20 17:22:21 INFO Worker: Asked to kill executor app-20261220172140-0003/0
+spark-worker-1-1  | 26/12/20 17:22:21 INFO ExecutorRunner: Runner thread for executor app-20261220172140-0003/0 interrupted
+spark-worker-1-1  | 26/12/20 17:22:21 INFO ExecutorRunner: Killing process!
+spark-worker-1-1  | 26/12/20 17:22:21 INFO Worker: Executor app-20261220172140-0003/0 finished with state KILLED exitStatus 143
+spark-worker-1-1  | 26/12/20 17:22:21 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+spark-worker-1-1  | 26/12/20 17:22:21 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261220172140-0003, execId=0)
+spark-worker-1-1  | 26/12/20 17:22:21 INFO Worker: Cleaning up local directories for application app-20261220172140-0003
+spark-worker-1-1  | 26/12/20 17:22:21 INFO ExternalShuffleBlockResolver: Application app-20261220172140-0003 removed, cleanupLocalDirs = true
+spark-worker-1-1  | 26/12/20 17:22:26 INFO Worker: Asked to launch executor app-20261220172226-0004/0 for FastFood - Partie 5 - Kafka streaming
+spark-worker-1-1  | 26/12/20 17:22:26 INFO SecurityManager: Changing view acls to: root
+spark-worker-1-1  | 26/12/20 17:22:26 INFO SecurityManager: Changing modify acls to: root
+spark-worker-1-1  | 26/12/20 17:22:26 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-1-1  | 26/12/20 17:22:26 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-1-1  | 26/12/20 17:22:26 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+spark-worker-1-1  | 26/12/20 17:22:26 INFO ExecutorRunner: Launch command: "/opt/java/openjdk/bin/java" "-cp" "/opt/spark/conf:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=38445" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@jupyter:38445" "--executor-id" "0" "--hostname" "spark-worker-1" "--cores" "2" "--app-id" "app-20261220172226-0004" "--worker-url" "spark://Worker@spark-worker-1:45139" "--resourceProfileId" "0"
+spark-worker-1-1  | 26/12/20 17:24:27 INFO ExternalShuffleBlockResolver: Application app-20261220172227-0005 removed, cleanupLocalDirs = true
+spark-worker-1-1  | 26/12/20 17:24:57 INFO ExternalShuffleBlockResolver: Application app-20261220172431-0006 removed, cleanupLocalDirs = true
+spark-worker-1-1  | 26/12/20 17:25:25 INFO ExternalShuffleBlockResolver: Application app-20261220172501-0007 removed, cleanupLocalDirs = true
+spark-worker-1-1  | 26/12/20 17:29:28 INFO ExternalShuffleBlockResolver: Application app-20261220172728-0008 removed, cleanupLocalDirs = true
+spark-worker-1-1  | 26/12/20 17:29:38 INFO Worker: Asked to kill executor app-20261220172226-0004/0
+spark-worker-1-1  | 26/12/20 17:29:38 INFO ExecutorRunner: Runner thread for executor app-20261220172226-0004/0 interrupted
+spark-worker-1-1  | 26/12/20 17:29:38 INFO ExecutorRunner: Killing process!
+spark-worker-1-1  | 26/12/20 17:29:38 INFO Worker: Executor app-20261220172226-0004/0 finished with state KILLED exitStatus 143
+spark-worker-1-1  | 26/12/20 17:29:38 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+spark-worker-1-1  | 26/12/20 17:29:38 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261220172226-0004, execId=0)
+spark-worker-1-1  | 26/12/20 17:29:38 INFO ExternalShuffleBlockResolver: Application app-20261220172226-0004 removed, cleanupLocalDirs = true
+spark-worker-1-1  | 26/12/20 17:29:38 INFO Worker: Cleaning up local directories for application app-20261220172226-0004
+spark-worker-1-1  | 26/12/20 17:29:54 INFO ExternalShuffleBlockResolver: Application app-20261220172931-0009 removed, cleanupLocalDirs = true
+spark-worker-1-1  | 26/12/20 17:29:57 INFO Worker: Asked to launch executor app-20261220172957-0010/0 for FastFood - Partie 6 - Production
+kafka-1           | [2026-12-20 17:20:19,026] INFO [LogLoader partition=orders-2, dir=/var/lib/kafka/data] Loading producer state till offset 0 with message format version 2 (kafka.log.UnifiedLog$)
+kafka-1           | [2026-12-20 17:20:19,027] INFO Created log for partition orders-2 in /var/lib/kafka/data/orders-2 with properties {} (kafka.log.LogManager)
+kafka-1           | [2026-12-20 17:20:19,027] INFO [Partition orders-2 broker=1] No checkpointed highwatermark is found for partition orders-2 (kafka.cluster.Partition)
+kafka-1           | [2026-12-20 17:20:19,027] INFO [Partition orders-2 broker=1] Log loaded for partition orders-2 with initial high watermark 0 (kafka.cluster.Partition)
+spark-worker-1-1  | 26/12/20 17:29:57 INFO SecurityManager: Changing view acls to: root
+kafka-1           | [2026-12-20 17:30:15,113] INFO [NodeToControllerChannelManager id=1 name=registration] Node 1 disconnected. (org.apache.kafka.clients.NetworkClient)
+kafka-1           | [2026-12-20 17:30:25,577] INFO [NodeToControllerChannelManager id=1 name=forwarding] Node 1 disconnected. (org.apache.kafka.clients.NetworkClient)
+spark-worker-1-1  | 26/12/20 17:29:57 INFO SecurityManager: Changing modify acls to: root
+spark-worker-1-1  | 26/12/20 17:29:57 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-1-1  | 26/12/20 17:29:57 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-1-1  | 26/12/20 17:29:57 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+spark-worker-1-1  | 26/12/20 17:29:57 INFO ExecutorRunner: Launch command: "/opt/java/openjdk/bin/java" "-cp" "/opt/spark/conf:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=40957" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@jupyter:40957" "--executor-id" "0" "--hostname" "spark-worker-1" "--cores" "2" "--app-id" "app-20261220172957-0010" "--worker-url" "spark://Worker@spark-worker-1:45139" "--resourceProfileId" "0"
+spark-worker-1-1  | 26/12/20 17:31:14 INFO Worker: Asked to kill executor app-20261220172957-0010/0
+spark-worker-1-1  | 26/12/20 17:31:14 INFO ExecutorRunner: Runner thread for executor app-20261220172957-0010/0 interrupted
+spark-worker-1-1  | 26/12/20 17:31:14 INFO ExecutorRunner: Killing process!
+spark-worker-1-1  | 26/12/20 17:31:14 INFO Worker: Executor app-20261220172957-0010/0 finished with state KILLED exitStatus 143
+spark-worker-1-1  | 26/12/20 17:31:14 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+spark-worker-1-1  | 26/12/20 17:31:14 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261220172957-0010, execId=0)
+spark-worker-1-1  | 26/12/20 17:31:14 INFO ExternalShuffleBlockResolver: Application app-20261220172957-0010 removed, cleanupLocalDirs = true
+spark-worker-1-1  | 26/12/20 17:31:14 INFO Worker: Cleaning up local directories for application app-20261220172957-0010
+spark-worker-1-1  | 26/12/20 17:31:17 INFO Worker: Asked to launch executor app-20261220173117-0011/0 for FastFood - Recovery snapshot
+spark-worker-1-1  | 26/12/20 17:31:17 INFO SecurityManager: Changing view acls to: root
+spark-worker-1-1  | 26/12/20 17:31:17 INFO SecurityManager: Changing modify acls to: root
+spark-worker-1-1  | 26/12/20 17:31:17 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-1-1  | 26/12/20 17:31:17 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-1-1  | 26/12/20 17:31:17 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+spark-worker-1-1  | 26/12/20 17:31:17 INFO ExecutorRunner: Launch command: "/opt/java/openjdk/bin/java" "-cp" "/opt/spark/conf:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=35095" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@jupyter:35095" "--executor-id" "0" "--hostname" "spark-worker-1" "--cores" "2" "--app-id" "app-20261220173117-0011" "--worker-url" "spark://Worker@spark-worker-1:45139" "--resourceProfileId" "0"
+spark-worker-1-1  | 26/12/20 17:31:38 INFO Worker: Asked to kill executor app-20261220173117-0011/0
+spark-worker-1-1  | 26/12/20 17:31:38 INFO ExecutorRunner: Runner thread for executor app-20261220173117-0011/0 interrupted
+spark-worker-1-1  | 26/12/20 17:31:38 INFO ExecutorRunner: Killing process!
+spark-worker-1-1  | 26/12/20 17:31:38 INFO Worker: Executor app-20261220173117-0011/0 finished with state KILLED exitStatus 143
+spark-worker-1-1  | 26/12/20 17:31:38 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+spark-worker-1-1  | 26/12/20 17:31:38 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261220173117-0011, execId=0)
+spark-worker-1-1  | 26/12/20 17:31:38 INFO ExternalShuffleBlockResolver: Application app-20261220173117-0011 removed, cleanupLocalDirs = true
+spark-worker-1-1  | 26/12/20 17:31:38 INFO Worker: Cleaning up local directories for application app-20261220173117-0011
+spark-worker-1-1  | 26/12/20 17:31:41 INFO Worker: Asked to launch executor app-20261220173141-0012/0 for FastFood - Partie 6 - Production
+spark-worker-1-1  | 26/12/20 17:31:41 INFO SecurityManager: Changing view acls to: root
+spark-worker-1-1  | 26/12/20 17:31:41 INFO SecurityManager: Changing modify acls to: root
+spark-worker-1-1  | 26/12/20 17:31:41 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-1-1  | 26/12/20 17:31:41 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-1-1  | 26/12/20 17:31:41 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+spark-worker-1-1  | 26/12/20 17:31:41 INFO ExecutorRunner: Launch command: "/opt/java/openjdk/bin/java" "-cp" "/opt/spark/conf:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=40057" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@jupyter:40057" "--executor-id" "0" "--hostname" "spark-worker-1" "--cores" "2" "--app-id" "app-20261220173141-0012" "--worker-url" "spark://Worker@spark-worker-1:45139" "--resourceProfileId" "0"
+spark-worker-1-1  | 26/12/20 17:32:05 INFO Worker: Asked to kill executor app-20261220173141-0012/0
+spark-worker-1-1  | 26/12/20 17:32:05 INFO ExecutorRunner: Runner thread for executor app-20261220173141-0012/0 interrupted
+spark-worker-1-1  | 26/12/20 17:32:05 INFO ExecutorRunner: Killing process!
+spark-worker-1-1  | 26/12/20 17:32:06 INFO Worker: Executor app-20261220173141-0012/0 finished with state KILLED exitStatus 143
+spark-worker-1-1  | 26/12/20 17:32:06 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+spark-worker-1-1  | 26/12/20 17:32:06 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261220173141-0012, execId=0)
+spark-worker-1-1  | 26/12/20 17:32:06 INFO ExternalShuffleBlockResolver: Application app-20261220173141-0012 removed, cleanupLocalDirs = true
+spark-worker-1-1  | 26/12/20 17:32:06 INFO Worker: Cleaning up local directories for application app-20261220173141-0012

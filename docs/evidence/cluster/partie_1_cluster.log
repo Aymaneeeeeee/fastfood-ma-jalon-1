@@ -1,0 +1,72 @@
+26/12/20 17:20:28 INFO SparkContext: Running Spark version 3.5.6
+26/12/20 17:20:28 INFO SparkContext: OS info Linux, 7.0.0-1024-azure, amd64
+26/12/20 17:20:28 INFO SparkContext: Java version 17.0.15
+26/12/20 17:20:28 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/20 17:20:28 INFO ResourceUtils: ==============================================================
+26/12/20 17:20:28 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/20 17:20:28 INFO ResourceUtils: ==============================================================
+26/12/20 17:20:28 INFO SparkContext: Submitted application: FastFood J1 - Partie 1 - Cluster
+26/12/20 17:20:28 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/20 17:20:28 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
+26/12/20 17:20:28 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/20 17:20:28 INFO SecurityManager: Changing view acls to: root
+26/12/20 17:20:28 INFO SecurityManager: Changing modify acls to: root
+26/12/20 17:20:28 INFO SecurityManager: Changing view acls groups to: 
+26/12/20 17:20:28 INFO SecurityManager: Changing modify acls groups to: 
+26/12/20 17:20:28 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/12/20 17:20:29 INFO Utils: Successfully started service 'sparkDriver' on port 36433.
+26/12/20 17:20:29 INFO SparkEnv: Registering MapOutputTracker
+26/12/20 17:20:29 INFO SparkEnv: Registering BlockManagerMaster
+26/12/20 17:20:29 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/20 17:20:29 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/20 17:20:29 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/20 17:20:29 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-8055804a-3fb9-4216-b55f-6c4d83743c71
+26/12/20 17:20:29 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/12/20 17:20:29 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/20 17:20:29 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/20 17:20:29 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/20 17:20:29 INFO SparkContext: Added JAR /opt/deps/aws-java-sdk-bundle.jar at spark://jupyter:36433/jars/aws-java-sdk-bundle.jar with timestamp 1797787228750
+26/12/20 17:20:29 INFO SparkContext: Added JAR /opt/deps/com.google.code.findbugs_jsr305-3.0.0.jar at spark://jupyter:36433/jars/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1797787228750
+26/12/20 17:20:29 INFO SparkContext: Added JAR /opt/deps/commons-logging_commons-logging-1.1.3.jar at spark://jupyter:36433/jars/commons-logging_commons-logging-1.1.3.jar with timestamp 1797787228750
+26/12/20 17:20:29 INFO SparkContext: Added JAR /opt/deps/graphframes.jar at spark://jupyter:36433/jars/graphframes.jar with timestamp 1797787228750
+26/12/20 17:20:29 INFO SparkContext: Added JAR /opt/deps/hadoop-aws.jar at spark://jupyter:36433/jars/hadoop-aws.jar with timestamp 1797787228750
+26/12/20 17:20:29 INFO SparkContext: Added JAR /opt/deps/io.delta_delta-spark_2.12-3.2.0.jar at spark://jupyter:36433/jars/io.delta_delta-spark_2.12-3.2.0.jar with timestamp 1797787228750
+26/12/20 17:20:29 INFO SparkContext: Added JAR /opt/deps/io.delta_delta-storage-3.2.0.jar at spark://jupyter:36433/jars/io.delta_delta-storage-3.2.0.jar with timestamp 1797787228750
+26/12/20 17:20:29 INFO SparkContext: Added JAR /opt/deps/org.antlr_antlr4-runtime-4.9.3.jar at spark://jupyter:36433/jars/org.antlr_antlr4-runtime-4.9.3.jar with timestamp 1797787228750
+26/12/20 17:20:29 INFO SparkContext: Added JAR /opt/deps/org.apache.commons_commons-pool2-2.11.1.jar at spark://jupyter:36433/jars/org.apache.commons_commons-pool2-2.11.1.jar with timestamp 1797787228750
+26/12/20 17:20:29 INFO SparkContext: Added JAR /opt/deps/org.apache.hadoop_hadoop-client-api-3.3.4.jar at spark://jupyter:36433/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar with timestamp 1797787228750
+26/12/20 17:20:29 INFO SparkContext: Added JAR /opt/deps/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar at spark://jupyter:36433/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar with timestamp 1797787228750
+26/12/20 17:20:29 INFO SparkContext: Added JAR /opt/deps/org.apache.kafka_kafka-clients-3.4.1.jar at spark://jupyter:36433/jars/org.apache.kafka_kafka-clients-3.4.1.jar with timestamp 1797787228750
+26/12/20 17:20:29 INFO SparkContext: Added JAR /opt/deps/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.6.jar at spark://jupyter:36433/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.6.jar with timestamp 1797787228750
+26/12/20 17:20:29 INFO SparkContext: Added JAR /opt/deps/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.6.jar at spark://jupyter:36433/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.6.jar with timestamp 1797787228750
+26/12/20 17:20:29 INFO SparkContext: Added JAR /opt/deps/org.lz4_lz4-java-1.8.0.jar at spark://jupyter:36433/jars/org.lz4_lz4-java-1.8.0.jar with timestamp 1797787228750
+26/12/20 17:20:29 INFO SparkContext: Added JAR /opt/deps/org.slf4j_slf4j-api-2.0.7.jar at spark://jupyter:36433/jars/org.slf4j_slf4j-api-2.0.7.jar with timestamp 1797787228750
+26/12/20 17:20:29 INFO SparkContext: Added JAR /opt/deps/org.xerial.snappy_snappy-java-1.1.10.5.jar at spark://jupyter:36433/jars/org.xerial.snappy_snappy-java-1.1.10.5.jar with timestamp 1797787228750
+26/12/20 17:20:29 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+26/12/20 17:20:29 INFO TransportClientFactory: Successfully created connection to spark-master/172.18.0.5:7077 after 18 ms (0 ms spent in bootstraps)
+26/12/20 17:20:29 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261220172029-0000
+26/12/20 17:20:29 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261220172029-0000/0 on worker-20261220172019-spark-worker-1-45139 (spark-worker-1:45139) with 2 core(s)
+26/12/20 17:20:29 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 43305.
+26/12/20 17:20:29 INFO NettyBlockTransferService: Server created on jupyter 0.0.0.0:43305
+26/12/20 17:20:29 INFO StandaloneSchedulerBackend: Granted executor ID app-20261220172029-0000/0 on hostPort spark-worker-1:45139 with 2 core(s), 1024.0 MiB RAM
+26/12/20 17:20:29 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261220172029-0000/1 on worker-20261220172020-spark-worker-2-43891 (spark-worker-2:43891) with 2 core(s)
+26/12/20 17:20:29 INFO StandaloneSchedulerBackend: Granted executor ID app-20261220172029-0000/1 on hostPort spark-worker-2:43891 with 2 core(s), 1024.0 MiB RAM
+26/12/20 17:20:29 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/20 17:20:29 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, jupyter, 43305, None)
+26/12/20 17:20:29 INFO BlockManagerMasterEndpoint: Registering block manager jupyter:43305 with 434.4 MiB RAM, BlockManagerId(driver, jupyter, 43305, None)
+26/12/20 17:20:29 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, jupyter, 43305, None)
+26/12/20 17:20:29 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, jupyter, 43305, None)
+26/12/20 17:20:29 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261220172029-0000/1 is now RUNNING
+26/12/20 17:20:30 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261220172029-0000/0 is now RUNNING
+26/12/20 17:20:30 INFO SingleEventLogFileWriter: Logging events to file:/spark-events/app-20261220172029-0000.inprogress
+26/12/20 17:20:32 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.18.0.8:54180) with ID 0,  ResourceProfileId 0
+26/12/20 17:20:32 INFO BlockManagerMasterEndpoint: Registering block manager spark-worker-1:42307 with 434.4 MiB RAM, BlockManagerId(0, spark-worker-1, 42307, None)
+26/12/20 17:20:32 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.18.0.7:34216) with ID 1,  ResourceProfileId 0
+26/12/20 17:20:33 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 1.0
+26/12/20 17:20:33 INFO BlockManagerMasterEndpoint: Registering block manager spark-worker-2:46243 with 434.4 MiB RAM, BlockManagerId(1, spark-worker-2, 46243, None)
+version = 3.5.6
+master = spark://spark-master:7077
+appName = FastFood J1 - Partie 1 - Cluster
+applicationId = app-20261220172029-0000
+defaultParallelism = 4
+test_somme_1_a_100 = 5050

@@ -1,0 +1,96 @@
+26/12/20 17:16:45 INFO SparkContext: Running Spark version 3.5.6
+26/12/20 17:16:45 INFO SparkContext: OS info Linux, 7.0.0-1024-azure, amd64
+26/12/20 17:16:45 INFO SparkContext: Java version 17.0.15
+26/12/20 17:16:45 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/20 17:16:45 INFO ResourceUtils: ==============================================================
+26/12/20 17:16:45 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/20 17:16:45 INFO ResourceUtils: ==============================================================
+26/12/20 17:16:45 INFO SparkContext: Submitted application: FastFood J1 - Partie 2 - RDD
+26/12/20 17:16:45 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/20 17:16:45 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
+26/12/20 17:16:45 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/20 17:16:45 INFO SecurityManager: Changing view acls to: root
+26/12/20 17:16:45 INFO SecurityManager: Changing modify acls to: root
+26/12/20 17:16:45 INFO SecurityManager: Changing view acls groups to: 
+26/12/20 17:16:45 INFO SecurityManager: Changing modify acls groups to: 
+26/12/20 17:16:45 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/12/20 17:16:45 INFO Utils: Successfully started service 'sparkDriver' on port 43747.
+26/12/20 17:16:45 INFO SparkEnv: Registering MapOutputTracker
+26/12/20 17:16:45 INFO SparkEnv: Registering BlockManagerMaster
+26/12/20 17:16:45 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/20 17:16:45 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/20 17:16:45 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/20 17:16:45 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-fcc14bb1-dc8c-4415-93f3-b7b2eed961fd
+26/12/20 17:16:45 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/12/20 17:16:45 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/20 17:16:46 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/20 17:16:46 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/20 17:16:46 INFO SparkContext: Added JAR /opt/deps/aws-java-sdk-bundle.jar at spark://jupyter:43747/jars/aws-java-sdk-bundle.jar with timestamp 1797787005386
+26/12/20 17:16:46 INFO SparkContext: Added JAR /opt/deps/com.google.code.findbugs_jsr305-3.0.0.jar at spark://jupyter:43747/jars/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1797787005386
+26/12/20 17:16:46 INFO SparkContext: Added JAR /opt/deps/commons-logging_commons-logging-1.1.3.jar at spark://jupyter:43747/jars/commons-logging_commons-logging-1.1.3.jar with timestamp 1797787005386
+26/12/20 17:16:46 INFO SparkContext: Added JAR /opt/deps/graphframes.jar at spark://jupyter:43747/jars/graphframes.jar with timestamp 1797787005386
+26/12/20 17:16:46 INFO SparkContext: Added JAR /opt/deps/hadoop-aws.jar at spark://jupyter:43747/jars/hadoop-aws.jar with timestamp 1797787005386
+26/12/20 17:16:46 INFO SparkContext: Added JAR /opt/deps/io.delta_delta-spark_2.12-3.2.0.jar at spark://jupyter:43747/jars/io.delta_delta-spark_2.12-3.2.0.jar with timestamp 1797787005386
+26/12/20 17:16:46 INFO SparkContext: Added JAR /opt/deps/io.delta_delta-storage-3.2.0.jar at spark://jupyter:43747/jars/io.delta_delta-storage-3.2.0.jar with timestamp 1797787005386
+26/12/20 17:16:46 INFO SparkContext: Added JAR /opt/deps/org.antlr_antlr4-runtime-4.9.3.jar at spark://jupyter:43747/jars/org.antlr_antlr4-runtime-4.9.3.jar with timestamp 1797787005386
+26/12/20 17:16:46 INFO SparkContext: Added JAR /opt/deps/org.apache.commons_commons-pool2-2.11.1.jar at spark://jupyter:43747/jars/org.apache.commons_commons-pool2-2.11.1.jar with timestamp 1797787005386
+26/12/20 17:16:46 INFO SparkContext: Added JAR /opt/deps/org.apache.hadoop_hadoop-client-api-3.3.4.jar at spark://jupyter:43747/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar with timestamp 1797787005386
+26/12/20 17:16:46 INFO SparkContext: Added JAR /opt/deps/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar at spark://jupyter:43747/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar with timestamp 1797787005386
+26/12/20 17:16:46 INFO SparkContext: Added JAR /opt/deps/org.apache.kafka_kafka-clients-3.4.1.jar at spark://jupyter:43747/jars/org.apache.kafka_kafka-clients-3.4.1.jar with timestamp 1797787005386
+26/12/20 17:16:46 INFO SparkContext: Added JAR /opt/deps/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.6.jar at spark://jupyter:43747/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.6.jar with timestamp 1797787005386
+26/12/20 17:16:46 INFO SparkContext: Added JAR /opt/deps/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.6.jar at spark://jupyter:43747/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.6.jar with timestamp 1797787005386
+26/12/20 17:16:46 INFO SparkContext: Added JAR /opt/deps/org.lz4_lz4-java-1.8.0.jar at spark://jupyter:43747/jars/org.lz4_lz4-java-1.8.0.jar with timestamp 1797787005386
+26/12/20 17:16:46 INFO SparkContext: Added JAR /opt/deps/org.slf4j_slf4j-api-2.0.7.jar at spark://jupyter:43747/jars/org.slf4j_slf4j-api-2.0.7.jar with timestamp 1797787005386
+26/12/20 17:16:46 INFO SparkContext: Added JAR /opt/deps/org.xerial.snappy_snappy-java-1.1.10.5.jar at spark://jupyter:43747/jars/org.xerial.snappy_snappy-java-1.1.10.5.jar with timestamp 1797787005386
+26/12/20 17:16:46 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+26/12/20 17:16:46 INFO TransportClientFactory: Successfully created connection to spark-master/172.18.0.2:7077 after 20 ms (0 ms spent in bootstraps)
+26/12/20 17:16:46 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261220171646-0000
+26/12/20 17:16:46 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 42229.
+26/12/20 17:16:46 INFO NettyBlockTransferService: Server created on jupyter 0.0.0.0:42229
+26/12/20 17:16:46 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/20 17:16:46 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, jupyter, 42229, None)
+26/12/20 17:16:46 INFO BlockManagerMasterEndpoint: Registering block manager jupyter:42229 with 434.4 MiB RAM, BlockManagerId(driver, jupyter, 42229, None)
+26/12/20 17:16:46 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, jupyter, 42229, None)
+26/12/20 17:16:46 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, jupyter, 42229, None)
+26/12/20 17:16:46 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261220171646-0000/0 on worker-20261220171640-spark-worker-1-41109 (spark-worker-1:41109) with 2 core(s)
+26/12/20 17:16:46 INFO StandaloneSchedulerBackend: Granted executor ID app-20261220171646-0000/0 on hostPort spark-worker-1:41109 with 2 core(s), 1024.0 MiB RAM
+26/12/20 17:16:46 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261220171646-0000/1 on worker-20261220171640-spark-worker-2-34539 (spark-worker-2:34539) with 2 core(s)
+26/12/20 17:16:46 INFO StandaloneSchedulerBackend: Granted executor ID app-20261220171646-0000/1 on hostPort spark-worker-2:34539 with 2 core(s), 1024.0 MiB RAM
+26/12/20 17:16:46 INFO SingleEventLogFileWriter: Logging events to file:/spark-events/app-20261220171646-0000.inprogress
+26/12/20 17:16:46 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261220171646-0000/0 is now RUNNING
+26/12/20 17:16:46 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261220171646-0000/1 is now RUNNING
+26/12/20 17:16:50 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.18.0.6:51910) with ID 0,  ResourceProfileId 0
+26/12/20 17:16:50 INFO BlockManagerMasterEndpoint: Registering block manager spark-worker-1:36027 with 434.4 MiB RAM, BlockManagerId(0, spark-worker-1, 36027, None)
+26/12/20 17:16:50 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.18.0.7:55040) with ID 1,  ResourceProfileId 0
+26/12/20 17:16:50 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 1.0
+26/12/20 17:16:50 INFO BlockManagerMasterEndpoint: Registering block manager spark-worker-2:44153 with 434.4 MiB RAM, BlockManagerId(1, spark-worker-2, 44153, None)
+26/12/20 17:16:52 WARN MetricsConfig: Cannot locate configuration: tried hadoop-metrics2-s3a-file-system.properties,hadoop-metrics2.properties
+Lineage du CA par ville :
+(4) PythonRDD[14] at RDD at PythonRDD.scala:53 []
+ |  MapPartitionsRDD[13] at mapPartitions at PythonRDD.scala:160 []
+ |  ShuffledRDD[12] at partitionBy at NativeMethodAccessorImpl.java:0 []
+ +-(4) PairwiseRDD[11] at reduceByKey at /work/partie_2_rdd.py:30 []
+    |  PythonRDD[10] at reduceByKey at /work/partie_2_rdd.py:30 []
+    |  MapPartitionsRDD[9] at mapPartitions at PythonRDD.scala:160 []
+    |  ShuffledRDD[8] at partitionBy at NativeMethodAccessorImpl.java:0 []
+    +-(4) PairwiseRDD[7] at reduceByKey at /work/partie_2_rdd.py:12 []
+       |  PythonRDD[6] at reduceByKey at /work/partie_2_rdd.py:12 []
+       |  s3a://lake/bronze/history/orders_history.jsonl MapPartitionsRDD[1] at textFile at NativeMethodAccessorImpl.java:0 []
+       |  s3a://lake/bronze/history/orders_history.jsonl HadoopRDD[0] at textFile at NativeMethodAccessorImpl.java:0 []
+P2 CA par ville: [5.671, 2.161, 1.479] s ; médiane = 2.161 s
+
+Ville | Livrées | CA (MAD) | Panier moyen (MAD)
+Casablanca | 6772 | 1001411.50 | 147.88
+Marrakech | 2805 | 407148.00 | 145.15
+Rabat | 3533 | 542624.00 | 153.59
+Tanger | 2244 | 338924.50 | 151.04
+
+Top 5 des restaurants par commandes livrées
+R-157 | 572
+R-188 | 357
+R-013 | 282
+R-147 | 245
+R-012 | 243
+
+Transformations : textFile (source), map, filter, mapValues, values, reduceByKey.
+Actions : collect, takeOrdered. toDebugString inspecte le lineage.

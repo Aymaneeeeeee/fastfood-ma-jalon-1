@@ -1,0 +1,274 @@
+{
+  "applicationId": "app-20261220172103-0002",
+  "ca_villes": {
+    "Tanger": 33892450,
+    "Marrakech": 40714800,
+    "Rabat": 54262400,
+    "Casablanca": 100141150
+  },
+  "ca_categories": [
+    {
+      "city": "Casablanca",
+      "category": "Non référencé",
+      "ca_centimes": 215100
+    },
+    {
+      "city": "Casablanca",
+      "category": "asiatique",
+      "ca_centimes": 5814150
+    },
+    {
+      "city": "Casablanca",
+      "category": "burger",
+      "ca_centimes": 18578400
+    },
+    {
+      "city": "Casablanca",
+      "category": "healthy",
+      "ca_centimes": 4030350
+    },
+    {
+      "city": "Casablanca",
+      "category": "marocain",
+      "ca_centimes": 18913950
+    },
+    {
+      "city": "Casablanca",
+      "category": "patisserie",
+      "ca_centimes": 2656000
+    },
+    {
+      "city": "Casablanca",
+      "category": "pizza",
+      "ca_centimes": 15562600
+    },
+    {
+      "city": "Casablanca",
+      "category": "poulet",
+      "ca_centimes": 6287950
+    },
+    {
+      "city": "Casablanca",
+      "category": "sandwich",
+      "ca_centimes": 5114700
+    },
+    {
+      "city": "Casablanca",
+      "category": "sushi",
+      "ca_centimes": 14164300
+    },
+    {
+      "city": "Casablanca",
+      "category": "tacos",
+      "ca_centimes": 8803650
+    },
+    {
+      "city": "Marrakech",
+      "category": "Non référencé",
+      "ca_centimes": 145100
+    },
+    {
+      "city": "Marrakech",
+      "category": "asiatique",
+      "ca_centimes": 2087900
+    },
+    {
+      "city": "Marrakech",
+      "category": "burger",
+      "ca_centimes": 3625350
+    },
+    {
+      "city": "Marrakech",
+      "category": "healthy",
+      "ca_centimes": 2889900
+    },
+    {
+      "city": "Marrakech",
+      "category": "marocain",
+      "ca_centimes": 4683850
+    },
+    {
+      "city": "Marrakech",
+      "category": "patisserie",
+      "ca_centimes": 936600
+    },
+    {
+      "city": "Marrakech",
+      "category": "pizza",
+      "ca_centimes": 6503300
+    },
+    {
+      "city": "Marrakech",
+      "category": "poulet",
+      "ca_centimes": 6638650
+    },
+    {
+      "city": "Marrakech",
+      "category": "sandwich",
+      "ca_centimes": 2337850
+    },
+    {
+      "city": "Marrakech",
+      "category": "sushi",
+      "ca_centimes": 5437500
+    },
+    {
+      "city": "Marrakech",
+      "category": "tacos",
+      "ca_centimes": 5428800
+    },
+    {
+      "city": "Rabat",
+      "category": "Non référencé",
+      "ca_centimes": 199300
+    },
+    {
+      "city": "Rabat",
+      "category": "asiatique",
+      "ca_centimes": 6522900
+    },
+    {
+      "city": "Rabat",
+      "category": "burger",
+      "ca_centimes": 11085550
+    },
+    {
+      "city": "Rabat",
+      "category": "healthy",
+      "ca_centimes": 3048250
+    },
+    {
+      "city": "Rabat",
+      "category": "marocain",
+      "ca_centimes": 8270700
+    },
+    {
+      "city": "Rabat",
+      "category": "patisserie",
+      "ca_centimes": 445400
+    },
+    {
+      "city": "Rabat",
+      "category": "pizza",
+      "ca_centimes": 9236050
+    },
+    {
+      "city": "Rabat",
+      "category": "poulet",
+      "ca_centimes": 3406250
+    },
+    {
+      "city": "Rabat",
+      "category": "sandwich",
+      "ca_centimes": 2458100
+    },
+    {
+      "city": "Rabat",
+      "category": "sushi",
+      "ca_centimes": 3313850
+    },
+    {
+      "city": "Rabat",
+      "category": "tacos",
+      "ca_centimes": 6276050
+    },
+    {
+      "city": "Tanger",
+      "category": "Non référencé",
+      "ca_centimes": 82950
+    },
+    {
+      "city": "Tanger",
+      "category": "asiatique",
+      "ca_centimes": 1685200
+    },
+    {
+      "city": "Tanger",
+      "category": "burger",
+      "ca_centimes": 2600400
+    },
+    {
+      "city": "Tanger",
+      "category": "healthy",
+      "ca_centimes": 2718250
+    },
+    {
+      "city": "Tanger",
+      "category": "marocain",
+      "ca_centimes": 2855500
+    },
+    {
+      "city": "Tanger",
+      "category": "patisserie",
+      "ca_centimes": 1039950
+    },
+    {
+      "city": "Tanger",
+      "category": "pizza",
+      "ca_centimes": 9684050
+    },
+    {
+      "city": "Tanger",
+      "category": "poulet",
+      "ca_centimes": 4877200
+    },
+    {
+      "city": "Tanger",
+      "category": "sandwich",
+      "ca_centimes": 745200
+    },
+    {
+      "city": "Tanger",
+      "category": "sushi",
+      "ca_centimes": 3864500
+    },
+    {
+      "city": "Tanger",
+      "category": "tacos",
+      "ca_centimes": 3739250
+    }
+  ],
+  "timing_df": {
+    "secondes": [
+      6.956875569000033,
+      1.3525849490000041,
+      1.6930677880000076
+    ],
+    "mediane_s": 1.6930677880000076
+  },
+  "timing_sql": {
+    "secondes": [
+      0.9794348550000223,
+      0.7797647709999751,
+      0.7042997319999813
+    ],
+    "mediane_s": 0.7797647709999751
+  },
+  "timing_udf": {
+    "secondes": [
+      0.3979378399999973,
+      0.3578871820000131,
+      0.44917699100000164
+    ],
+    "mediane_s": 0.3979378399999973
+  },
+  "timing_when": {
+    "secondes": [
+      0.19708060400000704,
+      0.1844871040000271,
+      0.20537878999999748
+    ],
+    "mediane_s": 0.19708060400000704
+  },
+  "distances": {
+    "long": 5729,
+    "moyen": 30735,
+    "court": 12498
+  },
+  "silver_statuts": {
+    "DELIVERED": 15354,
+    "CANCELLED": 1336,
+    "PICKED_UP": 15579,
+    "CREATED": 16693
+  }
+}

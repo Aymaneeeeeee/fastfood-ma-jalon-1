@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "before": {
+    "rows": 2213,
+    "unique": 2213,
+    "fingerprint": "7c712293a68c40bec9e639fde0879d4141e306128070349e6ed9b6b18fe43360",
+    "delivered_cents": 9977000
+  },
+  "after": {
+    "rows": 5955,
+    "unique": 5955,
+    "fingerprint": "50e9b24bc58d3ebaadaa71ceab9b6c0f2a24be62d83abec7766047a015d8d2ce",
+    "delivered_cents": 27977650
+  },
+  "replay": {
+    "rows": 5955,
+    "unique": 5955,
+    "fingerprint": "50e9b24bc58d3ebaadaa71ceab9b6c0f2a24be62d83abec7766047a015d8d2ce",
+    "delivered_cents": 27977650
+  },
+  "gold_windows": 238,
+  "gold_unique_keys": true,
+  "delta_versions": 12,
+  "scope": "Durable Silver counts/fingerprint after Kafka backlog and checkpoint restarts. Late events may be excluded by watermark policy."
+}

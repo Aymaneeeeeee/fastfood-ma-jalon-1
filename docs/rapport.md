@@ -6,7 +6,7 @@ Aymane Sebbagh · 5SDIA G7 · EMSI · Écosystème Big Data 2 · 2026–2027
 
 Transformer les commandes de restauration au Maroc en indicateurs exploitables : chiffre d’affaires, panier moyen, activité, annulations et relations clients–restaurants. Le dépôt couvre les six parties : cluster, RDD, SQL, graphes, streaming Kafka et production Delta Lake, pour les deux jalons du sujet.
 
-L’application livrée ajoute un observatoire web responsive en français. Elle fonctionne localement sans dépendance externe avec Python. Les scripts Spark restent le moteur distribué prévu pour les exercices RDD, SQL et GraphFrames. Le tableau de bord calcule ses propres agrégats depuis le JSONL local ; il ne lit pas les métriques Spark.
+L’application livrée ajoute un observatoire web responsive en français, utilisable localement avec Python sans dépendance externe. Les scripts Spark assurent les traitements distribués RDD, SQL, GraphFrames et streaming. Les vues batch calculent leurs agrégats depuis le JSONL local ; les vues Graphes et Streaming/Gold lisent les métriques et résultats réels exportés par Spark.
 
 ## 2. Données et règles métier
 
@@ -29,6 +29,7 @@ Le serveur dashboard.py expose une API JSON, un export CSV et les fichiers stati
 50 000 événements bruts ; 48 962 événements uniques ; 1 038 doublons ; 15 354 livraisons uniques. Le CA est de 2 290 108,00 MAD et le panier moyen de 149,15 MAD.
 
 Ville | Livraisons | CA en MAD
+--- | ---: | ---:
 Casablanca | 6 772 | 1 001 411,50
 Rabat | 3 533 | 542 624,00
 Marrakech | 2 805 | 407 148,00
@@ -38,15 +39,15 @@ Ces totaux concordent avec livraison/controle_reference.json. Les sommes par jou
 
 ## 5. Interface et démonstration
 
-La vue d’ensemble présente quatre indicateurs, une courbe journalière, les villes et le top 5 des restaurants. La vue Restaurants affiche le classement complet. La vue Qualité explicite les doublons, les événements uniques et les livraisons hors référentiel. La vue Architecture décrit le pipeline. Les filtres sont partagés entre les vues et l’export CSV, dont la colonne revenue est en centimes de MAD.
+La vue d’ensemble présente quatre indicateurs, une courbe journalière, les villes et le top 5 des restaurants. La vue Restaurants affiche le classement complet. Qualité explicite les doublons et références absentes ; Architecture décrit le pipeline ; Graphes montre les résultats GraphFrames ; Streaming/Gold affiche les progress et fenêtres Delta exportés. Les filtres concernent les vues batch et leur export CSV, dont revenue est en centimes de MAD.
 
-Parcours de soutenance : ouvrir la vue d’ensemble, sélectionner Rabat et observer 3 533 livraisons, exporter le CSV filtré, réinitialiser, ouvrir la qualité, puis expliquer l’architecture. Les huit captures dans docs/screenshots proviennent du navigateur exécutant réellement l’application, dont une capture mobile de 390 pixels de large.
+Parcours de soutenance : ouvrir la vue d’ensemble, sélectionner Rabat et observer 3 533 livraisons, exporter le CSV filtré, réinitialiser, ouvrir la qualité, puis expliquer l’architecture. Les neuf captures dans docs/screenshots proviennent du navigateur exécutant réellement l’application, dont une capture mobile de 390 pixels de large.
 
 ## 6. Validation et limites
 
 Sept tests unitaires valident les totaux de référence, les réconciliations, les doublons et restaurants inconnus, le filtre ville, les bornes de date et résultats vides, et l’arrondi monétaire. Le contrôle navigateur valide l’affichage desktop, Rabat, les filtres, la réinitialisation, le CSV filtré, les six vues, les résultats vides, l’absence de débordement mobile, l’absence d’erreur JavaScript et les routes health/404. Le code Python des scripts principaux passe la compilation syntaxique. Un workflow GitHub Actions exécute les tests locaux à chaque push et pull request.
 
-Docker n’est pas installé sur la machine Windows. Le workflow GitHub Full six-part cluster validation est prévu pour exécuter le véritable cluster sur Linux et conserver les sorties et captures. Le workflow de tests exécute aussi Spark 3.5.6, Parquet et Delta 3.2.0 dans un test d’intégration. Voir docs/validation.md pour l’état réellement observé ; un test lancé ne constitue pas un test terminé. Les captures de l’application ne remplacent pas les preuves d’exécution du cluster.
+Docker n’est pas installé sur la machine Windows. Le workflow GitHub Full six-part cluster validation a exécuté avec succès le véritable cluster Linux, les six parties, les consommateurs concurrents et les contrôles de reprise. Les plans, sorties, offsets et captures réelles sont conservés. Un test distinct utilise Spark 3.5.6, Parquet et Delta 3.2.0, y compris un événement tardif de quinze minutes. Les identifiants d’exécution, mesures et preuves détaillées figurent dans docs/validation.md.
 
 La validation distribuée vérifie deux Workers ALIVE, le bucket lake et les trois partitions Kafka, exécute les parties 1 à 6, conserve les métriques, les plans, les progress, les résultats Delta et les preuves de reprise. Un déploiement public demanderait authentification, configuration de secrets, serveur adapté et contrôles d’accès. Les données sont synthétiques et ne permettent pas d’inférer le marché réel.
 
@@ -54,4 +55,4 @@ La validation distribuée vérifie deux Workers ALIVE, le bucket lake et les tro
 
 Lancer python dashboard.py puis ouvrir http://127.0.0.1:8000. Exécuter python -m unittest discover -s tests -v. Installer requirements-dev.txt puis lancer python tests/browser_check.py pendant que le serveur est actif pour recréer les captures. python tools/build_documents.py régénère le rapport PDF et le PowerPoint. Les dépendances de documentation sont séparées de l’application standard Python.
 
-Le dépôt livre les sources, l’historique, les tests, les preuves locales JSON, huit captures, le rapport Markdown/PDF et une présentation PowerPoint de soutenance. Le README contient les commandes de l’environnement distribué et les limites de validation.
+Le dépôt livre les sources, l’historique, les tests, les preuves locales JSON, neuf captures, le rapport Markdown/PDF et une présentation PowerPoint de soutenance. Le README contient les commandes de l’environnement distribué et les limites de validation.

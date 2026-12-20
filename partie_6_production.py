@@ -10,7 +10,7 @@ def main():
     ap.add_argument('--seconds', type=int, default=0)
     ap.add_argument('--inspect', action='store_true', help='Batch-read Gold and DESCRIBE HISTORY only')
     args = ap.parse_args()
-    spark = session('FastFood - Partie 6 - Production', delta=True)
+    spark = session('FastFood - Partie 6 - Production', delta=True, cores=2)
     queries = []
     silver_path = f'{LAKE}/silver/orders_clean'
     gold_path = f'{LAKE}/gold/kpi_city_10min'

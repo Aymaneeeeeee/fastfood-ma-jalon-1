@@ -14,7 +14,7 @@ ARTIFACTS = Path(os.environ.get("FASTFOOD_ARTIFACTS", "artifacts"))
 NEEDED_JARS = ("/opt/deps/hadoop-aws.jar", "/opt/deps/aws-java-sdk-bundle.jar")
 
 
-def session(name, graph=False, delta=False):
+def session(name, graph=False, delta=False, cores=4):
     jars = (*NEEDED_JARS, "/opt/deps/graphframes.jar") if graph else NEEDED_JARS
     builder = (
         SparkSession.builder.appName(name)
@@ -22,7 +22,7 @@ def session(name, graph=False, delta=False):
         .config("spark.driver.host", os.environ.get("SPARK_DRIVER_HOST", "jupyter"))
         .config("spark.driver.bindAddress", "0.0.0.0")
         .config("spark.executor.memory", "1g")
-        .config("spark.cores.max", "4")
+        .config("spark.cores.max", str(cores))
         .config("spark.scheduler.minRegisteredResourcesRatio", "1.0")
         .config("spark.sql.shuffle.partitions", "4")
         .config("spark.sql.session.timeZone", "UTC")

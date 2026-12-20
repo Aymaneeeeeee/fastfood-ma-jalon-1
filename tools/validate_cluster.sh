@@ -25,7 +25,8 @@ done
 # would reset its simulated clock and create artificial lateness in the test.
 docker compose exec -T jupyter sh -c 'echo $$ > /work/artifacts/producer.pid; exec python3 producer.py --mode kafka --bootstrap kafka:9092 --rate 20 --speed 120' > artifacts/producer.log 2>&1 &
 producer_job=$!
-docker compose exec -T jupyter sh run_streaming.sh 5 --seconds 90 > artifacts/partie_5_console.log 2>&1
+docker compose exec -T jupyter sh run_streaming.sh 5 --seconds 420 > artifacts/partie_5_console.log 2>&1 &
+p5_job=$!
 # First run and inspection snapshot.
 docker compose exec -T jupyter sh run_streaming.sh 6 --seconds 100 > artifacts/partie_6_first.log 2>&1
 docker compose exec -T jupyter sh run_streaming.sh 6 --inspect > artifacts/delta_history.log 2>&1
@@ -41,6 +42,7 @@ docker compose exec -T jupyter /opt/spark/bin/spark-submit --packages "$packages
 docker compose exec -T jupyter sh run_streaming.sh 6 --seconds 50 > artifacts/partie_6_idempotent.log 2>&1
 docker compose exec -T jupyter /opt/spark/bin/spark-submit --packages "$packages" tools/recovery_snapshot.py --name replay
 docker compose exec -T jupyter sh run_streaming.sh 6 --inspect > artifacts/delta_history.log 2>&1
+wait "$p5_job"
 docker compose exec -T kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server kafka:9092 --list > artifacts/consumer_groups.txt
 docker compose exec -T kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server kafka:9092 --all-groups --describe > artifacts/consumer_groups_describe.txt 2>&1 || true
 docker compose run --rm --no-deps -T mc list > artifacts/lake_listing.txt

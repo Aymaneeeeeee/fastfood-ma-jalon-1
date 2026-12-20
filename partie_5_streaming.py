@@ -9,7 +9,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--seconds', type=int, default=0, help='0: run until interrupted')
     args = ap.parse_args()
-    spark = session('FastFood - Partie 5 - Kafka streaming')
+    spark = session('FastFood - Partie 5 - Kafka streaming', cores=2)
     queries = []
     try:
         raw = kafka_source(spark)

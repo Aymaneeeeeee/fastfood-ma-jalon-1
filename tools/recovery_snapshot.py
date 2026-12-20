@@ -10,7 +10,7 @@ from streaming_common import LAKE
 ap = argparse.ArgumentParser()
 ap.add_argument('--name', required=True)
 args = ap.parse_args()
-spark = session('FastFood - Recovery snapshot', delta=True)
+spark = session('FastFood - Recovery snapshot', delta=True, cores=2)
 try:
     silver = spark.read.parquet(f'{LAKE}/silver/orders_clean')
     # Identity-based fingerprint independent of file ordering and partitioning.

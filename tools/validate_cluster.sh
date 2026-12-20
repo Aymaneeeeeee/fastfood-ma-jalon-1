@@ -9,7 +9,11 @@ for attempt in $(seq 1 120); do
   sleep 3
 done
 docker compose ps -a > artifacts/services.txt
-curl --fail --retry 20 --retry-delay 3 http://127.0.0.1:8080/json/ > artifacts/master.json
+for attempt in $(seq 1 40); do
+  curl --fail --silent http://127.0.0.1:8080/json/ > artifacts/master.json
+  if python3 -c 'import json; d=json.load(open("artifacts/master.json")); assert sum(w["state"]=="ALIVE" for w in d["workers"])==2' 2>/dev/null; then break; fi
+  sleep 3
+done
 python3 -c 'import json; d=json.load(open("artifacts/master.json")); assert sum(w["state"]=="ALIVE" for w in d["workers"])==2'
 docker compose exec -T kafka /opt/kafka/bin/kafka-topics.sh --bootstrap-server kafka:9092 --describe --topic orders > artifacts/topic.txt
 cp livraison/orders_history.jsonl artifacts/orders_history.jsonl

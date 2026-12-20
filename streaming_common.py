@@ -68,10 +68,10 @@ def tumbling(orders):
 def sliding(orders):
     # Denominator: terminal events only, so each completed order contributes once.
     return (orders.withWatermark('event_time', '10 minutes')
-            .filter(F.col('status').isin('DELIVERED', 'CANCELLED'))
             .groupBy(F.window('event_time', '10 minutes', '5 minutes'), 'city')
-            .agg(F.count('*').alias('terminees'),
+            .agg(F.sum(F.when(F.col('status').isin('DELIVERED', 'CANCELLED'), 1).otherwise(0)).alias('terminees'),
                  F.sum(F.when(F.col('status') == 'CANCELLED', 1).otherwise(0)).alias('annulees'))
+            .filter(F.col('terminees') > 0)
             .withColumn('taux_annulation', F.col('annulees') / F.col('terminees')))
 
 

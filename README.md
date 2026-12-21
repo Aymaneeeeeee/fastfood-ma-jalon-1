@@ -52,6 +52,10 @@ Le projet comprend maintenant un tableau de bord responsive en français, utilis
 python dashboard.py
 ```
 
+Sous Windows 10/11, copier **tout le dossier du projet** sur le nouveau PC (extraire le ZIP si necessaire), puis double-cliquer sur **`lancer_application.bat`**. Le lanceur detecte Python 3.10+ ou telecharge et installe automatiquement Python 3.13.11 depuis python.org pour le compte utilisateur, apres verification de sa signature. Internet est requis uniquement si Python doit etre installe. Le dashboard ne necessite aucun paquet pip supplementaire. Le navigateur s'ouvre automatiquement ; garder la fenetre ouverte et la fermer pour arreter le serveur. Si le port 8000 est occupe, un port libre est choisi.
+
+Ce lanceur demarre le dashboard avec les donnees et preuves fournies. Le cluster distribue Spark/Kafka/MinIO et les traitements streaming se lancent separement selon les instructions ci-dessous.
+
 Ouvrir **http://127.0.0.1:8000**. Les vues couvrent l'activité, les restaurants, la qualité et l'architecture. Les filtres ville/date s'appliquent aussi à l'export CSV (montants en centimes de MAD). L'historique fourni se trouve dans `livraison/orders_history.jsonl`. Pour utiliser un autre fichier, définir `FASTFOOD_DASHBOARD_HISTORY` puis redémarrer le serveur. Il s'agit d'un serveur de démonstration local, sans authentification ; les données sont chargées au démarrage.
 
 Les calculs du dashboard utilisent Python standard sur le JSONL, indépendamment des scripts Spark. Le dernier jour de l'historique est partiel. Les dates utilisent UTC, avec bornes inclusives ; elles filtrent les événements, pas des cohortes de commandes.
